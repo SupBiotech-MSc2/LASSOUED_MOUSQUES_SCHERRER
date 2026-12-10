@@ -1,0 +1,2038 @@
+Cloning into 'protocol-library'...
+origin	https://github.com/lilassoued19-cyber/protocol-library.git (fetch)
+origin	https://github.com/lilassoued19-cyber/protocol-library.git (push)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (fetch)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (push)
+    1  ls
+    2  ls
+    3  top
+    4  pwd
+    5  cd /usr/bin\n
+    6  cd-
+    7  cd -
+    8  pwd
+    9  cd ..
+   10  pwd
+   11  cd -
+   12  pwd
+   13  mkdir demolinux
+   14  ls
+   15  cd demolinux
+   16  touch file1 file2
+   17  ls
+   18  ls -li
+   19  mv file1  new_file1
+   20  ls
+   21  rm file2
+   22  ls
+   23  mkdir dir1
+   24  ls
+   25  cp -r dir1 dir2
+   26  ls
+   27  touch dir2/file3
+   28  ls dir2
+   29  rmdir dir1
+   30  ls
+   31  rmdir dir2
+   32  rm -r dir2
+   33  ls
+   34  pwd
+   35  touch gene1 gene2 gene3 gene4 annot1 annot2 annot3 analysis1 analysis2
+   36  ls
+   37  ls -a
+   38  ls g????
+   39  ls mk*
+   40  ls g[a-n]???
+   41  ls g[m]??? ls g[ana_jupyter_envm]???
+   42  ls g[m]???
+   43  pwd
+   44  cd ..
+   45  pwd
+   46  mkdir book
+   47  ls
+   48  touch book/art/science/technology
+   49  touch book/art
+   50  ls book
+   51  touch book/science
+   52  touch book/technology
+   53  ls book
+   54  cd
+   55  ls book
+   56  rm *
+   57  cd book
+   58  pwd
+   59  mkdir art science technology 
+   60  ls
+   61  rm *
+   62  mkdir art science technology
+   63  cd science
+   64  ls
+   65  rm -f * 
+   66  ls
+   67  mkdir art science technology
+   68  ls
+   69  cd science
+   70  mkdir biology chemistry maths
+   71  ls
+   72  cd biology 
+   73  mkdir molecular biology
+   74  ls
+   75  rm molecular biology
+   76  ls 
+   77  rm molecular
+   78  ls
+   79  rm biology
+   80  ls
+   81  rm -f biology
+   82  ls
+   83  rm -r biology
+   84  ls
+   85  mv molecular molecularbiology
+   86  ls
+   87  cd technology 
+   88  pwd
+   89  cd ..
+   90  cd ..
+   91  cd technology
+   92  touch book1 book2 book3 book4 tech1 tech2 bk1 bk2 math1 math2
+   93  ls
+   94  mv technology chemistry 
+   95  ls
+   96  cd ..
+   97  mv technology chemistry
+   98  ls
+   99  cd chemistry
+  100  ls
+  101  mv bk1 ch1
+  102  ls
+  103  cp -r chemistry maths
+  104  cd ..
+  105  cp -r chemistry maths
+  106  ls
+  107  cd maths
+  108  ls
+  109  cd ..
+  110  mv molecularbiology art
+  111  ls
+  112  tree -L 3
+  113  rm *
+  114  ls
+  115  rm * -f
+  116  ls
+  117  cat file1
+  118  cat > file1
+  119  cat > fruits.txt
+  120  cat > fruits.txt <<EOF\n1, apple\n2, banana\n3, grape\n4, mango\n5, pineapple\n6, banana\n7, orange\n8, apple\nEOF\n
+  121  ls
+  122  cat fruits.txt\n
+  123  grep "apple" fruits.txt\n
+  124  grep -w "apple" fruits.txt\n
+  125  grep -o "banana" fruits.txt | wc -l\n
+  126  grep -v "grape" fruits.txt\n
+  127  awk -F, '{print $1}' fruits.txt\n
+  128  awk -F, '{print $1, $1*$1}' fruits.txt\n
+  129  /Users/lassouedlilia/Downloads/sequences.fasta 
+  130  ls
+  131  less sequences.fasta\n# ou\nmore sequences.fasta\n# ou\ncat sequences.fasta\n
+  132  less sequences.fasta
+  133  su
+  134  /opt/homebrew/Cellar/gedit/48.1_1/bin/gedit ; exit;
+  135  man gzip
+  136  man ls
+  137  man ls
+  138  man rm
+  139  pwd
+  140  ls
+  141  ls -l
+  142  ls -lr
+  143  ls -lR
+  144  man ls
+  145  ls -l
+  146  ls -lr
+  147  cd demolinux
+  148  ls -lR
+  149  ls -lh
+  150  ls -l
+  151  man wc
+  152  find . ngswork
+  153  ..
+  154  cd cd ..
+  155  cd ..
+  156  ls
+  157  cd ngswork
+  158  ls -l
+  159  head -10 ERR000001_1.fastq
+  160  head -15 ERR000001_1.fastq
+  161  tail -10 ERR000001_1.fastq
+  162  tail ERR000001_1.fastq
+  163  man tail
+  164  ls /var/log
+  165  tail -10 /var/log/install.log
+  166  tail -f /var/log/install.log
+  167  wc -l
+  168  wc -l ERR000001_1.fastq
+  169  wc -c ERR000001_1.fastq
+  170  man grep
+  171  grep “CCCCTTAAAAA” ERR000001_1.fastq 
+  172  grep “@ERR00001” ERR0000001_1.fastq 
+  173  ls
+  174  head -15 ERR000001_1.fastq
+  175  grep "GAACTAAGTGAACTGAAACATCTAAGTAACTTAAGG" ERR000001_1.fastq
+  176  grep "GAACTAAGTGAACTGAAACATCTAAGTAACTTAAGG" ERR000001_1.fastq 
+  177  grep "GAACTAAGTGAACTGAAACATCTAAGTAACTTAAGG" ERR000001_1.fastq |wc -l
+  178  ls -al
+  179  history -150
+  180  history -300
+  181  cd ../demolinux
+  182  ls -al
+  183  cd ..
+  184  ls -l
+  185  pwd
+  186  mkdir demolinux
+  187  ls --help
+  188  ls --
+  189  man ls
+  190  ls
+  191  ls -l
+  192  man ls
+  193  man inode
+  194  pwd
+  195  cd demolinux
+  196  pwd
+  197  history
+  198  pwd
+  199  cd demolinux
+  200  ls -l
+  201  cd ..
+  202  pwd
+  203  cd ..
+  204  pwd
+  205  cd demolinux
+  206  cd /Users/lassouedlilia/demolinux
+  207  ls
+  208  ls -l
+  209  echo bonjour lilia
+  210  echo bonjour lilia >new_file1
+  211  ls -l
+  212  cat new_file1
+  213  cat gene4
+  214  ls -l
+  215  ls -la
+  216  touch .gene5
+  217  ls -l
+  218  ls -al
+  219  rm gene5
+  220  rm .gene5
+  221  ls -al
+  222  mkdir engineering
+  223  ls
+  224  mkdir science
+  225  mkdir social
+  226  ls
+  227  cd engineering
+  228  mkdir computerscience
+  229  mkdir electricity
+  230  mkdir process
+  231  ls
+  232  ls -l
+  233  cd ../science
+  234  mkdir biology
+  235  mkdir chemistry
+  236  mkdir maths
+  237  mkdir physics
+  238  cd ../social
+  239  mkdir communication
+  240  mkdir english 
+  241  mkdir management 
+  242  cd ../english
+  243  cd english 
+  244  mkdir advance
+  245  mkdir beginner
+  246  mkdir intermediate
+  247  ls -l
+  248  cd ..
+  249  cd ../science/biology
+  250  ls -l
+  251  touch biology.txt
+  252  touch cellular.txt
+  253  touch electromagnetism.txt
+  254  touch maths3.txt
+  255  touch mechanics.txt
+  256  touch molecularbiology.txt
+  257  touch thermodynamics.txt
+  258  ls -l
+  259  cp maths3.txt ../maths/maths1.txt
+  260  cd ../maths
+  261  ls -l
+  262  cp maths1.txt maths2.txt
+  263  ls -l
+  264  cd ~
+  265  pwd
+  266  ls -lR
+  267  pwd
+  268  cd demolinux
+  269  ls -lR
+  270  tree
+  271  man ls
+  272  find . -type d\n 
+  273  history
+  274  history -40
+  275  history -80
+  276  ls -l  science/physics
+  277  cd science/biology
+  278  ls -l
+  279  mv electromagnetism.txt ../physics/
+  280  ls -l
+  281  ls ../physics
+  282  mv mechanics.txt ../physics/
+  283  mv thermodynamics ../physics/
+  284  mv thermodynamics.txt ../physics
+  285  ls -l
+  286  ls -l ../physics
+  287  man ls
+  288   ls -l
+  289  ls -a
+  290  cd ..
+  291  cd ..
+  292  cd ..
+  293  ls -a
+  294  mkdir ngswork
+  295  ls
+  296  pwd
+  297  cd ngswork
+  298  pwd
+  299  brew install wget
+  300  wget
+  301  pwd
+  302  wget
+  303  sudo apt-get install wget
+  304  brew
+  305  brew install wget
+  306  brew
+  307  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+  308  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR000/ERR000001/ERR000001_1.fastq.gz
+  309  brew install wget
+  310  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR000/ERR000001/ERR000001_1.fastq.gz
+  311  sudo apt-get install wget
+  312  echo $PATH
+  313  export PATH=$PATH:/opt/homebrew/bin
+  314  brew install wget
+  315  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR000/ERR000001/ERR000001_1.fastq.gz
+  316   ls -lh
+  317  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR000/ERR000001/ERR000001_1.fastq.gz
+  318  ls -lh
+  319  gzip -d ERR000001_1.fastq.gz
+  320  ls -lh
+  321  rmtouch ERR000001_1.fastq.gz.1
+  322  rm -r ERR000001_1.fastq.gz.1
+  323  ls -lr
+  324  ls -lh
+  325  cat ERR000001_1.fastq
+  326   head ERR000001_1.fastq
+  327  head -15 ERR000001_1.fastq
+  328  tail ERR000001_1.fastq
+  329  tail -15 ERR000001_1.fastq
+  330  wc -l ERR000001_1.fastq
+  331  man ls
+  332  grep “CCCCTTAAAAA” ERR000001_1.fastq | wc -l
+  333  grep “CCCCTTAAAAA” ERR0000001_1.fastq | wc -l
+  334  grep “@ERR00001” ERR0000001_1.fastq | wc -l
+  335  ls -lh
+  336  grep "ERR000001_1.fastq" | wc -l
+  337  grep "@ERR000001" ERR000001_1.fastq| wc -l
+  338  grep "@ERR000001" ERR000001_1.fastq| wc -l
+  339  cat ERR000001_1.fastq | paste - - - - > ERR000001_1_tab.txt
+  340  ls
+  341  head ERR000001_1_tab.txt
+  342  grep “CCCCTTAAAAA” ERR000001_1_tab.txt
+  343  ls
+  344  grep "CCCCTTAAAA" ERR000001_1_tab.txt
+  345  grep "CCCCTTAAAA" ERR000001_1_tab.txt
+  346  grep "CCCCTTAAAA" ERR000001_1_tab.txt
+  347  awk '/CCCCTTAAAAA /{print $0}/' ERR000001_1_tab.txt
+  348  awk '/CCCCTTAAAAA /{print $0}/' ERR000001_1_tab.txt
+  349  awk '/CCCCTTAAAAA /{print $0}' ERR000001_1_tab.txt
+  350  ls
+  351  awk '/CCCCTTAAAAA/{print $0}' ERR000001_1_tab.txt 
+  352  awk /CCCCTTAAAAA/{print$1\t $3}' ERR000001_1_tab.txt\n
+  353  awk '/CCCCTTAAAAA/{print $0}' ERR000001_1_tab.txt 
+  354   awk '/CCCCTTAAAAA/{print $1 \t $3}' ERR000001_1_tab.txt
+  355  awk '{if ($3 ~ "N") print $1 "\t" $3}' ERR000001_1_tab.txt
+  356  sort -k3,3 ERR000001_1_tab.txt > ERR000001_1_tab.sort
+  357  sort -t $'\t' -k3,3n ERR000001_1_tab.txt > ERR000001_1_tab.sort\n
+  358  sort -k3,3 Err000001_1_tab.txt > ERR000001_1_tab.short
+  359  head ERR000001_1_tab.short
+  360  sort -k3, 3 -u ERR000001_1_tab.sort > ERR000001_1_tab.sort.uniq
+  361  awk '{print $1 "\t" $3}' ERR000001_1_tab.txt > ERR000001_1_allseqs.txt
+  362  head ERR000001_1_allseqs.txt
+  363  sed -I 's/^/>/' ERR000001_1_allseqs.txt
+  364   head ERR000001_1_allseqs.txt
+  365  awk '{print $1, "\n" $2}' ERR000001_1_allseqs.txt > ERR000001_1_allseqs.fasta
+  366  head ERR000001_1_allseqs.fasta
+  367  gedit script_ngs.sh
+  368  brew install gedit
+  369  gedit script_ngs.sh
+  370  history
+  371  history -200
+  372  gedit script_ngs.sh
+  373  gedit script_ngs.sh
+  374  chmod 755 script_ngs.sh
+  375  chmod +x script_ngs.sh
+  376  ls
+  377  gedit script_ngs.sh
+  378   sh script_ngs.sh
+  379  gedit script_ngs.sh
+  380  echo $PATH
+  381  ls -al /usr/local/bin
+  382  pwd
+  383  gedit script_ngs.sh
+  384  cd ..
+  385  cd demolinux
+  386  ls
+  387  cd science/biology
+  388  ls -l
+  389  cd science
+  390  cd ../maths
+  391  ls
+  392  touch maths3.txt maths4.txt
+  393  ls
+  394  rm *3.* *4.*
+  395  ls
+  396  cd ..
+  397  cd ..
+  398  tree
+  399  sudo apt update
+  400  sudo apt install tree -y
+  401  sudo apt-get install tree -y
+  402  man tree
+  403  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"\n
+  404  rew install tree
+  405  brew install tree\n
+  406  tree --version\n
+  407  tree
+  408  rm analys*
+  409  ls
+  410  tree
+  411  rm annot*
+  412  tree
+  413  rm gene*
+  414  tree
+  415  rm new*
+  416  tree
+  417  tree -d
+  418  cd science/biology
+  419  rn maths3.txt biology2.txt
+  420  rm maths3.txt biology2.txt
+  421  ls
+  422  mv maths3.txt biology2.txt
+  423  ls
+  424  touch maths3.txt
+  425  ls
+  426  mv maths3.txt biology2.txt
+  427  ls
+  428  cd ..
+  429  cd ..
+  430  ls -l
+  431  gedit create_demo_linux.sh
+  432  ls
+  433  gedit create_demo_linux.sh
+  434  gedit create_demo_linux.sh
+  435  ls
+  436  mv create_demo_linux.sh ../create_demo_linux.sh 
+  437  ls
+  438  cd ..
+  439  ls
+  440  gedit create_demo_linux.sh 
+  441  cat create_demo_linux.sh
+  442  sh create_demo_linux.sh
+  443  ls
+  444  gedit create_demo_linux.sh
+  445  ls
+  446  ls -l
+  447  rm linux/
+  448  ls -l
+  449  rmdir linux
+  450  ls -l
+  451  rmdir tp1
+  452  ls -l
+  453  gedit create_demo_linux.sh
+  454  ls -al
+  455  cat create_demo_linux.sh
+  456  gedit create_demo_linux.sh
+  457  cat create_demo_linux.sh
+  458  gedit create_demo_linux.sh
+  459  cat create_demo_linux.sh
+  460  ls tp1linux
+  461  sh create_demo_linux.sh
+  462  ls -al
+  463  cd tp1linux
+  464  ls -al
+  465  ls -alR
+  466  cd ..
+  467  rm -R tp1linux
+  468  ls -al tp1linux
+  469  gedit create_demo_linux.sh
+  470  cls
+  471  sh create_demo_linux.sh
+  472  cd tp1linux
+  473  tree
+  474  gedit  create_demo_linux.sh
+  475  cd ..
+  476  gedit create_demo_linux.sh
+  477  rm -R tp1linux
+  478  ls -l
+  479  sh create_demo_linux.sh
+  480  gedit create_demo_linux.sh
+  481  rm -R tp1linux 
+  482  ls -l
+  483  sh create_demo_linux.sh
+  484  gedit create_demo_linux.sh
+  485  mkdir StatsMSc1
+  486  ls -l
+  487  wsl
+  488  ls downloads
+  489  cd downloads
+  490  ls
+  491  cat wolaa.fasta
+  492  vi Desktop/seq_demo_2.fasta
+  493  gedit Desktop/seq_demo_2.fasta
+  494  nano demoscript1.sh\n
+  495  gedit demoscript1.sh
+  496  chmod 755 demoscript1.sh
+  497  chmod 755 demoscript1.sh\n
+  498  sh demoscript1.sh
+  499  sh demoscript1.sh filename motif
+  500  more wolaa.fasta\n
+  501  nano script2.sh\n
+  502  gedit script2.sh
+  503  chmod 755 script2.sh\n
+  504  >TVS98832.1 hypothetical protein COM42_008050 [Wolbachia pipientis]\n>XP_011564299.1 protein kinase [Wolbachia pipientis]\n>WP_001234567.1 protein [Escherichia coli]\n>WP_008899900.1 membrane protein [Wolbachia pipientis]\n
+  505  ./script2.sh wolaa.fasta\n
+  506  ls
+  507  cd script2.sh
+  508  pwd\n
+  509  ls\n
+  510  cd ~/Documents/Bioinfo\n
+  511  ls
+  512  ls
+  513  #/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"\n
+  514  #/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"\n\n# Script name: showfolder.sh\n\n# Définir le chemin du dossier\nDIRECTORY="/home/yourname/Document"\n\n# Vérifier si le dossier existe\nif [ ! -d "$DIRECTORY" ]; then\n    echo "Erreur : le dossier $DIRECTORY n'existe pas."\n    exit 1\nfi\n\n# Parcourir tous les fichiers et sous-dossiers\necho "Contenu du dossier $DIRECTORY :"\nfor item in "$DIRECTORY"/*; do\n    echo "$item"\ndone\n\nexit 0\n
+  515  cd ~\n
+  516  nano showfolder.sh\n
+  517  gedit showevennumber.sh &\n
+  518  chmod +x showevennumber.sh\n
+  519  ./showevennumber.sh\n
+  520  gedit showmonth.sh &\n
+  521  chmod +x showmonth.sh\n
+  522  ./showmonth.sh 3\n
+  523  ./showmonth.sh 12\n
+  524  ./showmonth.sh 7\n
+  525  ./showmonth.sh 15\n
+  526  ./showmonth.sh\n
+  527  cd ~/Downloads   # ou le dossier où le fichier est enregistré\n
+  528  cd ~/Downloads
+  529  ls
+  530  tar -xzvf fastafiles.tar.gz\n
+  531  ls
+  532  tar -xzvf fastafiles.tar.gz\n
+  533  mkdir Bioinformatics-Workflow
+  534  cd Bioinformatics-Workflow
+  535  mkdir data results scripts
+  536  ls
+  537  pip install module_name
+  538  pip install
+  539  pip install requests
+  540  python3 -m ensurepip --upgrade\n
+  541  pip3 --version\n
+  542  pip3 install requests
+  543  pip3 list
+  544  python final_challenge.py silent\n
+  545  final_challenge.py silent
+  546  pip install tensorflow matplotlib numpy pillow\n
+  547  pip3 install tensorflow matplotlib numpy pillow
+  548  pip3 install --upgrade pip
+  549  ls fastafiles\n
+  550  cd ~/Downloads
+  551  ls
+  552  ls fastafiles
+  553  ls fastafiles.tar
+  554  tar -xvf fastafiles.tar\n
+  555  ls\n
+  556  nano fasta_tools.sh\n
+  557  cd ~/Downloads
+  558  ls fastafiles.tar
+  559  touch fasta_tools.sh\n
+  560  chmod +x fasta_tools.sh\n
+  561  find ~ -type d -name "fastafiles" 2>/dev/null\n
+  562  ./fasta_tools.sh /Users/lilia/Downloads/fastafiles\n
+  563  ./fasta_tools.sh /Users/lassouedlilia/Downloads/fastafiles
+  564  ls ~/Downloads\n
+  565  ./fasta_tools.sh fastafiles\n
+  566  chmod +x fasta_tools.sh\n
+  567  ./fasta_tools.sh fastafiles\n
+  568  sed -n '1,200p' fasta_tools.sh\n
+  569  ls fastafiles\n
+  570  grep -R "^>" fastafiles\n
+  571  pip install tensorflow matplotlib numpy pillow\n
+  572  pip install --upgrade pip
+  573  /Users/lassouedlilia/PycharmProjects/PythonProject/.venv/bin/python /Users/lassouedlilia/PycharmProjects/PythonProject/projet diagnostic de peau.py 
+  574  /bin/bash -c "$(curl -fsSL 'https://code-with-me.global.jetbrains.com/E-T_qD89QUqchuEWoFGa0g/cwm-client-launcher-mac.sh'"?arch_type=$(uname -m)")"
+  575  cd ~/Documents\n
+  576  mkdir omics-part3\n
+  577  cd omics-part3\n
+  578  pwd\n
+  579  mkdir genomes scripts results\n
+  580  mkdir results/annotation results/orthofinder results/phylogeny results/upset\n
+  581  touch README.md requirements.txt\n
+  582  touch scripts/annotation.sh\ntouch scripts/orthofinder.sh\ntouch scripts/phylogeny.sh\ntouch scripts/upset.R\n
+  583  tree\n
+  584  chmod +x scripts/*.sh\n
+  585  mkdir tmp_genomes\ncd tmp_genomes\n
+  586  gunzip GCA_004354815.1_ASM435481v1_genomic.fna.gz
+  587  wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/004/354/815/GCA_004354815.1_ASM435481v1/GCA_004354815.1_ASM435481v1_genomic.fna.gz\n
+  588  ls\n
+  589  gunzip GCA_004354815.1_ASM435481v1_genomic.fna.gz\n
+  590  ls\n
+  591  GCA_004354815.1_ASM435481v1_genomic.fna\n
+  592  mv GCA_004354815.1_ASM435481v1_genomic.fna cCpun.fasta\nmv cCpun.fasta ../genomes/\n
+  593  ls ../genomes\nhead ../genomes/cCpun.fasta\n
+  594  prokka --version\n
+  595  conda --version\n
+  596  cd ~\ncurl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-arm64.sh\n
+  597  bash Miniconda3-latest-MacOSX-arm64.sh\n
+  598  conda --version\n
+  599  conda create -n omics_prokka -y\n
+  600  conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main\n
+  601  conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r\n
+  602  conda create -n omics_prokka -y\n
+  603  conda activate omics_prokka\n
+  604  conda install -c conda-forge -c bioconda prokka -y\n
+  605  conda deactivate\nconda remove -n omics_prokka --all -y\n
+  606  conda create -n omics_prokka python=3.9 perl=5.26 -y\n
+  607  conda activate omics_prokka\n
+  608  conda info --envs\n
+  609  conda create -n omics_prokka python=3.9 perl=5.26 -y\n
+  610  conda create -n omics_prokka -c conda-forge python=3.9 perl=5.26 -y\n
+  611  conda activate omics_prokka\n
+  612  conda create -n omics_prokka -c conda-forge python=3.9 -y\n
+  613  conda activate omics_prokka\n
+  614  conda install -c conda-forge -c bioconda prokka=1.14.6 -y\n
+  615  docker --version\n
+  616  docker --version\n
+  617  docker pull staphb/prokka:1.14.6\n
+  618  cd omics-part3\n
+  619  ls\n
+  620  find ~ -maxdepth 3 -type d -name "omics*"\n
+  621  cd ~/Documents/omics-part3\n
+  622  ls\n
+  623  docker run --rm \\n  -v $(pwd):/data \\n  staphb/prokka:1.14.6 \\n  prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  624  docker run --rm \\n  -v $(pwd):/data \\n  staphb/prokka:1.14.6 \\n  prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  625  cd ~/Documents/omics-part3\n
+  626  ls\n
+  627  docker run --rm \\n  --platform linux/amd64 \\n  -v $(pwd):/data \\n  staphb/prokka:1.14.6 \\n  prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  628  cp -R ~/Documents/omics-part3 /tmp/omics-part3\n
+  629  cd /tmp/omics-part3\n
+  630  ls\n
+  631  docker run --rm \\n  --platform linux/amd64 \\n  -v /tmp/omics-part3:/data \\n  staphb/prokka:1.14.6 \\n  prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  632  ls results/annotation/cCpun\n
+  633  mkdir -p results/orthofinder/input\n
+  634  cp results/annotation/cCpun/cCpun.faa results/orthofinder/input/\n
+  635  docker pull quay.io/biocontainers/orthofinder:2.5.5--pyhdfd78af_0\n
+  636  docker run --rm \\n  -v /tmp/omics-part3:/data \\n  quay.io/biocontainers/orthofinder:2.5.5--pyhdfd78af_0 \\n  orthofinder \\n  -f /data/results/orthofinder/input \\n  -o /data/results/orthofinder\n
+  637  docker pull quay.io/biocontainers/orthofinder:2.5.4--pyhdfd78af_1\n
+  638  docker pull quay.io/biocontainers/orthofinder:2.5.5\n
+  639  docker pull quay.io/biocontainers/orthofinder:2.5.4\n
+  640  docker pull quay.io/biocontainers/orthofinder-py:2.5.5--pyhdfd78af_0\n
+  641  docker pull biocontainers/orthofinder:v2.5.5_cv1\n
+  642  docker pull biocontainers/orthofinder:2.5.5_cv1\n
+  643  docker pull orthofinder/orthofinder:2.5.5\n
+  644  docker pull quay.io/biocontainers/orthofinder:2.5.5--py39h7cff6ad_0\n
+  645  conda activate omics_prokka\n
+  646  conda config --add channels conda-forge\nconda config --add channels bioconda\nconda config --set channel_priority strict\n
+  647  conda install orthofinder -y\n
+  648  orthofinder -h\n
+  649  orthofinder \\n  -f results/orthofinder/input \\n  -o results/orthofinder \\n  -t 1\n
+  650  ls results/orthofinder/input\n
+  651  rm -rf results/orthofinder\n
+  652  orthofinder \\n  -f results/orthofinder/input \\n  -o results/orthofinder \\n  -t 1\n
+  653  orthofinder \\n  -f results/orthofinder/input \\n  -o results/orthofinder \\n  -t 1 \\n  -a 1\n
+  654  cd ~/Documents/omics-part3
+  655  ls results/orthofinder/input\n
+  656  cd ~/Documents/omics-part3\n
+  657  mkdir -p results/orthofinder/input\n
+  658  ls results/orthofinder\n
+  659  results/annotation/cCpun/cCpun.faa\n
+  660  ls results/annotation\n
+  661  find . -name "cCpun.faa"\n
+  662  ls genomes\n
+  663  mkdir -p results/annotation\n
+  664  prokka \\n  --outdir results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  genomes/cCpun.fasta\n
+  665  which prokka\n
+  666  conda install -c conda-forge -c bioconda prokka\n
+  667  data/\n└── orthogroups/\n    ├── N0.tsv\n    ├── N1.tsv\n    ├── N2.tsv\n    ├── N3.tsv\n    └── N4.tsv\n
+  668  pwd\n
+  669  mkdir -p data/orthogroups\n
+  670  ls data\n
+  671  history
+  672  which prokka
+  673  pwd
+  674  ls -al
+  675  chmod --help
+  676  man chmod
+  677  ls
+  678  ls -al
+  679  pwd
+  680  chmod -R go+rw /Users/lassouedlilia/Documents\n
+  681  pwd
+  682  ls - al
+  683  ls -al
+  684  cd Documents
+  685  ls -al
+  686  cd ~/Documents/omics-part3\n
+  687  ls
+  688  docker run -- \ --platform linux/amd64 \ -v $(pwd):/data \ staphb/prokka:1.14.6 \ prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  689  docker run --rm \\n  --platform linux/amd64 \\n  -v $(pwd):/data \\n  staphb/prokka:1.14.6 \\n  prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  690  docker run --rm \\n  --platform linux/amd64 \\n  -v $(pwd):/data \\n  staphb/prokka:1.14.6 \\n  prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  691  ls -al
+  692  ls -al /
+  693  ls -al
+  694  ls -al /
+  695  ls /tmp/omics-part3/results/annotation/cCpun\n
+  696  ls -la \n
+  697  ls -al tmp_genomes
+  698  ls -al genomes
+  699  which orthofinder\n
+  700  find -name orthofinder /tmp
+  701  find / -name "orthofinder*"
+  702  more /Users/lassouedlilia/Documents/omics-part3/scripts/orthofinder.sh
+  703  cat /Users/lassouedlilia/Documents/omics-part3/scripts/orthofinder.sh
+  704  ls -al /Users/lassouedlilia/yes/pkgs/orthofinder-3.0.1b1-hdfd78af_0/bin/orthofinder
+  705  ls
+  706  docker run --rm \\n  -v /tmp/omics-part3:/data \\n  genomehubs/orthofinder:latest \\n  orthofinder \\n  -f /data/results/orthofinder/input \\n  -o /data/results/orthofinder\n
+  707  history
+  708  history | grep prokka\n
+  709  history 1000\n
+  710  history
+  711  ls
+  712  cd omics-part3
+  713  cd omics-part3\n
+  714  cd ~/Documents/omics-part3\n
+  715  ls
+  716  history
+  717  histsize = 1000
+  718  history | -n1000
+  719  history | -n 1000
+  720  history | tail -n 1000
+  721  history | tail -n 100000
+  722  history | tail -n 100000
+  723  cd
+  724  cd /private/etc/hosts
+  725  cd /private/etc/hosts
+  726  ssh master2027@10.201.27.2
+  727  ssh master2027@10.201.27.2
+  728  scp -P 222 -r master2027@163.5.3.64:/home/master2027/students/llassoued/SRR1552455_fastqc.html .
+  729  brew services start mysql
+  730  brew list | grep mysql
+  731  brew services start mysql@9.7
+  732  brew services start mysql@8.4
+  733  brew services start mysql@8.0
+  734  which mysql\nmysql --version
+  735  which mysql
+  736  mysql --version
+  737  ls /usr/local/mysql
+  738  mysql - u root -p
+  739  brew services start mysql
+  740  pip install pymysql
+  741  ls
+  742  pip install cryptography
+  743  python script.py
+  744  python SQL.py
+  745  pip install streamlit
+  746  streamlit run suite SQL.py
+  747  brew install mongosh
+  748  mongosh "mongodb+srv://cluster0.b6hsrmi.mongodb.net/" --apiVersion 1 --username Lilia
+  749  node -v
+  750  mkdir mongo-node && cd mongo-node
+  751  npm init -y
+  752  npm install mongodb
+  753  cp ~/Downloads/index.js ~/mongo-node/index.js
+  754  exit
+  755  pip install pymongo
+  756  pip install openai-whisper\nwhisper "Capsaïcine__Le_Paradoxe.mp4" --language French --model small
+  757  conda --version
+  758  conda update conda
+  759  conda --version
+  760  conda env create \\n  --name rachis-qiime2-2026.7 \\n  --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2026.7/qiime2/released/rachis-qiime2-linux-64-conda.yml
+  761  uname -m
+  762  conda update conda
+  763  CONDA_SUBDIR=osx-64 conda env create \\n  --name rachis-qiime2-2026.7 \\n  --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2026.7/qiime2/released/rachis-qiime2-osx-64-conda.yml
+  764  CONDA_SUBDIR=osx-64 conda env create \\n  --name qiime2-amplicon-2024.10 \\n  --file https://data.qiime2.org/distro/amplicon/qiime2-amplicon-2024.10-py310-osx-conda.yml
+  765  docker pull quay.io/qiime2/amplicon:2024.10
+  766  docker run --rm quay.io/qiime2/amplicon:2024.10 qiime info
+  767  mkdir qiime2-moving-pictures-tutorial\ncd qiime2-moving-pictures-tutorial
+  768  wget -O "sample-metadata.tsv" \\n  "https://data.qiime2.org/2024.10/tutorials/moving-pictures/sample_metadata.tsv"
+  769  mkdir emp-single-end-sequences\n\nwget -O "emp-single-end-sequences/barcodes.fastq.gz" \\n  "https://data.qiime2.org/2024.10/tutorials/moving-pictures/emp-single-end-sequences/barcodes.fastq.gz"\n\nwget -O "emp-single-end-sequences/sequences.fastq.gz" \\n  "https://data.qiime2.org/2024.10/tutorials/moving-pictures/emp-single-end-sequences/sequences.fastq.gz"
+  770  ls emp-single-end-sequences/\nls *.tsv
+  771  alias qiime='docker run --rm -v $(pwd):/data -w /data quay.io/qiime2/amplicon:2024.10 qiime'
+  772  qiime tools import \\n  --type EMPSingleEndSequences \\n  --input-path emp-single-end-sequences \\n  --output-path emp-single-end-sequences.qza
+  773  qiime tools peek emp-single-end-sequences.qza
+  774  qiime demux emp-single \\n  --i-seqs emp-single-end-sequences.qza \\n  --m-barcodes-file sample-metadata.tsv \\n  --m-barcodes-column barcode-sequence \\n  --o-per-sample-sequences demux.qza \\n  --o-error-correction-details demux-details.qza
+  775  qiime demux summarize \\n  --i-data demux.qza \\n  --o-visualization demux.qzv
+  776  xcode-select --install
+  777  git --version
+  778  git clone https://github.com/SupBiotech-MSc2/LASSOUED_MOUSQUES_SCHERRER.git
+  779  ls 
+  780  cd LASSOUED_MOUSQUES_SCHERRER
+  781  ls
+  782  git status
+  783  cat protocol.md
+  784  git status
+  785  git add protocol.md
+  786  cat protocol.md
+  787  git add protocol.md
+  788  git status
+  789  git commit -m "feat : modification essai  lilia"
+  790  git config --global user.name "lilia lassoued"
+  791  cat protocol.md
+  792  git push
+  793  git push
+  794  git push
+  795  conda --version
+  796  conda --version
+  797  cd ~/single-cell
+  798  cd ~/single cell
+  799  singlecell
+  800  singlecell
+  801  cd ~/single cell
+  802  cd ~/supbiotech
+  803  mkdir ~/supbiotech
+  804  cd ~/supbiotech
+  805  open.
+  806  open .
+  807  ls
+  808  ls DATA
+  809  conda env create -f environment.yml
+  810  conda activate supbiotech-sc
+  811  python -m ipykernel install --user --name skinwound --display-name "Python (skinwound)"
+  812  python -c "import scanpy; print(scanpy.__version__)"
+  813  jupyter lab
+  814  conda --version
+  815  CONDA_SUBDIR=osx-64 conda env create \\n  --name rachis-qiime2-2026.7 \\n  --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2026.7/qiime2/released/rachis-qiime2-osx-64-conda.yml\nconda activate rachis-qiime2-2026.7\nconda config --env --set subdir osx-64
+  816  conda deactivate\nconda activate rachis-qiime2-2026.7\nqiime info
+  817  uname -m
+  818  softwareupdate --install-rosetta --agree-to-license
+  819  CONDA_SUBDIR=osx-64 conda env create \\n  --name rachis-qiime2-2026.7 \\n  --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2026.7/qiime2/released/rachis-qiime2-osx-64-conda.yml
+  820  conda config --show channel_priority
+  821  conda config --set channel_priority flexible\nconda clean --all -y
+  822  CONDA_SUBDIR=osx-64 conda env create \\n  --name rachis-qiime2-2026.7 \\n  --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2026.7/qiime2/released/rachis-qiime2-osx-64-conda.yml
+  823  conda activate rachis-qiime2-2026.7\nconda config --env --set subdir osx-64\nqiime info
+  824  cd ~/Desktop
+  825  mkdir lilia_moving_picture
+  826  cd lilia_moving_picture
+  827  curl -L -o sample-metadata.tsv \\n  'https://moving-pictures-tutorial.readthedocs.io/en/2026.7/data/moving-pictures/sample-metadata.tsv'
+  828  curl -L -o emp-single-end-sequences.zip \\n  'https://moving-pictures-tutorial.readthedocs.io/en/2026.7/data/moving-pictures/emp-single-end-sequences.zip'
+  829  unzip -d emp-single-end-sequences emp-single-end-sequences.zip
+  830  ls emp-single-end-sequences
+  831  qiime metadata tabulate \\n  --m-input-file sample-metadata.tsv \\n  --o-visualization sample-metadata-viz.qzv
+  832  qiime tools import \\n  --type EMPSingleEndSequences \\n  --input-path emp-single-end-sequences \\n  --output-path emp-single-end-sequences.qza
+  833  qiime tools peek emp-single-end-sequences.qza
+  834  grep -v '^#' sample-metadata.tsv | tail -n +2 | wc -l
+  835  for col in body-site subject year days-since-experiment-start; do\n  echo "== $col"\n  n=$(head -1 sample-metadata.tsv | tr '\t' '\n' | grep -n -x "$col" | cut -d: -f1)\n  grep -v '^#' sample-metadata.tsv | tail -n +2 | cut -f$n | sort | uniq -c\ndone
+  836  head -1 sample-metadata.tsv | tr '\t' '\n'
+  837  n=$(head -1 sample-metadata.tsv | tr '\t' '\n' | grep -n -x "days-since-experiment-start" | cut -d: -f1)\ngrep -v '^#' sample-metadata.tsv | tail -n +2 | cut -f$n | sort -n | uniq -c
+  838  grep -v '^#' sample-metadata.tsv | tail -n +2 | awk -F'\t' '{gsub(/\r/,""); print $NF}' | sort -n | uniq -c
+  839  qiime demux emp-single \\n  --i-seqs emp-single-end-sequences.qza \\n  --m-barcodes-file sample-metadata.tsv \\n  --m-barcodes-column barcode-sequence \\n  --o-per-sample-sequences demux.qza \\n  --o-error-correction-details demux-details.qza
+  840  qiime demux summarize \\n  --i-data demux.qza \\n  --o-visualization demux.qzv
+  841  qiime tools view demux.qzv
+  842  qiime quality-filter q-score \\n  --i-demux demux.qza \\n  --o-filtered-sequences demux-filtered.qza \\n  --o-filter-stats demux-filter-stats.qza
+  843  qiime deblur denoise-16S \\n  --i-demultiplexed-seqs demux-filtered.qza \\n  --p-trim-length 120 \\n  --p-sample-stats \\n  --o-representative-sequences rep-seqs-deblur.qza \\n  --o-table table-deblur.qza \\n  --o-stats deblur-stats.qza
+  844  qiime metadata tabulate \\n  --m-input-file demux-filter-stats.qza \\n  --o-visualization demux-filter-stats.qzv
+  845  qiime deblur visualize-stats \\n  --i-deblur-stats deblur-stats.qza \\n  --o-visualization deblur-stats.qzv
+  846  mv table-deblur.qza table.qza\nmv rep-seqs-deblur.qza rep-seqs.qza
+  847  qiime tools view deblur-stats.qzv
+  848  mv table-deblur.qza table.qza\nmv rep-seqs-deblur.qza rep-seqs.qza
+  849  ls -lh table.qza rep-seqs.qza
+  850  qiime feature-table summarize \\n  --i-table table.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --o-summary table.qzv \\n  --o-feature-frequencies feature-frequencies.qza \\n  --o-sample-frequencies sample-frequencies.qza
+  851  qiime feature-table tabulate-seqs \\n  --i-data rep-seqs.qza \\n  --o-visualization rep-seqs.qzv
+  852  qiime tools view table.qzv
+  853  qiime phylogeny align-to-tree-mafft-fasttree \\n  --i-sequences rep-seqs.qza \\n  --o-alignment aligned-rep-seqs.qza \\n  --o-masked-alignment masked-aligned-rep-seqs.qza \\n  --o-tree unrooted-tree.qza \\n  --o-rooted-tree rooted-tree.qza
+  854  grep -E "L3S|L2S309" sample-metadata.tsv | cut -f1-6
+  855  qiime diversity core-metrics-phylogenetic \\n  --i-phylogeny rooted-tree.qza \\n  --i-table table.qza \\n  --p-sampling-depth 1329 \\n  --m-metadata-file sample-metadata.tsv \\n  --output-dir core-metrics-results
+  856  qiime diversity alpha-group-significance \\n  --i-alpha-diversity core-metrics-results/faith_pd_vector.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --o-visualization core-metrics-results/faith-pd-group-significance.qzv
+  857  qiime diversity alpha-group-significance \\n  --i-alpha-diversity core-metrics-results/evenness_vector.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --o-visualization core-metrics-results/evenness-group-significance.qzv
+  858  qiime tools view core-metrics-results/faith-pd-group-significance.qzv
+  859  qiime tools view core-metrics-results/evenness-group-significance.qzv
+  860  qiime diversity beta-group-significance \\n  --i-distance-matrix core-metrics-results/unweighted_unifrac_distance_matrix.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --m-metadata-column body-site \\n  --p-pairwise \\n  --o-visualization core-metrics-results/unweighted-unifrac-body-site-significance.qzv
+  861  qiime diversity beta-group-significance \\n  --i-distance-matrix core-metrics-results/unweighted_unifrac_distance_matrix.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --m-metadata-column subject \\n  --p-pairwise \\n  --o-visualization core-metrics-results/unweighted-unifrac-subject-group-significance.qzv
+  862  qiime tools view core-metrics-results/unweighted-unifrac-body-site-significance.qzv
+  863  qiime tools view core-metrics-results/unweighted-unifrac-subject-group-significance.qzv
+  864  qiime emperor plot \\n  --i-pcoa core-metrics-results/unweighted_unifrac_pcoa_results.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --p-custom-axes days-since-experiment-start \\n  --o-visualization core-metrics-results/unweighted-unifrac-emperor-days-since-experiment-start.qzv
+  865  qiime emperor plot \\n  --i-pcoa core-metrics-results/bray_curtis_pcoa_results.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --p-custom-axes days-since-experiment-start \\n  --o-visualization core-metrics-results/bray-curtis-emperor-days-since-experiment-start.qzv
+  866  qiime tools view core-metrics-results/unweighted_unifrac_emperor.qzv
+  867  qiime tools view core-metrics-results/weighted_unifrac_emperor.qzv
+  868  qiime diversity alpha-rarefaction \\n  --i-table table.qza \\n  --i-phylogeny rooted-tree.qza \\n  --p-max-depth 4000 \\n  --m-metadata-file sample-metadata.tsv \\n  --o-visualization alpha-rarefaction.qzv
+  869  qiime tools view alpha-rarefaction.qzv
+  870  curl -L -o reference-sequences.qza \\n  'https://moving-pictures-tutorial.readthedocs.io/en/2026.7/data/moving-pictures/reference-sequences.qza'
+  871  curl -L -o reference-taxonomy.qza \\n  'https://moving-pictures-tutorial.readthedocs.io/en/2026.7/data/moving-pictures/reference-taxonomy.qza'
+  872  qiime feature-classifier fit-classifier-naive-bayes \\n  --i-reference-reads reference-sequences.qza \\n  --i-reference-taxonomy reference-taxonomy.qza \\n  --o-classifier suboptimal-16S-rRNA-classifier.qza
+  873  qiime feature-classifier classify-sklearn \\n  --i-classifier suboptimal-16S-rRNA-classifier.qza \\n  --i-reads rep-seqs.qza \\n  --o-classification taxonomy.qza
+  874  qiime metadata tabulate \\n  --m-input-file taxonomy.qza \\n  --o-visualization taxonomy.qzv
+  875  qiime taxa barplot \\n  --i-table table.qza \\n  --i-taxonomy taxonomy.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --o-visualization taxa-bar-plots.qzv
+  876  qiime tools view taxa-bar-plots.qzv
+  877  qiime feature-table filter-samples \\n  --i-table table.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --p-where '[body-site]="gut"' \\n  --o-filtered-table gut-table.qza
+  878  qiime composition ancombc \\n  --i-table gut-table.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --p-formula subject \\n  --o-differentials ancombc-subject.qza
+  879  qiime composition da-barplot \\n  --i-data ancombc-subject.qza \\n  --o-visualization da-barplot-subject.qzv
+  880  qiime tools view da-barplot-subject.qzv
+  881  qiime tools export --input-path ancombc-subject.qza --output-path ancombc-export\nqiime tools export --input-path taxonomy.qza --output-path taxonomy-export
+  882  python - <<'EOF'\nimport pandas as pd\nd = 'ancombc-export/'\nlfc = pd.read_csv(d + 'lfc_slice.csv', index_col=0).iloc[:, -1]\nq = pd.read_csv(d + 'q_val_slice.csv', index_col=0).iloc[:, -1]\ntax = pd.read_csv('taxonomy-export/taxonomy.tsv', sep='\t', index_col=0)['Taxon']\ndf = pd.DataFrame({'LFC': lfc, 'q': q}).join(tax)\nsig = df[df.q < 0.05].sort_values('LFC')\nsig['Taxon'] = sig['Taxon'].str.replace(r'[a-z]__', '', regex=True)\nsig['Plus abondante chez'] = sig['LFC'].apply(lambda x: 'subject-2' if x > 0 else 'subject-1')\npd.set_option('display.max_colwidth', None, 'display.width', 300, 'display.max_rows', 500)\nprint(len(sig), 'ASV significatives (q < 0.05) sur', len(df))\nprint(sig.round(4))\nEOF
+  883  qiime taxa collapse \\n  --i-table gut-table.qza \\n  --i-taxonomy taxonomy.qza \\n  --p-level 6 \\n  --o-collapsed-table gut-table-l6.qza
+  884  qiime composition ancombc \\n  --i-table gut-table-l6.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --p-formula subject \\n  --o-differentials l6-ancombc-subject.qza
+  885  qiime composition da-barplot \\n  --i-data l6-ancombc-subject.qza \\n  --p-significance-threshold 0.05 \\n  --p-level-delimiter ';' \\n  --o-visualization l6-da-barplot-subject.qzv
+  886  qiime tools export --input-path l6-ancombc-subject.qza --output-path l6-ancombc-export
+  887  python - <<'EOF'\nimport pandas as pd\nd = 'l6-ancombc-export/'\nlfc = pd.read_csv(d + 'lfc_slice.csv', index_col=0).iloc[:, -1]\nq = pd.read_csv(d + 'q_val_slice.csv', index_col=0).iloc[:, -1]\ndf = pd.DataFrame({'LFC': lfc, 'q': q})\ndf.index = df.index.str.replace(r'[a-z]__', '', regex=True)\nsig = df[df.q < 0.05].sort_values('LFC')\nsig['Plus abondant chez'] = sig['LFC'].apply(lambda x: 'subject-2' if x > 0 else 'subject-1')\npd.set_option('display.max_colwidth', None, 'display.width', 300, 'display.max_rows', 500)\nprint(len(sig), 'genres significatifs (q < 0.05) sur', len(df))\nprint(sig.round(4))\nEOF
+  888  ls -ahrlt
+  889  qiime composition da-barplot \\n  --i-data l6-ancombc-subject.qza \\n  --p-significance-threshold 0.05 \\n  --p-level-delimiter ';' \\n  --o-visualization l6-da-barplot-subject.qzv
+  890  qiime composition da-barplot \\n  --i-data l6-ancombc-subject.qza \\n  --o-visualization l6-da-barplot-subject.qzv
+  891  qiime tools view l6-da-barplot-subject.qzv
+  892  qiime tools view l6-da-barplot-subject.qzv
+  893  ls -ahrlt
+  894  ls core-metrics-results
+  895  qiime demux emp-single \\n  --i-seqs emp-single-end-sequences.qza \\n  --m-barcodes-file sample-metadata.tsv \\n  --m-barcodes-column barcode-sequence \\n  --o-per-sample-sequences demux.qza \\n  --o-error-correction-details demux-details.qza
+  896  conda activate rachis-qiime2-2026.7
+  897  cd ~/Desktop/lilia_moving_picture
+  898  qiime tools view table.qzv
+  899  qiime tools view core-metrics-results/faith-pd-group-significance.qzv
+  900  ls core-metrics-results
+  901  qiime tools view core-metrics-results/evenness-group-significance.qzv
+  902  mkdir -p ~/session2\ncd ~/session2\ngit clone https://github.com/<lilassoued19-cyber>/protocol-library.git 2>&1 | tee -a worklog-lilia-s2.txt\ncd protocol-library\ngit remote add upstream https://github.com/SupBiotech-MSc2/protocol-library.git\ngit remote -v 2>&1 | tee -a ../worklog-lilia-s2.txt
+  903  git clone https://github.com/lilassoued19-cyber/protocol-library.git 2>&1 | tee -a worklog-lilia-s2.txt\ncd protocol-library\ngit remote add upstream https://github.com/SupBiotech-MSc2/protocol-library.git\ngit remote -v 2>&1 | tee -a ../worklog-lilia-s2.txt
+Switched to a new branch 'docs/add-lilassoued19-cyber'
+On branch docs/add-lilassoued19-cyber
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	contributors/lilassoued19-cyber.md
+
+nothing added to commit but untracked files present (use "git add" to track)
+diff --git a/contributors/lilassoued19-cyber.md b/contributors/lilassoued19-cyber.md
+new file mode 100644
+index 0000000..91ab153
+--- /dev/null
++++ b/contributors/lilassoued19-cyber.md
+@@ -0,0 +1,6 @@
++# lilassoued19-cyber
++
++- **Name:** Lilia Lassoued
++- **GitHub:** @lilassoued19-cyber
++- **Group:** LASSOUED_MOUSQUES_SCHERRER
++- **Favourite technique:** "qPCR, because it turns DNA into numbers"
+[docs/add-lilassoued19-cyber 4211dd7] docs: add lilassoued19-cyber to contributors
+ 1 file changed, 6 insertions(+)
+ create mode 100644 contributors/lilassoued19-cyber.md
+remote: 
+remote: Create a pull request for 'docs/add-lilassoued19-cyber' on GitHub by visiting:        
+remote:      https://github.com/lilassoued19-cyber/protocol-library/pull/new/docs/add-lilassoued19-cyber        
+remote: 
+To https://github.com/lilassoued19-cyber/protocol-library.git
+ * [new branch]      docs/add-lilassoued19-cyber -> docs/add-lilassoued19-cyber
+origin	https://github.com/lilassoued19-cyber/protocol-library.git (fetch)
+origin	https://github.com/lilassoued19-cyber/protocol-library.git (push)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (fetch)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (push)
+From https://github.com/SupBiotech-MSc2/protocol-library
+ * [new branch]      main       -> upstream/main
+0ae5438 Merge pull request #34 from lilassoued19-cyber/docs/add-lilassoued19-cyber
+10c56bb Merge pull request #39 from Kamgnwo-A/docs/add-Kamgnwo-A
+1a9b14c Merge pull request #32 from auroresch09/docs/add-auroresch09
+07eed6c Merge pull request #33 from HasAbdoul/docs/add-HasAbdoul
+0321a1a Merge pull request #35 from etsekomlanfernand-stack/docs/add-etsekomlanfernand-stack
+82e5222 Merge pull request #40 from Dylan430122/docs/add-Dylan430122
+45a2b0f Merge pull request #43 from theobatardiere/docs/add-theobatardiere
+16390d3 Merge pull request #47 from AnnxSooxx/docs/add-AnnxSooxx
+d127b54 Merge pull request #31 from korantinlp-byte/docs/add-korantinlp-byte
+4656194 Merge pull request #27 from adrnga7/docs/adrnga7
+940e89e docs: add AnnxSooxx to contributors
+a27e3fa docs: add theobatardiere to contributors
+bde40bb docs: set group number to 2 for Dylan430122
+ec5a8fa docs: add Kamgnwo-A to contributors
+cecf04d Delete contributors/add-korantinlp-byte.md
+e928145 merge: keep korantinlp-byte contributor file
+4211dd7 docs: add lilassoued19-cyber to contributors
+56afb01 docs: correct group number for Dylan430122
+f3ecc2f Delete contributors/korantinlp-byte.md
+186b56a docs: add korantinlp-byte to contributors
+c6983f7 docs: add Dylan430122 to contributors
+51c076c docs: add korantinlp-byte to contributors
+093829d docs: add etsekomlanfernand-stack to contributors
+1948683 docs: add HasAbdoul to contributors
+8dfa67c Merge pull request #29 from damienp95/docs/add-damienp95
+4d3510b docs: add korantinlp-byte to contributors
+8f08499 docs: add korantinlp-byte to contributors
+54dba14 docs: add damienp95 to contributors
+f7aec28 docs: add auroresch09 to contributors
+a8da6ac Merge pull request #26 from VictorLitaize/docs/add-VictorLitaize
+8bbac2d docs: add adrnga7 to contributors
+ab2a18d docs: fix title in contributor file
+eac4541 docs: add VictorLitaize to contributors
+ contributors/AnnxSooxx.md               | 6 ++++++
+ contributors/Dylan430122.md             | 6 ++++++
+ contributors/HasAbdoul.md               | 6 ++++++
+ contributors/Kamgnwo-A.md               | 5 +++++
+ contributors/VictorLitaize.md           | 6 ++++++
+ contributors/adrnga7.md                 | 6 ++++++
+ contributors/auroresch09.md             | 6 ++++++
+ contributors/damienp95.md               | 6 ++++++
+ contributors/etsekomlanfernand-stack.md | 6 ++++++
+ contributors/korantinlp-byte.md         | 6 ++++++
+ contributors/lilassoued19-cyber.md      | 6 ++++++
+ contributors/theobatardiere.md          | 6 ++++++
+ 12 files changed, 71 insertions(+)
+Updating 74e1ec2..0ae5438
+Fast-forward
+ contributors/AnnxSooxx.md               | 6 ++++++
+ contributors/Dylan430122.md             | 6 ++++++
+ contributors/HasAbdoul.md               | 6 ++++++
+ contributors/Kamgnwo-A.md               | 5 +++++
+ contributors/VictorLitaize.md           | 6 ++++++
+ contributors/adrnga7.md                 | 6 ++++++
+ contributors/auroresch09.md             | 6 ++++++
+ contributors/damienp95.md               | 6 ++++++
+ contributors/etsekomlanfernand-stack.md | 6 ++++++
+ contributors/korantinlp-byte.md         | 6 ++++++
+ contributors/lilassoued19-cyber.md      | 6 ++++++
+ contributors/theobatardiere.md          | 6 ++++++
+ 12 files changed, 71 insertions(+)
+ create mode 100644 contributors/AnnxSooxx.md
+ create mode 100644 contributors/Dylan430122.md
+ create mode 100644 contributors/HasAbdoul.md
+ create mode 100644 contributors/Kamgnwo-A.md
+ create mode 100644 contributors/VictorLitaize.md
+ create mode 100644 contributors/adrnga7.md
+ create mode 100644 contributors/auroresch09.md
+ create mode 100644 contributors/damienp95.md
+ create mode 100644 contributors/etsekomlanfernand-stack.md
+ create mode 100644 contributors/korantinlp-byte.md
+ create mode 100644 contributors/lilassoued19-cyber.md
+ create mode 100644 contributors/theobatardiere.md
+To https://github.com/lilassoued19-cyber/protocol-library.git
+   74e1ec2..0ae5438  main -> main
+remote: 
+remote: Create a pull request for 'feat/bradford-assay-protocol' on GitHub by visiting:        
+remote:      https://github.com/lilassoued19-cyber/protocol-library/pull/new/feat/bradford-assay-protocol        
+remote: 
+To https://github.com/lilassoued19-cyber/protocol-library.git
+ * [new branch]      feat/bradford-assay-protocol -> feat/bradford-assay-protocol
+    1  touch book/science
+    2  touch book/technology
+    3  ls book
+    4  cd
+    5  ls book
+    6  rm *
+    7  cd book
+    8  pwd
+    9  mkdir art science technology 
+   10  ls
+   11  rm *
+   12  mkdir art science technology
+   13  cd science
+   14  ls
+   15  rm -f * 
+   16  ls
+   17  mkdir art science technology
+   18  ls
+   19  cd science
+   20  mkdir biology chemistry maths
+   21  ls
+   22  cd biology 
+   23  mkdir molecular biology
+   24  ls
+   25  rm molecular biology
+   26  ls 
+   27  rm molecular
+   28  ls
+   29  rm biology
+   30  ls
+   31  rm -f biology
+   32  ls
+   33  rm -r biology
+   34  ls
+   35  mv molecular molecularbiology
+   36  ls
+   37  cd technology 
+   38  pwd
+   39  cd ..
+   40  cd ..
+   41  cd technology
+   42  touch book1 book2 book3 book4 tech1 tech2 bk1 bk2 math1 math2
+   43  ls
+   44  mv technology chemistry 
+   45  ls
+   46  cd ..
+   47  mv technology chemistry
+   48  ls
+   49  cd chemistry
+   50  ls
+   51  mv bk1 ch1
+   52  ls
+   53  cp -r chemistry maths
+   54  cd ..
+   55  cp -r chemistry maths
+   56  ls
+   57  cd maths
+   58  ls
+   59  cd ..
+   60  mv molecularbiology art
+   61  ls
+   62  tree -L 3
+   63  rm *
+   64  ls
+   65  rm * -f
+   66  ls
+   67  cat file1
+   68  cat > file1
+   69  cat > fruits.txt
+   70  cat > fruits.txt <<EOF\n1, apple\n2, banana\n3, grape\n4, mango\n5, pineapple\n6, banana\n7, orange\n8, apple\nEOF\n
+   71  ls
+   72  cat fruits.txt\n
+   73  grep "apple" fruits.txt\n
+   74  grep -w "apple" fruits.txt\n
+   75  grep -o "banana" fruits.txt | wc -l\n
+   76  grep -v "grape" fruits.txt\n
+   77  awk -F, '{print $1}' fruits.txt\n
+   78  awk -F, '{print $1, $1*$1}' fruits.txt\n
+   79  /Users/lassouedlilia/Downloads/sequences.fasta 
+   80  ls
+   81  less sequences.fasta\n# ou\nmore sequences.fasta\n# ou\ncat sequences.fasta\n
+   82  less sequences.fasta
+   83  su
+   84  /opt/homebrew/Cellar/gedit/48.1_1/bin/gedit ; exit;
+   85  man gzip
+   86  man ls
+   87  man ls
+   88  man rm
+   89  pwd
+   90  ls
+   91  ls -l
+   92  ls -lr
+   93  ls -lR
+   94  man ls
+   95  ls -l
+   96  ls -lr
+   97  cd demolinux
+   98  ls -lR
+   99  ls -lh
+  100  ls -l
+  101  man wc
+  102  find . ngswork
+  103  ..
+  104  cd cd ..
+  105  cd ..
+  106  ls
+  107  cd ngswork
+  108  ls -l
+  109  head -10 ERR000001_1.fastq
+  110  head -15 ERR000001_1.fastq
+  111  tail -10 ERR000001_1.fastq
+  112  tail ERR000001_1.fastq
+  113  man tail
+  114  ls /var/log
+  115  tail -10 /var/log/install.log
+  116  tail -f /var/log/install.log
+  117  wc -l
+  118  wc -l ERR000001_1.fastq
+  119  wc -c ERR000001_1.fastq
+  120  man grep
+  121  grep “CCCCTTAAAAA” ERR000001_1.fastq 
+  122  grep “@ERR00001” ERR0000001_1.fastq 
+  123  ls
+  124  head -15 ERR000001_1.fastq
+  125  grep "GAACTAAGTGAACTGAAACATCTAAGTAACTTAAGG" ERR000001_1.fastq
+  126  grep "GAACTAAGTGAACTGAAACATCTAAGTAACTTAAGG" ERR000001_1.fastq 
+  127  grep "GAACTAAGTGAACTGAAACATCTAAGTAACTTAAGG" ERR000001_1.fastq |wc -l
+  128  ls -al
+  129  history -150
+  130  history -300
+  131  cd ../demolinux
+  132  ls -al
+  133  cd ..
+  134  ls -l
+  135  pwd
+  136  mkdir demolinux
+  137  ls --help
+  138  ls --
+  139  man ls
+  140  ls
+  141  ls -l
+  142  man ls
+  143  man inode
+  144  pwd
+  145  cd demolinux
+  146  pwd
+  147  history
+  148  pwd
+  149  cd demolinux
+  150  ls -l
+  151  cd ..
+  152  pwd
+  153  cd ..
+  154  pwd
+  155  cd demolinux
+  156  cd /Users/lassouedlilia/demolinux
+  157  ls
+  158  ls -l
+  159  echo bonjour lilia
+  160  echo bonjour lilia >new_file1
+  161  ls -l
+  162  cat new_file1
+  163  cat gene4
+  164  ls -l
+  165  ls -la
+  166  touch .gene5
+  167  ls -l
+  168  ls -al
+  169  rm gene5
+  170  rm .gene5
+  171  ls -al
+  172  mkdir engineering
+  173  ls
+  174  mkdir science
+  175  mkdir social
+  176  ls
+  177  cd engineering
+  178  mkdir computerscience
+  179  mkdir electricity
+  180  mkdir process
+  181  ls
+  182  ls -l
+  183  cd ../science
+  184  mkdir biology
+  185  mkdir chemistry
+  186  mkdir maths
+  187  mkdir physics
+  188  cd ../social
+  189  mkdir communication
+  190  mkdir english 
+  191  mkdir management 
+  192  cd ../english
+  193  cd english 
+  194  mkdir advance
+  195  mkdir beginner
+  196  mkdir intermediate
+  197  ls -l
+  198  cd ..
+  199  cd ../science/biology
+  200  ls -l
+  201  touch biology.txt
+  202  touch cellular.txt
+  203  touch electromagnetism.txt
+  204  touch maths3.txt
+  205  touch mechanics.txt
+  206  touch molecularbiology.txt
+  207  touch thermodynamics.txt
+  208  ls -l
+  209  cp maths3.txt ../maths/maths1.txt
+  210  cd ../maths
+  211  ls -l
+  212  cp maths1.txt maths2.txt
+  213  ls -l
+  214  cd ~
+  215  pwd
+  216  ls -lR
+  217  pwd
+  218  cd demolinux
+  219  ls -lR
+  220  tree
+  221  man ls
+  222  find . -type d\n 
+  223  history
+  224  history -40
+  225  history -80
+  226  ls -l  science/physics
+  227  cd science/biology
+  228  ls -l
+  229  mv electromagnetism.txt ../physics/
+  230  ls -l
+  231  ls ../physics
+  232  mv mechanics.txt ../physics/
+  233  mv thermodynamics ../physics/
+  234  mv thermodynamics.txt ../physics
+  235  ls -l
+  236  ls -l ../physics
+  237  man ls
+  238   ls -l
+  239  ls -a
+  240  cd ..
+  241  cd ..
+  242  cd ..
+  243  ls -a
+  244  mkdir ngswork
+  245  ls
+  246  pwd
+  247  cd ngswork
+  248  pwd
+  249  brew install wget
+  250  wget
+  251  pwd
+  252  wget
+  253  sudo apt-get install wget
+  254  brew
+  255  brew install wget
+  256  brew
+  257  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+  258  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR000/ERR000001/ERR000001_1.fastq.gz
+  259  brew install wget
+  260  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR000/ERR000001/ERR000001_1.fastq.gz
+  261  sudo apt-get install wget
+  262  echo $PATH
+  263  export PATH=$PATH:/opt/homebrew/bin
+  264  brew install wget
+  265  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR000/ERR000001/ERR000001_1.fastq.gz
+  266   ls -lh
+  267  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR000/ERR000001/ERR000001_1.fastq.gz
+  268  ls -lh
+  269  gzip -d ERR000001_1.fastq.gz
+  270  ls -lh
+  271  rmtouch ERR000001_1.fastq.gz.1
+  272  rm -r ERR000001_1.fastq.gz.1
+  273  ls -lr
+  274  ls -lh
+  275  cat ERR000001_1.fastq
+  276   head ERR000001_1.fastq
+  277  head -15 ERR000001_1.fastq
+  278  tail ERR000001_1.fastq
+  279  tail -15 ERR000001_1.fastq
+  280  wc -l ERR000001_1.fastq
+  281  man ls
+  282  grep “CCCCTTAAAAA” ERR000001_1.fastq | wc -l
+  283  grep “CCCCTTAAAAA” ERR0000001_1.fastq | wc -l
+  284  grep “@ERR00001” ERR0000001_1.fastq | wc -l
+  285  ls -lh
+  286  grep "ERR000001_1.fastq" | wc -l
+  287  grep "@ERR000001" ERR000001_1.fastq| wc -l
+  288  grep "@ERR000001" ERR000001_1.fastq| wc -l
+  289  cat ERR000001_1.fastq | paste - - - - > ERR000001_1_tab.txt
+  290  ls
+  291  head ERR000001_1_tab.txt
+  292  grep “CCCCTTAAAAA” ERR000001_1_tab.txt
+  293  ls
+  294  grep "CCCCTTAAAA" ERR000001_1_tab.txt
+  295  grep "CCCCTTAAAA" ERR000001_1_tab.txt
+  296  grep "CCCCTTAAAA" ERR000001_1_tab.txt
+  297  awk '/CCCCTTAAAAA /{print $0}/' ERR000001_1_tab.txt
+  298  awk '/CCCCTTAAAAA /{print $0}/' ERR000001_1_tab.txt
+  299  awk '/CCCCTTAAAAA /{print $0}' ERR000001_1_tab.txt
+  300  ls
+  301  awk '/CCCCTTAAAAA/{print $0}' ERR000001_1_tab.txt 
+  302  awk /CCCCTTAAAAA/{print$1\t $3}' ERR000001_1_tab.txt\n
+  303  awk '/CCCCTTAAAAA/{print $0}' ERR000001_1_tab.txt 
+  304   awk '/CCCCTTAAAAA/{print $1 \t $3}' ERR000001_1_tab.txt
+  305  awk '{if ($3 ~ "N") print $1 "\t" $3}' ERR000001_1_tab.txt
+  306  sort -k3,3 ERR000001_1_tab.txt > ERR000001_1_tab.sort
+  307  sort -t $'\t' -k3,3n ERR000001_1_tab.txt > ERR000001_1_tab.sort\n
+  308  sort -k3,3 Err000001_1_tab.txt > ERR000001_1_tab.short
+  309  head ERR000001_1_tab.short
+  310  sort -k3, 3 -u ERR000001_1_tab.sort > ERR000001_1_tab.sort.uniq
+  311  awk '{print $1 "\t" $3}' ERR000001_1_tab.txt > ERR000001_1_allseqs.txt
+  312  head ERR000001_1_allseqs.txt
+  313  sed -I 's/^/>/' ERR000001_1_allseqs.txt
+  314   head ERR000001_1_allseqs.txt
+  315  awk '{print $1, "\n" $2}' ERR000001_1_allseqs.txt > ERR000001_1_allseqs.fasta
+  316  head ERR000001_1_allseqs.fasta
+  317  gedit script_ngs.sh
+  318  brew install gedit
+  319  gedit script_ngs.sh
+  320  history
+  321  history -200
+  322  gedit script_ngs.sh
+  323  gedit script_ngs.sh
+  324  chmod 755 script_ngs.sh
+  325  chmod +x script_ngs.sh
+  326  ls
+  327  gedit script_ngs.sh
+  328   sh script_ngs.sh
+  329  gedit script_ngs.sh
+  330  echo $PATH
+  331  ls -al /usr/local/bin
+  332  pwd
+  333  gedit script_ngs.sh
+  334  cd ..
+  335  cd demolinux
+  336  ls
+  337  cd science/biology
+  338  ls -l
+  339  cd science
+  340  cd ../maths
+  341  ls
+  342  touch maths3.txt maths4.txt
+  343  ls
+  344  rm *3.* *4.*
+  345  ls
+  346  cd ..
+  347  cd ..
+  348  tree
+  349  sudo apt update
+  350  sudo apt install tree -y
+  351  sudo apt-get install tree -y
+  352  man tree
+  353  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"\n
+  354  rew install tree
+  355  brew install tree\n
+  356  tree --version\n
+  357  tree
+  358  rm analys*
+  359  ls
+  360  tree
+  361  rm annot*
+  362  tree
+  363  rm gene*
+  364  tree
+  365  rm new*
+  366  tree
+  367  tree -d
+  368  cd science/biology
+  369  rn maths3.txt biology2.txt
+  370  rm maths3.txt biology2.txt
+  371  ls
+  372  mv maths3.txt biology2.txt
+  373  ls
+  374  touch maths3.txt
+  375  ls
+  376  mv maths3.txt biology2.txt
+  377  ls
+  378  cd ..
+  379  cd ..
+  380  ls -l
+  381  gedit create_demo_linux.sh
+  382  ls
+  383  gedit create_demo_linux.sh
+  384  gedit create_demo_linux.sh
+  385  ls
+  386  mv create_demo_linux.sh ../create_demo_linux.sh 
+  387  ls
+  388  cd ..
+  389  ls
+  390  gedit create_demo_linux.sh 
+  391  cat create_demo_linux.sh
+  392  sh create_demo_linux.sh
+  393  ls
+  394  gedit create_demo_linux.sh
+  395  ls
+  396  ls -l
+  397  rm linux/
+  398  ls -l
+  399  rmdir linux
+  400  ls -l
+  401  rmdir tp1
+  402  ls -l
+  403  gedit create_demo_linux.sh
+  404  ls -al
+  405  cat create_demo_linux.sh
+  406  gedit create_demo_linux.sh
+  407  cat create_demo_linux.sh
+  408  gedit create_demo_linux.sh
+  409  cat create_demo_linux.sh
+  410  ls tp1linux
+  411  sh create_demo_linux.sh
+  412  ls -al
+  413  cd tp1linux
+  414  ls -al
+  415  ls -alR
+  416  cd ..
+  417  rm -R tp1linux
+  418  ls -al tp1linux
+  419  gedit create_demo_linux.sh
+  420  cls
+  421  sh create_demo_linux.sh
+  422  cd tp1linux
+  423  tree
+  424  gedit  create_demo_linux.sh
+  425  cd ..
+  426  gedit create_demo_linux.sh
+  427  rm -R tp1linux
+  428  ls -l
+  429  sh create_demo_linux.sh
+  430  gedit create_demo_linux.sh
+  431  rm -R tp1linux 
+  432  ls -l
+  433  sh create_demo_linux.sh
+  434  gedit create_demo_linux.sh
+  435  mkdir StatsMSc1
+  436  ls -l
+  437  wsl
+  438  ls downloads
+  439  cd downloads
+  440  ls
+  441  cat wolaa.fasta
+  442  vi Desktop/seq_demo_2.fasta
+  443  gedit Desktop/seq_demo_2.fasta
+  444  nano demoscript1.sh\n
+  445  gedit demoscript1.sh
+  446  chmod 755 demoscript1.sh
+  447  chmod 755 demoscript1.sh\n
+  448  sh demoscript1.sh
+  449  sh demoscript1.sh filename motif
+  450  more wolaa.fasta\n
+  451  nano script2.sh\n
+  452  gedit script2.sh
+  453  chmod 755 script2.sh\n
+  454  >TVS98832.1 hypothetical protein COM42_008050 [Wolbachia pipientis]\n>XP_011564299.1 protein kinase [Wolbachia pipientis]\n>WP_001234567.1 protein [Escherichia coli]\n>WP_008899900.1 membrane protein [Wolbachia pipientis]\n
+  455  ./script2.sh wolaa.fasta\n
+  456  ls
+  457  cd script2.sh
+  458  pwd\n
+  459  ls\n
+  460  cd ~/Documents/Bioinfo\n
+  461  ls
+  462  ls
+  463  #/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"\n
+  464  #/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"\n\n# Script name: showfolder.sh\n\n# Définir le chemin du dossier\nDIRECTORY="/home/yourname/Document"\n\n# Vérifier si le dossier existe\nif [ ! -d "$DIRECTORY" ]; then\n    echo "Erreur : le dossier $DIRECTORY n'existe pas."\n    exit 1\nfi\n\n# Parcourir tous les fichiers et sous-dossiers\necho "Contenu du dossier $DIRECTORY :"\nfor item in "$DIRECTORY"/*; do\n    echo "$item"\ndone\n\nexit 0\n
+  465  cd ~\n
+  466  nano showfolder.sh\n
+  467  gedit showevennumber.sh &\n
+  468  chmod +x showevennumber.sh\n
+  469  ./showevennumber.sh\n
+  470  gedit showmonth.sh &\n
+  471  chmod +x showmonth.sh\n
+  472  ./showmonth.sh 3\n
+  473  ./showmonth.sh 12\n
+  474  ./showmonth.sh 7\n
+  475  ./showmonth.sh 15\n
+  476  ./showmonth.sh\n
+  477  cd ~/Downloads   # ou le dossier où le fichier est enregistré\n
+  478  cd ~/Downloads
+  479  ls
+  480  tar -xzvf fastafiles.tar.gz\n
+  481  ls
+  482  tar -xzvf fastafiles.tar.gz\n
+  483  mkdir Bioinformatics-Workflow
+  484  cd Bioinformatics-Workflow
+  485  mkdir data results scripts
+  486  ls
+  487  pip install module_name
+  488  pip install
+  489  pip install requests
+  490  python3 -m ensurepip --upgrade\n
+  491  pip3 --version\n
+  492  pip3 install requests
+  493  pip3 list
+  494  python final_challenge.py silent\n
+  495  final_challenge.py silent
+  496  pip install tensorflow matplotlib numpy pillow\n
+  497  pip3 install tensorflow matplotlib numpy pillow
+  498  pip3 install --upgrade pip
+  499  ls fastafiles\n
+  500  cd ~/Downloads
+  501  ls
+  502  ls fastafiles
+  503  ls fastafiles.tar
+  504  tar -xvf fastafiles.tar\n
+  505  ls\n
+  506  nano fasta_tools.sh\n
+  507  cd ~/Downloads
+  508  ls fastafiles.tar
+  509  touch fasta_tools.sh\n
+  510  chmod +x fasta_tools.sh\n
+  511  find ~ -type d -name "fastafiles" 2>/dev/null\n
+  512  ./fasta_tools.sh /Users/lilia/Downloads/fastafiles\n
+  513  ./fasta_tools.sh /Users/lassouedlilia/Downloads/fastafiles
+  514  ls ~/Downloads\n
+  515  ./fasta_tools.sh fastafiles\n
+  516  chmod +x fasta_tools.sh\n
+  517  ./fasta_tools.sh fastafiles\n
+  518  sed -n '1,200p' fasta_tools.sh\n
+  519  ls fastafiles\n
+  520  grep -R "^>" fastafiles\n
+  521  pip install tensorflow matplotlib numpy pillow\n
+  522  pip install --upgrade pip
+  523  /Users/lassouedlilia/PycharmProjects/PythonProject/.venv/bin/python /Users/lassouedlilia/PycharmProjects/PythonProject/projet diagnostic de peau.py 
+  524  /bin/bash -c "$(curl -fsSL 'https://code-with-me.global.jetbrains.com/E-T_qD89QUqchuEWoFGa0g/cwm-client-launcher-mac.sh'"?arch_type=$(uname -m)")"
+  525  cd ~/Documents\n
+  526  mkdir omics-part3\n
+  527  cd omics-part3\n
+  528  pwd\n
+  529  mkdir genomes scripts results\n
+  530  mkdir results/annotation results/orthofinder results/phylogeny results/upset\n
+  531  touch README.md requirements.txt\n
+  532  touch scripts/annotation.sh\ntouch scripts/orthofinder.sh\ntouch scripts/phylogeny.sh\ntouch scripts/upset.R\n
+  533  tree\n
+  534  chmod +x scripts/*.sh\n
+  535  mkdir tmp_genomes\ncd tmp_genomes\n
+  536  gunzip GCA_004354815.1_ASM435481v1_genomic.fna.gz
+  537  wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/004/354/815/GCA_004354815.1_ASM435481v1/GCA_004354815.1_ASM435481v1_genomic.fna.gz\n
+  538  ls\n
+  539  gunzip GCA_004354815.1_ASM435481v1_genomic.fna.gz\n
+  540  ls\n
+  541  GCA_004354815.1_ASM435481v1_genomic.fna\n
+  542  mv GCA_004354815.1_ASM435481v1_genomic.fna cCpun.fasta\nmv cCpun.fasta ../genomes/\n
+  543  ls ../genomes\nhead ../genomes/cCpun.fasta\n
+  544  prokka --version\n
+  545  conda --version\n
+  546  cd ~\ncurl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-arm64.sh\n
+  547  bash Miniconda3-latest-MacOSX-arm64.sh\n
+  548  conda --version\n
+  549  conda create -n omics_prokka -y\n
+  550  conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main\n
+  551  conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r\n
+  552  conda create -n omics_prokka -y\n
+  553  conda activate omics_prokka\n
+  554  conda install -c conda-forge -c bioconda prokka -y\n
+  555  conda deactivate\nconda remove -n omics_prokka --all -y\n
+  556  conda create -n omics_prokka python=3.9 perl=5.26 -y\n
+  557  conda activate omics_prokka\n
+  558  conda info --envs\n
+  559  conda create -n omics_prokka python=3.9 perl=5.26 -y\n
+  560  conda create -n omics_prokka -c conda-forge python=3.9 perl=5.26 -y\n
+  561  conda activate omics_prokka\n
+  562  conda create -n omics_prokka -c conda-forge python=3.9 -y\n
+  563  conda activate omics_prokka\n
+  564  conda install -c conda-forge -c bioconda prokka=1.14.6 -y\n
+  565  docker --version\n
+  566  docker --version\n
+  567  docker pull staphb/prokka:1.14.6\n
+  568  cd omics-part3\n
+  569  ls\n
+  570  find ~ -maxdepth 3 -type d -name "omics*"\n
+  571  cd ~/Documents/omics-part3\n
+  572  ls\n
+  573  docker run --rm \\n  -v $(pwd):/data \\n  staphb/prokka:1.14.6 \\n  prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  574  docker run --rm \\n  -v $(pwd):/data \\n  staphb/prokka:1.14.6 \\n  prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  575  cd ~/Documents/omics-part3\n
+  576  ls\n
+  577  docker run --rm \\n  --platform linux/amd64 \\n  -v $(pwd):/data \\n  staphb/prokka:1.14.6 \\n  prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  578  cp -R ~/Documents/omics-part3 /tmp/omics-part3\n
+  579  cd /tmp/omics-part3\n
+  580  ls\n
+  581  docker run --rm \\n  --platform linux/amd64 \\n  -v /tmp/omics-part3:/data \\n  staphb/prokka:1.14.6 \\n  prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  582  ls results/annotation/cCpun\n
+  583  mkdir -p results/orthofinder/input\n
+  584  cp results/annotation/cCpun/cCpun.faa results/orthofinder/input/\n
+  585  docker pull quay.io/biocontainers/orthofinder:2.5.5--pyhdfd78af_0\n
+  586  docker run --rm \\n  -v /tmp/omics-part3:/data \\n  quay.io/biocontainers/orthofinder:2.5.5--pyhdfd78af_0 \\n  orthofinder \\n  -f /data/results/orthofinder/input \\n  -o /data/results/orthofinder\n
+  587  docker pull quay.io/biocontainers/orthofinder:2.5.4--pyhdfd78af_1\n
+  588  docker pull quay.io/biocontainers/orthofinder:2.5.5\n
+  589  docker pull quay.io/biocontainers/orthofinder:2.5.4\n
+  590  docker pull quay.io/biocontainers/orthofinder-py:2.5.5--pyhdfd78af_0\n
+  591  docker pull biocontainers/orthofinder:v2.5.5_cv1\n
+  592  docker pull biocontainers/orthofinder:2.5.5_cv1\n
+  593  docker pull orthofinder/orthofinder:2.5.5\n
+  594  docker pull quay.io/biocontainers/orthofinder:2.5.5--py39h7cff6ad_0\n
+  595  conda activate omics_prokka\n
+  596  conda config --add channels conda-forge\nconda config --add channels bioconda\nconda config --set channel_priority strict\n
+  597  conda install orthofinder -y\n
+  598  orthofinder -h\n
+  599  orthofinder \\n  -f results/orthofinder/input \\n  -o results/orthofinder \\n  -t 1\n
+  600  ls results/orthofinder/input\n
+  601  rm -rf results/orthofinder\n
+  602  orthofinder \\n  -f results/orthofinder/input \\n  -o results/orthofinder \\n  -t 1\n
+  603  orthofinder \\n  -f results/orthofinder/input \\n  -o results/orthofinder \\n  -t 1 \\n  -a 1\n
+  604  cd ~/Documents/omics-part3
+  605  ls results/orthofinder/input\n
+  606  cd ~/Documents/omics-part3\n
+  607  mkdir -p results/orthofinder/input\n
+  608  ls results/orthofinder\n
+  609  results/annotation/cCpun/cCpun.faa\n
+  610  ls results/annotation\n
+  611  find . -name "cCpun.faa"\n
+  612  ls genomes\n
+  613  mkdir -p results/annotation\n
+  614  prokka \\n  --outdir results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  genomes/cCpun.fasta\n
+  615  which prokka\n
+  616  conda install -c conda-forge -c bioconda prokka\n
+  617  data/\n└── orthogroups/\n    ├── N0.tsv\n    ├── N1.tsv\n    ├── N2.tsv\n    ├── N3.tsv\n    └── N4.tsv\n
+  618  pwd\n
+  619  mkdir -p data/orthogroups\n
+  620  ls data\n
+  621  history
+  622  which prokka
+  623  pwd
+  624  ls -al
+  625  chmod --help
+  626  man chmod
+  627  ls
+  628  ls -al
+  629  pwd
+  630  chmod -R go+rw /Users/lassouedlilia/Documents\n
+  631  pwd
+  632  ls - al
+  633  ls -al
+  634  cd Documents
+  635  ls -al
+  636  cd ~/Documents/omics-part3\n
+  637  ls
+  638  docker run -- \ --platform linux/amd64 \ -v $(pwd):/data \ staphb/prokka:1.14.6 \ prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  639  docker run --rm \\n  --platform linux/amd64 \\n  -v $(pwd):/data \\n  staphb/prokka:1.14.6 \\n  prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  640  docker run --rm \\n  --platform linux/amd64 \\n  -v $(pwd):/data \\n  staphb/prokka:1.14.6 \\n  prokka \\n  --outdir /data/results/annotation/cCpun \\n  --prefix cCpun \\n  --genus Cardinium \\n  --usegenus \\n  /data/genomes/cCpun.fasta\n
+  641  ls -al
+  642  ls -al /
+  643  ls -al
+  644  ls -al /
+  645  ls /tmp/omics-part3/results/annotation/cCpun\n
+  646  ls -la \n
+  647  ls -al tmp_genomes
+  648  ls -al genomes
+  649  which orthofinder\n
+  650  find -name orthofinder /tmp
+  651  find / -name "orthofinder*"
+  652  more /Users/lassouedlilia/Documents/omics-part3/scripts/orthofinder.sh
+  653  cat /Users/lassouedlilia/Documents/omics-part3/scripts/orthofinder.sh
+  654  ls -al /Users/lassouedlilia/yes/pkgs/orthofinder-3.0.1b1-hdfd78af_0/bin/orthofinder
+  655  ls
+  656  docker run --rm \\n  -v /tmp/omics-part3:/data \\n  genomehubs/orthofinder:latest \\n  orthofinder \\n  -f /data/results/orthofinder/input \\n  -o /data/results/orthofinder\n
+  657  history
+  658  history | grep prokka\n
+  659  history 1000\n
+  660  history
+  661  ls
+  662  cd omics-part3
+  663  cd omics-part3\n
+  664  cd ~/Documents/omics-part3\n
+  665  ls
+  666  history
+  667  histsize = 1000
+  668  history | -n1000
+  669  history | -n 1000
+  670  history | tail -n 1000
+  671  history | tail -n 100000
+  672  history | tail -n 100000
+  673  cd
+  674  cd /private/etc/hosts
+  675  cd /private/etc/hosts
+  676  ssh master2027@10.201.27.2
+  677  ssh master2027@10.201.27.2
+  678  scp -P 222 -r master2027@163.5.3.64:/home/master2027/students/llassoued/SRR1552455_fastqc.html .
+  679  brew services start mysql
+  680  brew list | grep mysql
+  681  brew services start mysql@9.7
+  682  brew services start mysql@8.4
+  683  brew services start mysql@8.0
+  684  which mysql\nmysql --version
+  685  which mysql
+  686  mysql --version
+  687  ls /usr/local/mysql
+  688  mysql - u root -p
+  689  brew services start mysql
+  690  pip install pymysql
+  691  ls
+  692  pip install cryptography
+  693  python script.py
+  694  python SQL.py
+  695  pip install streamlit
+  696  streamlit run suite SQL.py
+  697  brew install mongosh
+  698  mongosh "mongodb+srv://cluster0.b6hsrmi.mongodb.net/" --apiVersion 1 --username Lilia
+  699  node -v
+  700  mkdir mongo-node && cd mongo-node
+  701  npm init -y
+  702  npm install mongodb
+  703  cp ~/Downloads/index.js ~/mongo-node/index.js
+  704  exit
+  705  pip install pymongo
+  706  pip install openai-whisper\nwhisper "Capsaïcine__Le_Paradoxe.mp4" --language French --model small
+  707  conda --version
+  708  conda update conda
+  709  conda --version
+  710  conda env create \\n  --name rachis-qiime2-2026.7 \\n  --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2026.7/qiime2/released/rachis-qiime2-linux-64-conda.yml
+  711  uname -m
+  712  conda update conda
+  713  CONDA_SUBDIR=osx-64 conda env create \\n  --name rachis-qiime2-2026.7 \\n  --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2026.7/qiime2/released/rachis-qiime2-osx-64-conda.yml
+  714  CONDA_SUBDIR=osx-64 conda env create \\n  --name qiime2-amplicon-2024.10 \\n  --file https://data.qiime2.org/distro/amplicon/qiime2-amplicon-2024.10-py310-osx-conda.yml
+  715  docker pull quay.io/qiime2/amplicon:2024.10
+  716  docker run --rm quay.io/qiime2/amplicon:2024.10 qiime info
+  717  mkdir qiime2-moving-pictures-tutorial\ncd qiime2-moving-pictures-tutorial
+  718  wget -O "sample-metadata.tsv" \\n  "https://data.qiime2.org/2024.10/tutorials/moving-pictures/sample_metadata.tsv"
+  719  mkdir emp-single-end-sequences\n\nwget -O "emp-single-end-sequences/barcodes.fastq.gz" \\n  "https://data.qiime2.org/2024.10/tutorials/moving-pictures/emp-single-end-sequences/barcodes.fastq.gz"\n\nwget -O "emp-single-end-sequences/sequences.fastq.gz" \\n  "https://data.qiime2.org/2024.10/tutorials/moving-pictures/emp-single-end-sequences/sequences.fastq.gz"
+  720  ls emp-single-end-sequences/\nls *.tsv
+  721  alias qiime='docker run --rm -v $(pwd):/data -w /data quay.io/qiime2/amplicon:2024.10 qiime'
+  722  qiime tools import \\n  --type EMPSingleEndSequences \\n  --input-path emp-single-end-sequences \\n  --output-path emp-single-end-sequences.qza
+  723  qiime tools peek emp-single-end-sequences.qza
+  724  qiime demux emp-single \\n  --i-seqs emp-single-end-sequences.qza \\n  --m-barcodes-file sample-metadata.tsv \\n  --m-barcodes-column barcode-sequence \\n  --o-per-sample-sequences demux.qza \\n  --o-error-correction-details demux-details.qza
+  725  qiime demux summarize \\n  --i-data demux.qza \\n  --o-visualization demux.qzv
+  726  xcode-select --install
+  727  git --version
+  728  git clone https://github.com/SupBiotech-MSc2/LASSOUED_MOUSQUES_SCHERRER.git
+  729  ls 
+  730  cd LASSOUED_MOUSQUES_SCHERRER
+  731  ls
+  732  git status
+  733  cat protocol.md
+  734  git status
+  735  git add protocol.md
+  736  cat protocol.md
+  737  git add protocol.md
+  738  git status
+  739  git commit -m "feat : modification essai  lilia"
+  740  git config --global user.name "lilia lassoued"
+  741  cat protocol.md
+  742  git push
+  743  git push
+  744  git push
+  745  conda --version
+  746  conda --version
+  747  cd ~/single-cell
+  748  cd ~/single cell
+  749  singlecell
+  750  singlecell
+  751  cd ~/single cell
+  752  cd ~/supbiotech
+  753  mkdir ~/supbiotech
+  754  cd ~/supbiotech
+  755  open.
+  756  open .
+  757  ls
+  758  ls DATA
+  759  conda env create -f environment.yml
+  760  conda activate supbiotech-sc
+  761  python -m ipykernel install --user --name skinwound --display-name "Python (skinwound)"
+  762  python -c "import scanpy; print(scanpy.__version__)"
+  763  jupyter lab
+  764  conda --version
+  765  CONDA_SUBDIR=osx-64 conda env create \\n  --name rachis-qiime2-2026.7 \\n  --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2026.7/qiime2/released/rachis-qiime2-osx-64-conda.yml\nconda activate rachis-qiime2-2026.7\nconda config --env --set subdir osx-64
+  766  conda deactivate\nconda activate rachis-qiime2-2026.7\nqiime info
+  767  uname -m
+  768  softwareupdate --install-rosetta --agree-to-license
+  769  CONDA_SUBDIR=osx-64 conda env create \\n  --name rachis-qiime2-2026.7 \\n  --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2026.7/qiime2/released/rachis-qiime2-osx-64-conda.yml
+  770  conda config --show channel_priority
+  771  conda config --set channel_priority flexible\nconda clean --all -y
+  772  CONDA_SUBDIR=osx-64 conda env create \\n  --name rachis-qiime2-2026.7 \\n  --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2026.7/qiime2/released/rachis-qiime2-osx-64-conda.yml
+  773  conda activate rachis-qiime2-2026.7\nconda config --env --set subdir osx-64\nqiime info
+  774  cd ~/Desktop
+  775  mkdir lilia_moving_picture
+  776  cd lilia_moving_picture
+  777  curl -L -o sample-metadata.tsv \\n  'https://moving-pictures-tutorial.readthedocs.io/en/2026.7/data/moving-pictures/sample-metadata.tsv'
+  778  curl -L -o emp-single-end-sequences.zip \\n  'https://moving-pictures-tutorial.readthedocs.io/en/2026.7/data/moving-pictures/emp-single-end-sequences.zip'
+  779  unzip -d emp-single-end-sequences emp-single-end-sequences.zip
+  780  ls emp-single-end-sequences
+  781  qiime metadata tabulate \\n  --m-input-file sample-metadata.tsv \\n  --o-visualization sample-metadata-viz.qzv
+  782  qiime tools import \\n  --type EMPSingleEndSequences \\n  --input-path emp-single-end-sequences \\n  --output-path emp-single-end-sequences.qza
+  783  qiime tools peek emp-single-end-sequences.qza
+  784  grep -v '^#' sample-metadata.tsv | tail -n +2 | wc -l
+  785  for col in body-site subject year days-since-experiment-start; do\n  echo "== $col"\n  n=$(head -1 sample-metadata.tsv | tr '\t' '\n' | grep -n -x "$col" | cut -d: -f1)\n  grep -v '^#' sample-metadata.tsv | tail -n +2 | cut -f$n | sort | uniq -c\ndone
+  786  head -1 sample-metadata.tsv | tr '\t' '\n'
+  787  n=$(head -1 sample-metadata.tsv | tr '\t' '\n' | grep -n -x "days-since-experiment-start" | cut -d: -f1)\ngrep -v '^#' sample-metadata.tsv | tail -n +2 | cut -f$n | sort -n | uniq -c
+  788  grep -v '^#' sample-metadata.tsv | tail -n +2 | awk -F'\t' '{gsub(/\r/,""); print $NF}' | sort -n | uniq -c
+  789  qiime demux emp-single \\n  --i-seqs emp-single-end-sequences.qza \\n  --m-barcodes-file sample-metadata.tsv \\n  --m-barcodes-column barcode-sequence \\n  --o-per-sample-sequences demux.qza \\n  --o-error-correction-details demux-details.qza
+  790  qiime demux summarize \\n  --i-data demux.qza \\n  --o-visualization demux.qzv
+  791  qiime tools view demux.qzv
+  792  qiime quality-filter q-score \\n  --i-demux demux.qza \\n  --o-filtered-sequences demux-filtered.qza \\n  --o-filter-stats demux-filter-stats.qza
+  793  qiime deblur denoise-16S \\n  --i-demultiplexed-seqs demux-filtered.qza \\n  --p-trim-length 120 \\n  --p-sample-stats \\n  --o-representative-sequences rep-seqs-deblur.qza \\n  --o-table table-deblur.qza \\n  --o-stats deblur-stats.qza
+  794  qiime metadata tabulate \\n  --m-input-file demux-filter-stats.qza \\n  --o-visualization demux-filter-stats.qzv
+  795  qiime deblur visualize-stats \\n  --i-deblur-stats deblur-stats.qza \\n  --o-visualization deblur-stats.qzv
+  796  mv table-deblur.qza table.qza\nmv rep-seqs-deblur.qza rep-seqs.qza
+  797  qiime tools view deblur-stats.qzv
+  798  mv table-deblur.qza table.qza\nmv rep-seqs-deblur.qza rep-seqs.qza
+  799  ls -lh table.qza rep-seqs.qza
+  800  qiime feature-table summarize \\n  --i-table table.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --o-summary table.qzv \\n  --o-feature-frequencies feature-frequencies.qza \\n  --o-sample-frequencies sample-frequencies.qza
+  801  qiime feature-table tabulate-seqs \\n  --i-data rep-seqs.qza \\n  --o-visualization rep-seqs.qzv
+  802  qiime tools view table.qzv
+  803  qiime phylogeny align-to-tree-mafft-fasttree \\n  --i-sequences rep-seqs.qza \\n  --o-alignment aligned-rep-seqs.qza \\n  --o-masked-alignment masked-aligned-rep-seqs.qza \\n  --o-tree unrooted-tree.qza \\n  --o-rooted-tree rooted-tree.qza
+  804  grep -E "L3S|L2S309" sample-metadata.tsv | cut -f1-6
+  805  qiime diversity core-metrics-phylogenetic \\n  --i-phylogeny rooted-tree.qza \\n  --i-table table.qza \\n  --p-sampling-depth 1329 \\n  --m-metadata-file sample-metadata.tsv \\n  --output-dir core-metrics-results
+  806  qiime diversity alpha-group-significance \\n  --i-alpha-diversity core-metrics-results/faith_pd_vector.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --o-visualization core-metrics-results/faith-pd-group-significance.qzv
+  807  qiime diversity alpha-group-significance \\n  --i-alpha-diversity core-metrics-results/evenness_vector.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --o-visualization core-metrics-results/evenness-group-significance.qzv
+  808  qiime tools view core-metrics-results/faith-pd-group-significance.qzv
+  809  qiime tools view core-metrics-results/evenness-group-significance.qzv
+  810  qiime diversity beta-group-significance \\n  --i-distance-matrix core-metrics-results/unweighted_unifrac_distance_matrix.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --m-metadata-column body-site \\n  --p-pairwise \\n  --o-visualization core-metrics-results/unweighted-unifrac-body-site-significance.qzv
+  811  qiime diversity beta-group-significance \\n  --i-distance-matrix core-metrics-results/unweighted_unifrac_distance_matrix.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --m-metadata-column subject \\n  --p-pairwise \\n  --o-visualization core-metrics-results/unweighted-unifrac-subject-group-significance.qzv
+  812  qiime tools view core-metrics-results/unweighted-unifrac-body-site-significance.qzv
+  813  qiime tools view core-metrics-results/unweighted-unifrac-subject-group-significance.qzv
+  814  qiime emperor plot \\n  --i-pcoa core-metrics-results/unweighted_unifrac_pcoa_results.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --p-custom-axes days-since-experiment-start \\n  --o-visualization core-metrics-results/unweighted-unifrac-emperor-days-since-experiment-start.qzv
+  815  qiime emperor plot \\n  --i-pcoa core-metrics-results/bray_curtis_pcoa_results.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --p-custom-axes days-since-experiment-start \\n  --o-visualization core-metrics-results/bray-curtis-emperor-days-since-experiment-start.qzv
+  816  qiime tools view core-metrics-results/unweighted_unifrac_emperor.qzv
+  817  qiime tools view core-metrics-results/weighted_unifrac_emperor.qzv
+  818  qiime diversity alpha-rarefaction \\n  --i-table table.qza \\n  --i-phylogeny rooted-tree.qza \\n  --p-max-depth 4000 \\n  --m-metadata-file sample-metadata.tsv \\n  --o-visualization alpha-rarefaction.qzv
+  819  qiime tools view alpha-rarefaction.qzv
+  820  curl -L -o reference-sequences.qza \\n  'https://moving-pictures-tutorial.readthedocs.io/en/2026.7/data/moving-pictures/reference-sequences.qza'
+  821  curl -L -o reference-taxonomy.qza \\n  'https://moving-pictures-tutorial.readthedocs.io/en/2026.7/data/moving-pictures/reference-taxonomy.qza'
+  822  qiime feature-classifier fit-classifier-naive-bayes \\n  --i-reference-reads reference-sequences.qza \\n  --i-reference-taxonomy reference-taxonomy.qza \\n  --o-classifier suboptimal-16S-rRNA-classifier.qza
+  823  qiime feature-classifier classify-sklearn \\n  --i-classifier suboptimal-16S-rRNA-classifier.qza \\n  --i-reads rep-seqs.qza \\n  --o-classification taxonomy.qza
+  824  qiime metadata tabulate \\n  --m-input-file taxonomy.qza \\n  --o-visualization taxonomy.qzv
+  825  qiime taxa barplot \\n  --i-table table.qza \\n  --i-taxonomy taxonomy.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --o-visualization taxa-bar-plots.qzv
+  826  qiime tools view taxa-bar-plots.qzv
+  827  qiime feature-table filter-samples \\n  --i-table table.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --p-where '[body-site]="gut"' \\n  --o-filtered-table gut-table.qza
+  828  qiime composition ancombc \\n  --i-table gut-table.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --p-formula subject \\n  --o-differentials ancombc-subject.qza
+  829  qiime composition da-barplot \\n  --i-data ancombc-subject.qza \\n  --o-visualization da-barplot-subject.qzv
+  830  qiime tools view da-barplot-subject.qzv
+  831  qiime tools export --input-path ancombc-subject.qza --output-path ancombc-export\nqiime tools export --input-path taxonomy.qza --output-path taxonomy-export
+  832  python - <<'EOF'\nimport pandas as pd\nd = 'ancombc-export/'\nlfc = pd.read_csv(d + 'lfc_slice.csv', index_col=0).iloc[:, -1]\nq = pd.read_csv(d + 'q_val_slice.csv', index_col=0).iloc[:, -1]\ntax = pd.read_csv('taxonomy-export/taxonomy.tsv', sep='\t', index_col=0)['Taxon']\ndf = pd.DataFrame({'LFC': lfc, 'q': q}).join(tax)\nsig = df[df.q < 0.05].sort_values('LFC')\nsig['Taxon'] = sig['Taxon'].str.replace(r'[a-z]__', '', regex=True)\nsig['Plus abondante chez'] = sig['LFC'].apply(lambda x: 'subject-2' if x > 0 else 'subject-1')\npd.set_option('display.max_colwidth', None, 'display.width', 300, 'display.max_rows', 500)\nprint(len(sig), 'ASV significatives (q < 0.05) sur', len(df))\nprint(sig.round(4))\nEOF
+  833  qiime taxa collapse \\n  --i-table gut-table.qza \\n  --i-taxonomy taxonomy.qza \\n  --p-level 6 \\n  --o-collapsed-table gut-table-l6.qza
+  834  qiime composition ancombc \\n  --i-table gut-table-l6.qza \\n  --m-metadata-file sample-metadata.tsv \\n  --p-formula subject \\n  --o-differentials l6-ancombc-subject.qza
+  835  qiime composition da-barplot \\n  --i-data l6-ancombc-subject.qza \\n  --p-significance-threshold 0.05 \\n  --p-level-delimiter ';' \\n  --o-visualization l6-da-barplot-subject.qzv
+  836  qiime tools export --input-path l6-ancombc-subject.qza --output-path l6-ancombc-export
+  837  python - <<'EOF'\nimport pandas as pd\nd = 'l6-ancombc-export/'\nlfc = pd.read_csv(d + 'lfc_slice.csv', index_col=0).iloc[:, -1]\nq = pd.read_csv(d + 'q_val_slice.csv', index_col=0).iloc[:, -1]\ndf = pd.DataFrame({'LFC': lfc, 'q': q})\ndf.index = df.index.str.replace(r'[a-z]__', '', regex=True)\nsig = df[df.q < 0.05].sort_values('LFC')\nsig['Plus abondant chez'] = sig['LFC'].apply(lambda x: 'subject-2' if x > 0 else 'subject-1')\npd.set_option('display.max_colwidth', None, 'display.width', 300, 'display.max_rows', 500)\nprint(len(sig), 'genres significatifs (q < 0.05) sur', len(df))\nprint(sig.round(4))\nEOF
+  838  ls -ahrlt
+  839  qiime composition da-barplot \\n  --i-data l6-ancombc-subject.qza \\n  --p-significance-threshold 0.05 \\n  --p-level-delimiter ';' \\n  --o-visualization l6-da-barplot-subject.qzv
+  840  qiime composition da-barplot \\n  --i-data l6-ancombc-subject.qza \\n  --o-visualization l6-da-barplot-subject.qzv
+  841  qiime tools view l6-da-barplot-subject.qzv
+  842  qiime tools view l6-da-barplot-subject.qzv
+  843  ls -ahrlt
+  844  ls core-metrics-results
+  845  qiime demux emp-single \\n  --i-seqs emp-single-end-sequences.qza \\n  --m-barcodes-file sample-metadata.tsv \\n  --m-barcodes-column barcode-sequence \\n  --o-per-sample-sequences demux.qza \\n  --o-error-correction-details demux-details.qza
+  846  conda activate rachis-qiime2-2026.7
+  847  cd ~/Desktop/lilia_moving_picture
+  848  qiime tools view table.qzv
+  849  qiime tools view core-metrics-results/faith-pd-group-significance.qzv
+  850  ls core-metrics-results
+  851  qiime tools view core-metrics-results/evenness-group-significance.qzv
+  852  mkdir -p ~/session2\ncd ~/session2\ngit clone https://github.com/<lilassoued19-cyber>/protocol-library.git 2>&1 | tee -a worklog-lilia-s2.txt\ncd protocol-library\ngit remote add upstream https://github.com/SupBiotech-MSc2/protocol-library.git\ngit remote -v 2>&1 | tee -a ../worklog-lilia-s2.txt
+  853  git clone https://github.com/lilassoued19-cyber/protocol-library.git 2>&1 | tee -a worklog-lilia-s2.txt\ncd protocol-library\ngit remote add upstream https://github.com/SupBiotech-MSc2/protocol-library.git\ngit remote -v 2>&1 | tee -a ../worklog-lilia-s2.txt
+  854  history 1 >> ../worklog-lilia-s2.txt
+  855  cd ~/LASSOUED_MOUSQUES_SCHERRER\ngit restore protocol.md\ngit status | tee -a worklog-lilia.txt\ngit pull origin main | tee -a worklog-lilia.txt\ngit log --oneline | tee -a worklog-lilia.txt
+  856  echo '**Status:** BROKEN' >> protocol.md
+  857  git status | tee -a worklog-lilia.txt
+  858  git restore protocol.md\ngit status | tee -a worklog-lilia.txt
+  859  echo 'ligne de test' >> protocol.md\ngit add protocol.md\ngit commit -m "test: throwaway commit" | tee -a worklog-lilia.txt
+  860  git log --oneline | tee -a worklog-lilia.txt
+  861  git reset HEAD~1 | tee -a worklog-lilia.txt\ngit log --oneline | tee -a worklog-lilia.txt\ngit status | tee -a worklog-lilia.txt
+  862  git restore protocol.md\ngit status | tee -a worklog-lilia.txt
+  863  git config --global user.name "Lilia Lassoued"\ngit config --global user.email "lilia.lassoued@supbiotech.fr"
+  864  git log | tee -a worklog-lilia.txt
+  865  git log --oneline | tee -a worklog-lilia.txt
+  866  git show 6fbae55 | tee -a worklog-lilia.txt
+  867  git show dda1843 | tee -a worklog-lilia.txt
+  868  git checkout -b feature/lilia-idea | tee -a worklog-lilia.txt\ngit branch | tee -a worklog-lilia.txt
+  869  perl -i -pe 's/^(- HEK293 cells, passage < 20)$/$1\n- Antibiotic-free DMEM + 10% FBS (recovery media)/' protocol.md\ngit diff | tee -a worklog-lilia.txt
+  870  git add protocol.md\ngit commit -m "feat: add recovery media to reagents" | tee -a worklog-lilia.txt\ngit push origin feature/lilia-idea 2>&1 | tee -a worklog-lilia.txt
+  871  git switch main 2>&1 | tee -a worklog-lilia.txt\ngit status | tee -a worklog-lilia.txt\ngrep "recovery media" protocol.md
+  872  git switch feature/lilia-idea 2>&1 | tee -a worklog-lilia.txt\ngrep "recovery media" protocol.md
+  873  perl -i -pe 's/^4\. Recover cells in antibiotic-free media for 48h\.$/4. Recover cells in antibiotic-free media for 48h at 37°C, 5% CO2./' protocol.md\ngit diff | tee -a worklog-lilia.txt
+  874  git add protocol.md\ngit commit -m "docs: specify incubation conditions for recovery" | tee -a worklog-lilia.txt
+  875  git log --oneline main | tee -a worklog-lilia.txt\ngit log --oneline | tee -a worklog-lilia.txt
+  876  git rebase main 2>&1 | tee -a worklog-lilia.txt\ngit log --oneline --graph | tee -a worklog-lilia.txt
+  877  git switch main 2>&1 | tee -a worklog-lilia.txt\ngit pull origin main 2>&1 | tee -a worklog-lilia.txt\ngit log --oneline | tee -a worklog-lilia.txt
+  878  git revert 6fbae55 2>&1 | tee -a worklog-lilia.txt
+  879  tail -7 protocol.md
+  880  perl -0 -i -pe 's/<<<<<<< HEAD\nLilia : this is my line\n(Aurore[^\n]*\n)=======\n>>>>>>> [^\n]*\n/$1/' protocol.md\ntail -4 protocol.md
+  881  git add protocol.md\ngit -c core.editor=true revert --continue 2>&1 | tee -a worklog-lilia.txt\ngit push origin main 2>&1 | tee -a worklog-lilia.txt\ngit log --oneline | tee -a worklog-lilia.txt
+  882  echo 'Lilia : step 4 should specify incubation conditions (37°C, 5% CO2)' >> protocol.md\ntail -4 protocol.md
+  883  git add protocol.md\ngit commit -m "feat: restore team note from lilia" | tee -a worklog-lilia.txt\ngit push origin main 2>&1 | tee -a worklog-lilia.txt
+  884  git switch main 2>&1 | tee -a worklog-lilia.txt\ngit pull origin main 2>&1 | tee -a worklog-lilia.txt\ntail -4 protocol.md
+  885  git checkout -b feature/status-review b9d8d71 2>&1 | tee -a worklog-lilia.txt\nsed -n 3p protocol.md
+  886  sed -i '' '3s/.*/**Status:** Under review/' protocol.md\ngit diff | tee -a worklog-lilia.txt
+  887  git add protocol.md\ngit commit -m "chore: mark status as under review" | tee -a worklog-lilia.txt
+  888  git checkout main 2>&1 | tee -a worklog-lilia.txt\ngit pull origin main 2>&1 | tee -a worklog-lilia.txt\ngit merge feature/status-review 2>&1 | tee -a worklog-lilia.txt
+  889  head -8 protocol.md
+  890  sed -i '' '/^<<<<<<< /d; /^=======/d; /^>>>>>>> /d; /Under review/d' protocol.md
+  891  head -5 protocol.md
+  892  grep -c '<<<<<<<\|>>>>>>>' protocol.md
+  893  git add protocol.md\ngit commit --no-edit 2>&1 | tee -a worklog-lilia.txt\ngit push origin main 2>&1 | tee -a worklog-lilia.txt\ngit log --oneline --graph -6 | tee -a worklog-lilia.txt
+  894  git pull --no-edit origin main 2>&1 | tee -a worklog-lilia.txt\ngit push origin main 2>&1 | tee -a worklog-lilia.txt\ngit log --oneline --graph -8 | tee -a worklog-lilia.txt
+  895  git config --global pull.rebase false
+  896  git pull --no-edit origin main 2>&1 | tee -a worklog-lilia.txt\ngit push origin main 2>&1 | tee -a worklog-lilia.txt\ngit log --oneline --graph -8 | tee -a worklog-lilia.txt
+  897  git pull --no-edit origin main 2>&1 | tee -a worklog-lilia.txt
+  898  git merge feature/lilia-idea 2>&1 | tee -a worklog-lilia.txt\nsed -n '/## Reagents/,/## Steps/p' protocol.md
+  899  sed -i '' '/^<<<<<<< /d; /^=======/d; /^>>>>>>> /d' protocol.md\nsed -n '/## Reagents/,/## Steps/p' protocol.md\ngrep -c '<<<<<<<\|>>>>>>>' protocol.md
+  900  git add protocol.md\ngit commit --no-edit 2>&1 | tee -a worklog-lilia.txt\ngit push origin main 2>&1 | tee -a worklog-lilia.txt
+  901  git log --oneline --graph --all | tee -a worklog-lilia.txt\ngit add worklog-lilia.txt\ngit commit -m "docs: add worklog for lilia"\ngit push origin main\ngit status
+  902  git pull --no-edit origin main\ngit push origin main\ngit status
+  903  cd ~/LASSOUED_MOUSQUES_SCHERRER\ngit switch main\ngit pull --no-edit origin main\ngit status
+  904  conda activate tp_crk3\nmamba install -c salilab -y modeller
+  905  python -c "from modeller import Environ; Environ()"
+  906  nano $CONDA_PREFIX/lib/modeller-10.8/modlib/modeller/config.py
+  907  python -c "from modeller import Environ; Environ(); print('MODELLER OK')"
+  908  conda activate tp_crk3\npython -c "from modeller import Environ; Environ(); print('MODELLER OK dans tp_crk3')"
+  909  conda activate tp_crk3\necho "Env actif : $CONDA_DEFAULT_ENV"\npython -c "import sys; print('Python utilisé :', sys.prefix)"\nwhich vina
+  910  mamba create -n tp_crk3 python=3.11 -y\nconda activate tp_crk3\nmamba install -c conda-forge --strict-channel-priority -y \\n  pymol-open-source vina meeko prody rdkit openbabel \\n  pdbfixer openmm biopython gemmi numpy pandas matplotlib\nmamba install -c salilab -y modeller
+  911  nano /Users/lassouedlilia/miniforge3/envs/tp_crk3/lib/modeller-10.8/modlib/modeller/config.py
+  912  python -c "\nfrom pathlib import Path\np = Path('/Users/lassouedlilia/miniforge3/envs/tp_crk3/lib/modeller-10.8/modlib/modeller/config.py')\nt = p.read_text()\np.write_text(t.replace('XXXX', 'MODELIRANJE'))\nprint(p.read_text())\n"
+  913  python -c "from modeller import Environ; Environ(); print('OK')"
+  914  cd ~/supbiotech/TP1_CRK3\nbash scripts/check_install.sh
+  915  ls ~/Downloads | grep TP1
+  916  cd ~/supbiotech/TP1_CRK3\nbash scripts/check_install.sh
+  917  python -c "import prody; print('prody OK')"\npython -c "import rdkit; print('rdkit OK')"\npython -c "import Bio; print('biopython OK')"
+  918  mamba install -c conda-forge -y setuptools
+  919  python -c "import prody; print('prody OK')"\nbash scripts/check_install.sh
+  920  python -c "import pkg_resources; print('pkg_resources OK')"\npython -c "import prody; print('prody OK')"
+  921  mamba install -c conda-forge -y "setuptools<81"\npython -c "import pkg_resources; print('pkg_resources OK')"\npython -c "import prody; print('prody OK')"
+  922  bash scripts/check_install.sh      # doit afficher 11 OK / 0 échec\nbash 01_fetch_data.sh              # télécharge UniProt, 1FVV, AlphaFold
+  923  conda --version
+  924  conda activate tp_crk3\npython -c "from modeller import Environ; Environ(); print('MODELLER OK')"
+  925  conda activate tp_crk3\necho "--- vina ---";   vina --version   || echo "ABSENT"\necho "--- meeko ---";  mk_prepare_ligand.py -h   > /dev/null 2>&1 && echo OK || echo "ABSENT"\n                       mk_prepare_receptor.py -h > /dev/null 2>&1 && echo OK || echo "ABSENT"\n                       mk_export.py -h           > /dev/null 2>&1 && echo OK || echo "ABSENT"\necho "--- pdbfixer ---"; pdbfixer --help > /dev/null 2>&1 && echo OK || echo "ABSENT"\necho "--- obabel ---";   obabel -V       || echo "ABSENT"\necho "--- python ---";   python -c "import prody, rdkit, Bio, gemmi, numpy, pandas; print('Imports OK')"\necho "--- pymol ---";    python -c "import pymol; print('PyMOL OK')"
+  926  mkdir -p TP1_CRK3/{data,scripts,models,prepared,docking,figures}\ncd TP1_CRK3\n# copie tes fichiers du TP CDK2 dans data/ puis :\ncurl -o data/crk3.fasta "https://rest.uniprot.org/uniprotkb/P54666.fasta"\ncurl -o data/cdk2.fasta "https://rest.uniprot.org/uniprotkb/P24941.fasta"\n\npython -c "\nfrom Bio import SeqIO\nfor f in ['data/crk3.fasta','data/cdk2.fasta']:\n    r = SeqIO.read(f,'fasta'); print(f, r.id, len(r.seq))\n"
+  927  cat > scripts/pairwise_crk3_cdk2.py <<'PYEOF'\nfrom Bio import SeqIO, Align\nfrom Bio.Align import substitution_matrices\n\ncrk3 = SeqIO.read("data/crk3.fasta", "fasta").seq\ncdk2 = SeqIO.read("data/cdk2.fasta", "fasta").seq\n\naligner = Align.PairwiseAligner()\naligner.substitution_matrix = substitution_matrices.load("BLOSUM62")\naligner.open_gap_score = -11\naligner.extend_gap_score = -1\naligner.mode = "global"\n\naln = aligner.align(crk3, cdk2)[0]\na, b = aln[0], aln[1]\nmat = aligner.substitution_matrix\n\nident = sum(1 for x, y in zip(a, b) if x == y and x != "-")\npos   = sum(1 for x, y in zip(a, b) if x != "-" and y != "-" and mat[x, y] > 0)\ncols  = sum(1 for x, y in zip(a, b) if x != "-" and y != "-")\ngaps  = sum(1 for x, y in zip(a, b) if x == "-" or y == "-")\n\nprint(f"Longueur alignement   : {len(a)}")\nprint(f"Colonnes appariees    : {cols}")\nprint(f"Identite              : {ident}/{cols} = {100*ident/cols:.1f} %")\nprint(f"Positifs (similarite) : {pos}/{cols} = {100*pos/cols:.1f} %")\nprint(f"Gaps                  : {gaps}")\nprint(f"Score                 : {aln.score:.1f}")\nprint()\nprint(aln)\nPYEOF\n\npython scripts/pairwise_crk3_cdk2.py | tee models/pairwise_crk3_cdk2.txt
+  928  cat > scripts/motifs.py <<'PYEOF'\nimport re\nfrom Bio import SeqIO\n\nmotifs = {\n    "Boucle G (Gly-rich)": r"G.G..G",\n    "beta3 VAIK (Lys cat.)": r"VA[LI]KK",\n    "HRD (boucle catalytique)": r"HRD[LIV]K",\n    "DFG": r"DFG",\n    "APE (fin boucle activation)": r"APE",\n}\nfor f, name in [("data/crk3.fasta", "CRK3"), ("data/cdk2.fasta", "CDK2")]:\n    seq = str(SeqIO.read(f, "fasta").seq)\n    print(f"\n--- {name} ---")\n    for label, pat in motifs.items():\n        for m in re.finditer(pat, seq):\n            print(f"{label:<30} {m.group():<8} residus {m.start()+1}-{m.end()}")\nPYEOF\n\npython scripts/motifs.py | tee models/motifs.txt
+  929  cat > scripts/pocket_map.py <<'PYEOF'\nimport numpy as np\nfrom Bio.PDB import PDBParser, NeighborSearch\nfrom Bio.PDB.Polypeptide import three_to_index, index_to_one\nfrom Bio import SeqIO, Align\nfrom Bio.Align import substitution_matrices\n\nst = PDBParser(QUIET=True).get_structure("t", "data/1FVV_CDK2_A_ligand107.pdb")\nchain = st[0]["A"]\nres  = [r for r in chain if r.id[0] == " "]\nnums = [r.id[1] for r in res]\ncdk2 = "".join(index_to_one(three_to_index(r.get_resname())) for r in res)\n\nlig = [a for r in chain if r.get_resname().strip() == "107" for a in r]\nprint(f"Ligand 107 : {len(lig)} atomes")\nc = np.array([a.coord for a in lig])\nprint("Centre (bbox) : %.2f %.2f %.2f" % tuple((c.min(0)+c.max(0))/2))\nprint("Taille boite +6A : %.1f %.1f %.1f" % tuple(c.max(0)-c.min(0)+12))\n\nns = NeighborSearch([a for r in res for a in r])\npocket = sorted({b.get_parent() for a in lig for b in ns.search(a.coord, 4.5)},\n                key=lambda r: r.id[1])\n\ncrk3 = str(SeqIO.read("data/crk3.fasta", "fasta").seq)\nal = Align.PairwiseAligner()\nal.substitution_matrix = substitution_matrices.load("BLOSUM62")\nal.open_gap_score, al.extend_gap_score, al.mode = -11, -1, "global"\na, b = al.align(crk3, cdk2)[0][0], al.align(crk3, cdk2)[0][1]\n\ni = j = 0\nm = {}\nfor x, y in zip(a, b):\n    if x != "-": i += 1\n    if y != "-": j += 1\n    if x != "-" and y != "-": m[nums[j-1]] = (i, x)\n\nprint(f"\nPoche ATP : {len(pocket)} residus CDK2 a <=4.5 A du ligand 107\n")\nprint(f"{'CDK2':<8}{'CRK3':<9}statut")\nfor r in pocket:\n    n, c1 = r.id[1], index_to_one(three_to_index(r.get_resname()))\n    k, c2 = m.get(n, (None, None))\n    if k is None:\n        print(f"{c1}{n:<7}{'-':<8}non aligne")\n    else:\n        print(f"{c1}{n:<7}{c2}{k:<8}{'conserve' if c1 == c2 else 'SUBSTITUTION'}")\nPYEOF\n\npython scripts/pocket_map.py | tee models/pocket_map.txt
+  930  cd ~/TP1_CRK3\npwd\nls data/
+  931  find ~ -name "1FVV_CDK2_A_*.pdb" -o -name "CDK2_0*.sdf" 2>/dev/null
+  932  cp ~/Downloads/data/1FVV_CDK2_A_*.pdb ~/TP1_CRK3/data/\ncp ~/Downloads/data/CDK2_*.sdf        ~/TP1_CRK3/data/\nls ~/TP1_CRK3/data/
+  933  cd ~/TP1_CRK3\npython scripts/pocket_map.py | tee models/pocket_map.txt
+  934  cd ~/TP1_CRK3\npython scripts/align_crk3.py\npython scripts/check_alignment.py | tee models/check_alignment.txt
+  935  cd ~/TP1_CRK3\ncat > scripts/align_crk3.py <<'PYEOF'\nfrom pathlib import Path\nfrom Bio import SeqIO\nfrom modeller import Environ, Alignment, Model\n\nPath("models").mkdir(exist_ok=True)\n\nrecord = SeqIO.read("data/crk3.fasta", "fasta")\nfull_seq = str(record.seq)\nassert len(full_seq) == 311, "Expected the 311-residue CRK3 sequence (P54666)"\n\ncore_seq = full_seq[22:306]\nassert len(core_seq) == 284\n\nwith open("models/crk3_core.ali", "w") as f:\n    f.write(">P1;CRK3\n")\n    f.write("sequence:CRK3:23:A:306:A::::\n")\n    for i in range(0, len(core_seq), 70):\n        f.write(core_seq[i:i + 70] + "\n")\n    f.write("*\n")\n\nenv = Environ()\naln = Alignment(env)\n\ntemplate_file = "data/1FVV_CDK2_A_ligand107.pdb"\ntemplate = Model(env, file=template_file, model_segment=("FIRST:A", "LAST:A"))\n\naln.append_model(template, align_codes="cdk2", atom_files=template_file)\naln.append(file="models/crk3_core.ali", align_codes="CRK3")\n\naln.align2d(max_gap_length=50)\n\naln.write(file="models/crk3_template.ali", alignment_format="PIR")\naln.write(file="models/crk3_template.pap", alignment_format="PAP")\n\nprint("Target-template alignment completed.")\nPYEOF
+  936  cat > scripts/check_alignment.py <<'PYEOF'\nimport sys\n\nPIR = "models/crk3_template.ali"\n\nPOCKET_CDK2 = [8, 9, 10, 11, 18, 31, 33, 51, 64, 80, 81, 82, 83, 84, 85, 86, 89, 134, 145]\n\ndef read_pir(path):\n    entries, code, header, seq = {}, None, None, []\n    for line in open(path):\n        line = line.rstrip("\n")\n        if line.startswith(">P1;"):\n            if code:\n                entries[code] = (header, "".join(seq))\n            code, header, seq = line[4:].strip(), None, []\n        elif code and header is None:\n            header = line\n        elif code:\n            seq.append(line.replace("*", "").strip())\n    if code:\n        entries[code] = (header, "".join(seq))\n    return entries\n\ne = read_pir(PIR)\nprint("Entrees trouvees :", list(e))\ntpl_code = [k for k in e if k.lower() != "crk3"][0]\ntgt_code = [k for k in e if k.lower() == "crk3"][0]\ntpl_hdr, tpl = e[tpl_code]\ntgt_hdr, tgt = e[tgt_code]\nprint(f"template '{tpl_code}' : {tpl_hdr}")\nprint(f"cible    '{tgt_code}' : {tgt_hdr}")\n\nif len(tpl) != len(tgt):\n    sys.exit(f"ERREUR: longueurs differentes ({len(tpl)} vs {len(tgt)})")\n\nstart_tpl = int(tpl_hdr.split(":")[2])\nstart_tgt = int(tgt_hdr.split(":")[2])\nprint(f"\nLongueur alignement : {len(tpl)} colonnes")\nprint(f"Template demarre au residu {start_tpl}, cible au residu {start_tgt}")\n\nident = sum(1 for a, b in zip(tpl, tgt) if a == b and a != "-")\ncols  = sum(1 for a, b in zip(tpl, tgt) if a != "-" and b != "-")\nprint(f"Identite dans l'alignement MODELLER : {ident}/{cols} = {100*ident/cols:.1f} %")\n\ni = j = 0\ncol_of_tpl, tgt_at_col = {}, {}\nfor c, (a, b) in enumerate(zip(tpl, tgt)):\n    if a != "-":\n        col_of_tpl[start_tpl + i] = c\n        i += 1\n    if b != "-":\n        tgt_at_col[c] = start_tgt + j\n        j += 1\n\nprint(f"\n{'CDK2':<8}{'CRK3':<9}{'alignement'}")\nprobleme = False\nfor n in POCKET_CDK2:\n    c = col_of_tpl.get(n)\n    if c is None:\n        print(f"{n:<8}{'?':<9}residu template absent de l'alignement")\n        probleme = True\n        continue\n    if tgt[c] == "-":\n        print(f"{n:<8}{'GAP':<9}*** GAP DANS LA POCHE ***")\n        probleme = True\n    else:\n        print(f"{tpl[c]}{n:<7}{tgt[c]}{tgt_at_col[c]:<8}ok")\n\nproches = set()\nfor n in POCKET_CDK2:\n    c = col_of_tpl.get(n)\n    if c is None:\n        continue\n    for k in range(max(0, c - 5), min(len(tpl), c + 6)):\n        if tpl[k] == "-" or tgt[k] == "-":\n            proches.add(k)\nif proches:\n    print(f"\nATTENTION: {len(proches)} colonne(s) avec gap a moins de 5 residus de la poche")\n    probleme = True\n\nprint("\n" + ("=> VERIFIER L'ALIGNEMENT MANUELLEMENT" if probleme\n             else "=> Poche ATP sans gap, alignement exploitable"))\nPYEOF
+  937  ls -la scripts/*.py\npython scripts/align_crk3.py\npython scripts/check_alignment.py | tee models/check_alignment.txt
+  938  cd ~/TP1_CRK3\ncat > scripts/where_gaps.py <<'PYEOF'\n"""Localise tous les gaps de l'alignement et leur distance a la poche ATP."""\nPIR = "models/crk3_template.ali"\nPOCKET_CDK2 = [8, 9, 10, 11, 18, 31, 33, 51, 64, 80, 81, 82, 83, 84, 85, 86, 89, 134, 145]\n\ndef read_pir(path):\n    entries, code, header, seq = {}, None, None, []\n    for line in open(path):\n        line = line.rstrip("\n")\n        if line.startswith(">P1;"):\n            if code: entries[code] = (header, "".join(seq))\n            code, header, seq = line[4:].strip(), None, []\n        elif code and header is None: header = line\n        elif code: seq.append(line.replace("*", "").strip())\n    if code: entries[code] = (header, "".join(seq))\n    return entries\n\ne = read_pir(PIR)\ntpl_hdr, tpl = e[[k for k in e if k.lower() != "crk3"][0]]\ntgt_hdr, tgt = e[[k for k in e if k.lower() == "crk3"][0]]\ns_tpl, s_tgt = int(tpl_hdr.split(":")[2]), int(tgt_hdr.split(":")[2])\n\ni = j = 0\ninfo = []\nfor c, (a, b) in enumerate(zip(tpl, tgt)):\n    ni = s_tpl + i if a != "-" else None\n    nj = s_tgt + j if b != "-" else None\n    info.append((c, a, ni, b, nj))\n    if a != "-": i += 1\n    if b != "-": j += 1\n\ncol_of_tpl = {ni: c for c, a, ni, b, nj in info if ni is not None}\n\nruns, cur = [], None\nfor c, a, ni, b, nj in info:\n    kind = "del. cible" if b == "-" else ("ins. cible" if a == "-" else None)\n    if kind:\n        if cur and cur[0] == kind and cur[2] == c - 1: cur[2] = c\n        else:\n            if cur: runs.append(cur)\n            cur = [kind, c, c]\n    else:\n        if cur: runs.append(cur); cur = None\nif cur: runs.append(cur)\n\nprint(f"Alignement : {len(tpl)} colonnes | template {s_tpl}- | cible {s_tgt}-\n")\nprint(f"{'type':<12}{'colonnes':<14}{'longueur':<10}{'CDK2 concerne':<22}{'dist. poche'}")\nfor kind, c0, c1 in runs:\n    tnums = [ni for c, a, ni, b, nj in info[c0:c1+1] if ni is not None]\n    span = f"{tnums[0]}-{tnums[-1]}" if tnums else "(insertion)"\n    d = min((abs(c - col_of_tpl[n]) for n in POCKET_CDK2 for c in (c0, c1)\n             if n in col_of_tpl), default=999)\n    flag = "  <-- PROCHE" if d <= 5 else ""\n    print(f"{kind:<12}{f'{c0}-{c1}':<14}{c1-c0+1:<10}{span:<22}{d}{flag}")\nPYEOF\n\npython scripts/where_gaps.py | tee models/where_gaps.txt
+  939  cd ~/TP1_CRK3\ncat > scripts/build_crk3.py <<'PYEOF'\nimport csv\nimport shutil\nfrom pathlib import Path\nfrom modeller import Environ\nfrom modeller.automodel import AutoModel, assess\n\nenv = Environ(rand_seed=-2026)\nenv.io.atom_files_directory = [".", "data", "models"]\n\nclass CRK3Model(AutoModel):\n    def special_patches(self, aln):\n        self.rename_segments(segment_ids=["A"], renumber_residues=[23])\n\na = CRK3Model(\n    env,\n    alnfile="models/crk3_template.ali",\n    knowns="cdk2",\n    sequence="CRK3",\n    assess_methods=(assess.DOPE,)\n)\na.starting_model = 1\na.ending_model = 3\na.make()\n\nscores = []\nfor m in a.outputs:\n    if m.get("failure") is None:\n        scores.append({"model": m["name"], "DOPE": m["DOPE score"]})\n\nif len(scores) != 3:\n    raise RuntimeError(f"Expected 3 successful models, obtained {len(scores)}")\n\nwith open("models/dope_scores.csv", "w", newline="") as f:\n    writer = csv.DictWriter(f, fieldnames=["model", "DOPE"])\n    writer.writeheader()\n    writer.writerows(scores)\n\nbest = min(scores, key=lambda x: x["DOPE"])\nshutil.copyfile(best["model"], "models/crk3_best.pdb")\n\nprint("Best model:", best["model"])\nprint("DOPE score:", best["DOPE"])\nprint("Saved as models/crk3_best.pdb")\nPYEOF\n\npython scripts/build_crk3.py
+  940  cd ~/TP1_CRK3\nmv CRK3.B9999000*.pdb models/ 2>/dev/null\nmv CRK3.ini CRK3.rsr CRK3.sch CRK3.V9999* CRK3.D0000* models/ 2>/dev/null\ncat models/dope_scores.csv\n\ncurl -o models/crk3_alphafold.pdb \\n  "https://alphafold.ebi.ac.uk/files/AF-P54666-F1-model_v4.pdb"\ngrep -c "^ATOM" models/crk3_alphafold.pdb\ngrep "^ATOM.* CA " models/crk3_alphafold.pdb | head -1\ngrep "^ATOM.* CA " models/crk3_alphafold.pdb | wc -l
+  941  cd ~/TP1_CRK3\ncurl -s "https://alphafold.ebi.ac.uk/api/prediction/P54666" | python -m json.tool | head -40
+  942  cd ~/TP1_CRK3\nls ~/Downloads/AF-P54666*\nmv ~/Downloads/AF-P54666-F1-*.pdb models/crk3_alphafold.pdb\ngrep "^ATOM.* CA " models/crk3_alphafold.pdb | wc -l
+  943  cd ~/TP1_CRK3\ncat > scripts/plddt_pocket.py <<'PYEOF'\n"""Analyse les scores de confiance pLDDT du modele AlphaFold,\nglobalement et sur les residus de la poche ATP de CRK3."""\nfrom Bio.PDB import PDBParser\nimport statistics as st\n\nAF = "models/crk3_alphafold.pdb"\nPOCKET_CRK3 = [27, 28, 29, 30, 37, 50, 52, 70, 83, 99, 100,\n               101, 102, 103, 104, 105, 108, 152, 163]\nMOTIFS = {\n    "boucle G (30-35)":  range(30, 36),\n    "VAIK (49-53)":      range(49, 54),\n    "charniere (99-105)":range(99, 106),\n    "HRD (143-147)":     range(143, 148),\n    "DFG (163-165)":     range(163, 166),\n}\n\nst_ = PDBParser(QUIET=True).get_structure("af", AF)\nch = list(st_[0])[0]\nplddt = {}\nfor r in ch:\n    if r.id[0] != " ":\n        continue\n    ca = r["CA"] if "CA" in r else None\n    if ca is not None:\n        plddt[r.id[1]] = ca.get_bfactor()\n\nvals = list(plddt.values())\nprint(f"Residus         : {len(vals)} (numerotation {min(plddt)}-{max(plddt)})")\nprint(f"pLDDT moyen     : {st.mean(vals):.1f}")\nprint(f"pLDDT median    : {st.median(vals):.1f}")\nprint(f"min / max       : {min(vals):.1f} / {max(vals):.1f}")\n\ndef band(v):\n    if v > 90: return "tres haute"\n    if v >= 70: return "confiante"\n    if v >= 50: return "faible"\n    return "tres faible"\n\nprint("\nRepartition globale :")\nfor lab in ["tres haute", "confiante", "faible", "tres faible"]:\n    n = sum(1 for v in vals if band(v) == lab)\n    print(f"  {lab:<13} {n:4d} residus ({100*n/len(vals):5.1f} %)")\n\ncore = [v for k, v in plddt.items() if 23 <= k <= 306]\nprint(f"\nCoeur kinase 23-306 : pLDDT moyen {st.mean(core):.1f} ({len(core)} residus)")\nterm = [v for k, v in plddt.items() if k < 23 or k > 306]\nif term:\n    print(f"Extremites hors coeur : pLDDT moyen {st.mean(term):.1f} ({len(term)} residus)")\n\nprint("\n--- Poche ATP ---")\nprint(f"{'residu':<10}{'pLDDT':>8}   confiance")\npv = []\nfor n in POCKET_CRK3:\n    v = plddt.get(n)\n    if v is None:\n        print(f"{n:<10}{'absent':>8}")\n        continue\n    pv.append(v)\n    print(f"{n:<10}{v:8.1f}   {band(v)}")\nprint(f"\npLDDT moyen poche ATP : {st.mean(pv):.1f}  (min {min(pv):.1f}, max {max(pv):.1f})")\n\nprint("\n--- Motifs catalytiques ---")\nfor lab, rng in MOTIFS.items():\n    vv = [plddt[k] for k in rng if k in plddt]\n    if vv:\n        print(f"{lab:<22} moyen {st.mean(vv):6.1f}   min {min(vv):6.1f}")\n\nlow = sorted((k, v) for k, v in plddt.items() if v < 70)\nprint(f"\nResidus pLDDT < 70 : {len(low)}")\nif low:\n    runs, cur = [], [low[0][0], low[0][0]]\n    for k, v in low[1:]:\n        if k == cur[1] + 1: cur[1] = k\n        else: runs.append(cur); cur = [k, k]\n    runs.append(cur)\n    for a, b in runs:\n        m = st.mean(plddt[k] for k in range(a, b + 1))\n        print(f"  {a}-{b} ({b-a+1} res, moyen {m:.1f})")\nPYEOF\n\npython scripts/plddt_pocket.py | tee models/plddt_pocket.txt
+  944  cd ~/TP1_CRK3\npymol -cq scripts/superpose.py | tee models/superposition.txt
+  945  ls scripts/
+  946  cat > scripts/superpose.py <<'PYEOF'\n"""Superposition MODELLER vs AlphaFold : RMSD global, RMSD poche, divergences.\nUsage : pymol -cq scripts/superpose.py"""\nimport statistics\nfrom pymol import cmd\n\nPOCKET = [27, 28, 29, 30, 37, 50, 52, 70, 83, 99, 100,\n          101, 102, 103, 104, 105, 108, 152, 163]\n\ncmd.reinitialize()\ncmd.load("models/crk3_best.pdb", "modeller")\ncmd.load("models/crk3_alphafold.pdb", "alphafold")\n\nprint("\n" + "=" * 62)\nprint(f"modeller  : {cmd.count_atoms('modeller and name CA')} CA")\nprint(f"alphafold : {cmd.count_atoms('alphafold and name CA')} CA")\n\nsel_m = "modeller and name CA"\nsel_a = "alphafold and name CA and resi 23-306"\n\nr_brut = cmd.align(sel_m, sel_a, cycles=0, object="aln_brut")\nr_aff  = cmd.align(sel_m, sel_a, object="aln_affine")\n\nprint("\n--- Superposition globale (coeur 23-306) ---")\nprint(f"sans rejet d'outliers : RMSD {r_brut[0]:.3f} A sur {r_brut[1]} atomes")\nprint(f"apres 5 cycles        : RMSD {r_aff[0]:.3f} A sur {r_aff[1]} atomes "\n      f"({r_brut[1] - r_aff[1]} atomes rejetes)")\n\nsel = "+".join(str(x) for x in POCKET)\ncmd.select("poche_m", f"modeller and name CA and resi {sel}")\ncmd.select("poche_a", f"alphafold and name CA and resi {sel}")\nnm, na = cmd.count_atoms("poche_m"), cmd.count_atoms("poche_a")\nprint(f"\n--- Poche ATP ({nm} residus) ---")\nif nm == na and nm > 0:\n    print(f"RMSD poche apres superposition globale : "\n          f"{cmd.rms_cur('poche_m', 'poche_a', matchmaker=-1):.3f} A")\n\ndev = []\nfor r in range(23, 307):\n    a, b = f"modeller and name CA and resi {r}", f"alphafold and name CA and resi {r}"\n    if cmd.count_atoms(a) == 1 and cmd.count_atoms(b) == 1:\n        dev.append((r, cmd.get_distance(a, b)))\n\nif dev:\n    d_all = [d for _, d in dev]\n    print(f"\n--- Deviations CA-CA sur {len(dev)} residus ---")\n    print(f"moyenne {statistics.mean(d_all):.2f} A | mediane {statistics.median(d_all):.2f} A "\n          f"| max {max(d_all):.2f} A")\n    print(f"residus > 2 A : {sum(1 for d in d_all if d > 2)}")\n    print(f"residus > 5 A : {sum(1 for d in d_all if d > 5)}")\n\n    print("\n20 residus les plus divergents :")\n    for r, d in sorted(dev, key=lambda x: -x[1])[:20]:\n        print(f"  {r:4d}  {d:6.2f} A" + ("   <-- POCHE ATP" if r in POCKET else ""))\n\n    print("\nDeviation des residus de la poche :")\n    dd = dict(dev)\n    for r in POCKET:\n        if r in dd:\n            print(f"  {r:4d}  {dd[r]:6.2f} A")\n\n    print("\nBlocs divergents (> 2 A, >= 3 residus consecutifs) :")\n    hi = [r for r, d in dev if d > 2]\n    if hi:\n        runs, cur = [], [hi[0], hi[0]]\n        for r in hi[1:]:\n            if r == cur[1] + 1:\n                cur[1] = r\n            else:\n                runs.append(cur); cur = [r, r]\n        runs.append(cur)\n        for a, b in runs:\n            if b - a + 1 >= 3:\n                m = statistics.mean(dd[k] for k in range(a, b + 1) if k in dd)\n                print(f"  {a}-{b} ({b-a+1} res, moyenne {m:.2f} A, max {max(dd[k] for k in range(a,b+1) if k in dd):.2f} A)")\n    else:\n        print("  aucun")\nprint("=" * 62 + "\n")\nPYEOF\n\npymol -cq scripts/superpose.py | tee models/superposition.txcat > scripts/superpose.py <<'PYEOF'\n"""Superposition MODELLER vs AlphaFold : RMSD global, RMSD poche, divergences.\nUsage : pymol -cq scripts/superpose.py"""\nimport statistics\nfrom pymol import cmd\n\nPOCKET = [27, 28, 29, 30, 37, 50, 52, 70, 83, 99, 100,\n          101, 102, 103, 104, 105, 108, 152, 163]\n\ncmd.reinitialize()\ncmd.load("models/crk3_best.pdb", "modeller")\ncmd.load("models/crk3_alphafold.pdb", "alphafold")\n\nprint("\n" + "=" * 62)\nprint(f"modeller  : {cmd.count_atoms('modeller and name CA')} CA")\nprint(f"alphafold : {cmd.count_atoms('alphafold and name CA')} CA")\n\nsel_m = "modeller and name CA"\nsel_a = "alphafold and name CA and resi 23-306"\n\nr_brut = cmd.align(sel_m, sel_a, cycles=0, object="aln_brut")\nr_aff  = cmd.align(sel_m, sel_a, object="aln_affine")\n\nprint("\n--- Superposition globale (coeur 23-306) ---")\nprint(f"sans rejet d'outliers : RMSD {r_brut[0]:.3f} A sur {r_brut[1]} atomes")\nprint(f"apres 5 cycles        : RMSD {r_aff[0]:.3f} A sur {r_aff[1]} atomes "\n      f"({r_brut[1] - r_aff[1]} atomes rejetes)")\n\nsel = "+".join(str(x) for x in POCKET)\ncmd.select("poche_m", f"modeller and name CA and resi {sel}")\ncmd.select("poche_a", f"alphafold and name CA and resi {sel}")\nnm, na = cmd.count_atoms("poche_m"), cmd.count_atoms("poche_a")\nprint(f"\n--- Poche ATP ({nm} residus) ---")\nif nm == na and nm > 0:\n    print(f"RMSD poche apres superposition globale : "\n          f"{cmd.rms_cur('poche_m', 'poche_a', matchmaker=-1):.3f} A")\n\ndev = []\nfor r in range(23, 307):\n    a, b = f"modeller and name CA and resi {r}", f"alphafold and name CA and resi {r}"\n    if cmd.count_atoms(a) == 1 and cmd.count_atoms(b) == 1:\n        dev.append((r, cmd.get_distance(a, b)))\n\nif dev:\n    d_all = [d for _, d in dev]\n    print(f"\n--- Deviations CA-CA sur {len(dev)} residus ---")\n    print(f"moyenne {statistics.mean(d_all):.2f} A | mediane {statistics.median(d_all):.2f} A "\n          f"| max {max(d_all):.2f} A")\n    print(f"residus > 2 A : {sum(1 for d in d_all if d > 2)}")\n    print(f"residus > 5 A : {sum(1 for d in d_all if d > 5)}")\n\n    print("\n20 residus les plus divergents :")\n    for r, d in sorted(dev, key=lambda x: -x[1])[:20]:\n        print(f"  {r:4d}  {d:6.2f} A" + ("   <-- POCHE ATP" if r in POCKET else ""))\n\n    print("\nDeviation des residus de la poche :")\n    dd = dict(dev)\n    for r in POCKET:\n        if r in dd:\n            print(f"  {r:4d}  {dd[r]:6.2f} A")\n\n    print("\nBlocs divergents (> 2 A, >= 3 residus consecutifs) :")\n    hi = [r for r, d in dev if d > 2]\n    if hi:\n        runs, cur = [], [hi[0], hi[0]]\n        for r in hi[1:]:\n            if r == cur[1] + 1:\n                cur[1] = r\n            else:\n                runs.append(cur); cur = [r, r]\n        runs.append(cur)\n        for a, b in runs:\n            if b - a + 1 >= 3:\n                m = statistics.mean(dd[k] for k in range(a, b + 1) if k in dd)\n                print(f"  {a}-{b} ({b-a+1} res, moyenne {m:.2f} A, max {max(dd[k] for k in range(a,b+1) if k in dd):.2f} A)")\n    else:\n        print("  aucun")\nprint("=" * 62 + "\n")\nPYEOF\n\npymol -cq scripts/superpose.py | tee models/superposition.txt
+  947  cd ~/TP1_CRK3\ncat > scripts/salt_bridge.py <<'PYEOF'\n"""Mesure la paire ionique K52-E70 (Lys catalytique / Glu de l'helice alphaC).\nCritere : formee si distance minimale NZ...OE < 4.0 A  => conformation alphaC-in (active)\n          rompue  si > 6 A                            => alphaC-out (inactive)\nUsage : pymol -cq scripts/salt_bridge.py"""\nfrom pymol import cmd\n\ncmd.reinitialize()\ncmd.load("models/crk3_best.pdb", "modeller")\ncmd.load("models/crk3_alphafold.pdb", "alphafold")\n\ndef paire(obj):\n    nz = f"{obj} and resi 52 and name NZ"\n    if cmd.count_atoms(nz) != 1:\n        return None\n    best = None\n    for at in ("OE1", "OE2"):\n        oe = f"{obj} and resi 70 and name {at}"\n        if cmd.count_atoms(oe) == 1:\n            d = cmd.get_distance(nz, oe)\n            if best is None or d < best[1]:\n                best = (at, d)\n    return best\n\nprint("\n" + "=" * 58)\nprint("Paire ionique K52(NZ) - E70(OE) : etat de l'helice alphaC")\nprint("=" * 58)\nfor obj in ("modeller", "alphafold"):\n    p = paire(obj)\n    if p is None:\n        print(f"{obj:<12} : atomes introuvables (K52 ou E70 absent)")\n        continue\n    at, d = p\n    if d < 4.0:\n        etat = "alphaC-IN  (paire formee, conformation active)"\n    elif d < 6.0:\n        etat = "intermediaire"\n    else:\n        etat = "alphaC-OUT (paire rompue, conformation inactive)"
+  948  cd ~/TP1_CRK3\ncat > scripts/salt_bridge.py <<'PYEOF'\nfrom pymol import cmd\ncmd.reinitialize()\ncmd.load("models/crk3_best.pdb", "modeller")\ncmd.load("models/crk3_alphafold.pdb", "alphafold")\nfor o in ("modeller", "alphafold"):\n    nz = f"{o} and resi 52 and name NZ"\n    ds = [cmd.get_distance(nz, f"{o} and resi 70 and name {a}")\n          for a in ("OE1", "OE2")\n          if cmd.count_atoms(nz) == 1 and cmd.count_atoms(f"{o} and resi 70 and name {a}") == 1]\n    d = min(ds) if ds else None\n    e = "?" if d is None else ("alphaC-IN (active)" if d < 4 else\n        "intermediaire" if d < 6 else "alphaC-OUT (inactive)")\n    print(f"{o:<10} K52.NZ-E70.OE = {d and round(d,2)} A -> {e}")\n    for lab, x, y in (("CA52-CA70", "52 and name CA", "70 and name CA"),\n                      ("D163.CG-K52.NZ", "163 and name CG", "52 and name NZ")):\n        A, B = f"{o} and resi {x}", f"{o} and resi {y}"\n        if cmd.count_atoms(A) == 1 and cmd.count_atoms(B) == 1:\n            print(f"           {lab} = {cmd.get_distance(A, B):.2f} A")\nPYEOF\n\nls -la scripts/salt_bridge.py\npymol -cq scripts/salt_bridge.py | tee models/salt_bridge.txt\nhead -20 models/superposition.txt
+  949  cd ~/TP1_CRK3\ncat > scripts/build_crk3_refine.py <<'PYEOF'\nimport csv, shutil\nfrom pathlib import Path\nfrom modeller import Environ\nfrom modeller.automodel import AutoModel, assess, refine\n\nenv = Environ(rand_seed=-2026)\nenv.io.atom_files_directory = [".", "data", "models"]\n\nclass CRK3Model(AutoModel):\n    def special_patches(self, aln):\n        self.rename_segments(segment_ids=["A"], renumber_residues=[23])\n\na = CRK3Model(env, alnfile="models/crk3_template.ali",\n              knowns="cdk2", sequence="CRK3",\n              assess_methods=(assess.DOPE,))\na.starting_model = 1\na.ending_model = 5\na.md_level = refine.slow\na.make()\n\nscores = [{"model": m["name"], "DOPE": m["DOPE score"]}\n          for m in a.outputs if m.get("failure") is None]\nprint(f"\nmodeles reussis : {len(scores)}/5")\n\nwith open("models/dope_scores_refine.csv", "w", newline="") as f:\n    w = csv.DictWriter(f, fieldnames=["model", "DOPE"])\n    w.writeheader(); w.writerows(scores)\n\nbest = min(scores, key=lambda x: x["DOPE"])\nshutil.copyfile(best["model"], "models/crk3_best_refine.pdb")\nprint("Meilleur :", best["model"], "DOPE", best["DOPE"])\nprint("Sauvegarde : models/crk3_best_refine.pdb")\nPYEOF\n\nls -la scripts/build_crk3_refine.py\npython scripts/build_crk3_refine.py
+  950  cd ~/TP1_CRK3\nmkdir -p models/refine\nmv CRK3.B9999000*.pdb models/refine/ 2>/dev/null\nmv CRK3.ini CRK3.rsr CRK3.sch CRK3.V9999* CRK3.D0000* models/refine/ 2>/dev/null\ncat models/dope_scores_refine.csv\nls -la models/crk3_best_refine.pdb
+  951  cd ~/TP1_CRK3\ncat > scripts/compare_refine.py <<'PYEOF'\nimport statistics\nfrom pymol import cmd\n\nPOCKET = [27,28,29,30,37,50,52,70,83,99,100,101,102,103,104,105,108,152,163]\n\ncmd.reinitialize()\ncmd.load("models/crk3_best.pdb", "defaut")\ncmd.load("models/crk3_best_refine.pdb", "refine")\n\nr = cmd.align("refine and name CA", "defaut and name CA", cycles=0)\nprint(f"\nRMSD CA defaut vs refine : {r[0]:.3f} A sur {r[1]} atomes")\n\nsel = "+".join(str(x) for x in POCKET)\ncmd.select("pd", f"defaut and name CA and resi {sel}")\ncmd.select("pr", f"refine and name CA and resi {sel}")\nif cmd.count_atoms("pd") == cmd.count_atoms("pr"):\n    print(f"RMSD CA poche ATP        : {cmd.rms_cur('pr','pd',matchmaker=-1):.3f} A")\n\nprint("\nDeplacement des chaines laterales de la poche (tous atomes lourds) :")\nfor n in POCKET:\n    a = f"defaut and resi {n} and not hydro and not name N+CA+C+O"\n    b = f"refine and resi {n} and not hydro and not name N+CA+C+O"\n    na, nb = cmd.count_atoms(a), cmd.count_atoms(b)\n    if na and na == nb:\n        print(f"  {n:4d}  {cmd.rms_cur(b, a, matchmaker=-1):5.2f} A")\n\nfor o in ("defaut", "refine"):\n    ds = [cmd.get_distance(f"{o} and resi 52 and name NZ", f"{o} and resi 70 and name {x}")\n          for x in ("OE1","OE2")\n          if cmd.count_atoms(f"{o} and resi 52 and name NZ") == 1\n          and cmd.count_atoms(f"{o} and resi 70 and name {x}") == 1]\n    if ds:\n        print(f"\n{o:<8} K52.NZ-E70.OE = {min(ds):.2f} A")\nPYEOF\n\npymol -cq scripts/compare_refine.py | tee models/compare_refine.txt
+  952  cd ~/TP1_CRK3\ncat > scripts/clash_pocket.py <<'PYEOF'\n"""Detecte les chevauchements steriques entre atomes lourds et indique\ns'ils touchent la poche ATP. Les paires polaires (N/O/S avec N/O/S) sont\nexclues : ce sont des liaisons hydrogene potentielles, pas des collisions.\nUsage : python scripts/clash_pocket.py models/crk3_best_refine.pdb"""\nimport sys\nfrom collections import defaultdict\nfrom Bio.PDB import PDBParser, NeighborSearch\n\nPDB = sys.argv[1] if len(sys.argv) > 1 else "models/crk3_best_refine.pdb"\nTOL = 0.40\nPOCKET = {27,28,29,30,37,50,52,70,83,99,100,101,102,103,104,105,108,152,163}\nVDW = {"C": 1.70, "N": 1.55, "O": 1.52, "S": 1.80}\nPOLAIRE = {"N", "O", "S"}\n\nst = PDBParser(QUIET=True).get_structure("m", PDB)\natoms = [a for a in st.get_atoms() if a.element in VDW]\nns = NeighborSearch(atoms)\n\nclashes = []\nfor a, b in ns.search_all(4.0, level="A"):\n    ra, rb = a.get_parent(), b.get_parent()\n    na, nb = ra.id[1], rb.id[1]\n    if abs(na - nb) <= 1:\n        continue\n    if a.element in POLAIRE and b.element in POLAIRE:\n        continue\n    d = a - b\n    ov = VDW[a.element] + VDW[b.element] - TOL - d\n    if ov > 0:\n        clashes.append((ov, na, a.get_name(), ra.get_resname(),\n                        nb, b.get_name(), rb.get_resname(), d))\n\nclashes.sort(reverse=True)\nprint(f"Fichier : {PDB}")\nprint(f"Atomes lourds : {len(atoms)}")\nprint(f"Chevauchements steriques (recouvrement > {TOL} A, paires polaires exclues) : {len(clashes)}")\n\npar_res = defaultdict(float)\nfor ov, na, an, rna, nb, bn, rnb, d in clashes:\n    par_res[na] = max(par_res[na], ov)\n    par_res[nb] = max(par_res[nb], ov)\n\ndans = sorted(n for n in par_res if n in POCKET)\nprint(f"Residus impliques : {len(par_res)}")\nprint(f"Dont dans la poche ATP : {len(dans)}  -> {dans if dans else 'AUCUN'}")\n\nif dans:\n    print("\nChevauchements touchant la poche ATP :")\n    for ov, na, an, rna, nb, bn, rnb, d in clashes:\n        if na in POCKET or nb in POCKET:\n            print(f"  {rna}{na} {an:<4} ... {rnb}{nb} {bn:<4}  d={d:.2f} A  recouvrement {ov:.2f} A")\n\nprint("\n15 chevauchements les plus severes :")\nfor ov, na, an, rna, nb, bn, rnb, d in clashes[:15]:\n    tag = "  <-- POCHE" if (na in POCKET or nb in POCKET) else ""\n    print(f"  {rna}{na} {an:<4} ... {rnb}{nb} {bn:<4}  d={d:.2f} A  recouvrement {ov:.2f} A{tag}")\nPYEOF\n\nls -la scripts/clash_pocket.py
+  953  cd ~/TP1_CRK3\n{\necho "########## TEMPLATE 1FVV (reference experimentale) ##########"\npython scripts/clash_pocket.py data/1FVV_CDK2_A_protein.pdb\necho\necho "########## MODELE PAR DEFAUT ##########"\npython scripts/clash_pocket.py models/crk3_best.pdb\necho\necho "########## MODELE refine.slow ##########"\npython scripts/clash_pocket.py models/crk3_best_refine.pdb\n} | tee models/clash_comparaison.txt
+  954  cd ~/TP1_CRK3\ncat >> journal.md <<'EOF'\n- Recepteur retenu : models/crk3_best_refine.pdb (CRK3.B99990005, refine.slow)\n  DOPE -34285.96 | clashscore MolProbity 68.76 | MolProbity score 2.67\n  Chevauchements atomes lourds : 59 (recouvrement max 0.10 A), 5 residus de poche\n  Reference template 1FVV : 8 chevauchements, recouvrement max 0.17 A\n  => aucune collision profonde ; poche ATP exploitable pour le docking\nEOF
+  955  cd ~/TP1_CRK3\nmkdir -p prepared\npdbfixer models/crk3_best_refine.pdb \\n  --ph=7.4 \\n  --keep-heterogens=none \\n  --output=prepared/crk3_H.pdb\n\nls -la prepared/crk3_H.pdb
+  956  cd ~/TP1_CRK3\npython -c "\nfrom Bio.PDB import PDBParser\ns = PDBParser(QUIET=True).get_structure('x','prepared/crk3_H.pdb')\nat = list(s.get_atoms())\nprint('atomes totaux :', len(at))\nprint('hydrogenes    :', sum(1 for a in at if a.element == 'H'))\nprint('residus       :', len(list(s.get_residues())))\n"
+  957  cd ~/TP1_CRK3\npython -c "\nfrom Bio.PDB import PDBParser\ns = PDBParser(QUIET=True).get_structure('x','prepared/crk3_H.pdb')\nPOCKET = {27,28,29,30,37,50,52,70,83,99,100,101,102,103,104,105,108,152,163}\nfor r in s.get_residues():\n    if r.get_resname() in ('HIS','HID','HIE','HIP'):\n        n = {a.get_name() for a in r}\n        hd1, he2 = 'HD1' in n, 'HE2' in n\n        etat = 'HIP protonee (+1)' if hd1 and he2 else ('HID delta' if hd1 else 'HIE epsilon')\n        tag = '   <-- POCHE ATP' if r.id[1] in POCKET else ''\n        print(f'HIS {r.id[1]:4d} : {etat}{tag}')\n" | tee prepared/histidines.txt
+  958  cd ~/TP1_CRK3\ncat >> journal.md <<'EOF'\n- PDBFixer pH 7.4 : 2287 H ajoutes, 2266 atomes lourds inchanges, 284 residus\n  11 histidines, toutes neutres. H104 (poche ATP) = tautomere delta (HD1 present, NE2 accepteur)\nEOF
+  959  cd ~/TP1_CRK3\ncat > scripts/inspect_ligands.py <<'PYEOF'\n"""Inventaire des 10 composes CDK2 : proprietes physico-chimiques,\nstereochimie, liaisons rotatables, charge formelle."""\nfrom pathlib import Path\nfrom rdkit import Chem\nfrom rdkit.Chem import Descriptors, rdMolDescriptors\nfrom rdkit import RDLogger\nRDLogger.DisableLog("rdApp.*")\n\nprint(f"{'Compose':<12}{'Formule':<16}{'MM':>8}{'logP':>7}"\n      f"{'HBD':>5}{'HBA':>5}{'TPSA':>7}{'Rot':>5}{'Chg':>5}  Stereocentres")\nprint("-" * 100)\nlignes = []\nfor p in sorted(Path("data").glob("CDK2_*.sdf")):\n    mol = Chem.SDMolSupplier(str(p), removeHs=False)[0]\n    if mol is None:\n        print(f"{p.stem:<12}SDF INVALIDE"); continue\n    cc = Chem.FindMolChiralCenters(mol, includeUnassigned=True, useLegacyImplementation=False)\n    st = ", ".join(f"{i}:{t}" for i, t in cc) + ("  *** NON ASSIGNE ***" if any(t=="?" for _,t in cc) else "") if cc else "aucun"\n    s = Chem.RemoveHs(mol)\n    lignes.append((p.stem, rdMolDescriptors.CalcMolFormula(s), Descriptors.MolWt(s),\n                   Descriptors.MolLogP(s), rdMolDescriptors.CalcNumHBD(s),\n                   rdMolDescriptors.CalcNumHBA(s), rdMolDescriptors.CalcTPSA(s),\n                   rdMolDescriptors.CalcNumRotatableBonds(s), Chem.GetFormalCharge(s), st,\n                   mol.GetNumConformers() > 0 and mol.GetConformer().Is3D()))\nfor (n, f, mm, lp, hbd, hba, t, rot, c, st, _) in lignes:\n    print(f"{n:<12}{f:<16}{mm:8.1f}{lp:7.2f}{hbd:5d}{hba:5d}{t:7.1f}{rot:5d}{c:5d}  {st}")\n\nprint("\n--- Coordonnees 3D ---")\nfor (n, *_, d3) in lignes:\n    print(f"  {n} : {'oui' if d3 else 'NON - a generer'}")\n\nprint("\n--- Groupes sulfonyle S(=O)(=O)N ---")\nq = Chem.MolFromSmarts("[#16X4](=[OX1])(=[OX1])[#7]")\nfor p in sorted(Path("data").glob("CDK2_*.sdf")):\n    m = Chem.SDMolSupplier(str(p), removeHs=False)[0]\n    if m is not None and m.HasSubstructMatch(q):\n        print(f"  {p.stem}")\n\nprint("\n--- Lipinski (nb de violations) ---")\nfor (n, f, mm, lp, hbd, hba, t, rot, c, st, _) in lignes:\n    print(f"  {n} : {sum([mm>500, lp>5, hbd>5, hba>10])}")\nPYEOF\n\npython scripts/inspect_ligands.py | tee prepared/inventaire_ligands.txt
+  960  cd ~/TP1_CRK3\ncat > scripts/prepare_ligands.py <<'PYEOF'\nfrom pathlib import Path\nfrom rdkit import Chem\nfrom rdkit.Chem import AllChem\n\ninput_dir, output_dir = Path("data"), Path("prepared")\noutput_dir.mkdir(exist_ok=True)\n\nfor path in sorted(input_dir.glob("CDK2_*.sdf")):\n    name = path.stem\n    mols = Chem.SDMolSupplier(str(path), removeHs=False)\n    mol = mols[0] if len(mols) else None\n    if mol is None:\n        print(f"{name}: invalid SDF"); continue\n    centers = Chem.FindMolChiralCenters(mol, includeUnassigned=True)\n    unassigned = [x for x in centers if x[1] == "?"]\n    if unassigned or name == "CDK2_05":\n        print(f"{name}: stereochemistry requires review -> {unassigned}")\n    if (mol.GetNumConformers() == 0 or not mol.GetConformer().Is3D()):\n        mol = Chem.AddHs(mol)\n        if AllChem.EmbedMolecule(mol, randomSeed=2026) != 0:
+  961  cd ~/TP1_CRK3\nmv ~/Downloads/prepare_ligands.py ~/Downloads/fix_cdk2_05.py scripts/\nls -la scripts/prepare_ligands.py scripts/fix_cdk2_05.py
+  962  ls -la ~/Downloads/*.py
+  963  cd ~/TP1_CRK3\nmv ~/Downloads/prepare_ligands.py ~/Downloads/fix_cdk2_05.py scripts/\nls -la scripts/prepare_ligands.py scripts/fix_cdk2_05.py
+  964  cd ~/TP1_CRK3\npython scripts/prepare_ligands.py | tee prepared/prepare_ligands.log\npython scripts/fix_cdk2_05.py     | tee prepared/stereo_cdk2_05.txt
+  965  cd ~/TP1_CRK3\nrm -f prepared/CDK2_05_H.sdf\nfor ligand in prepared/CDK2_*_H.sdf; do\n  name=$(basename "$ligand" _H.sdf)\n  mk_prepare_ligand.py -i "$ligand" -o "prepared/${name}.pdbqt"\ndone\nls prepared/CDK2_*.pdbqt | wc -l\nls prepared/CDK2_*.pdbqt
+  966  head -8 prepared/CDK2_01.pdbqt\necho "--- torsions ---"\ngrep -c "BRANCH" prepared/CDK2_01.pdbqt\ngrep "TORSDOF" prepared/CDK2_01.pdbqt
+  967  cat >> journal.md <<'EOF'\n- Ligands : 10 SDF prepares (RDKit, H ajoutes). CDK2_05 ecarte :\n  3 stereocentres non assignes, geometrie plane (0.000-0.002 A du plan de 3 voisins)\n  => 8 stereoisomeres enumeres (CDK2_05a-h), geometrie 3D regeneree (0.429-0.458 A)\n  Le script de l'enonce ne corrige pas ce defaut (Is3D() renvoie True, pas de re-embedding)\n- Total : 17 ligands a docker\nEOF
+  968  cd ~/TP1_CRK3\nmv ~/Downloads/pocket_align.py scripts/\npymol -cq scripts/pocket_align.py | tee prepared/pocket_align.txt\nls -la prepared/crk3_aligned.pdb prepared/ligand107_aligned.pdb
+  969  ls -la ~/Downloads/pocket_align.py
+  970  cd ~/TP1_CRK3\nmv ~/Downloads/pocket_align.py scripts/\npymol -cq scripts/pocket_align.py | tee prepared/pocket_align.txt\nls -la prepared/crk3_aligned.pdb prepared/ligand107_aligned.pdb
+  971  cd ~/TP1_CRK3\nmk_prepare_receptor.py \\n  -i prepared/crk3_aligned.pdb \\n  --write_pdbqt prepared/crk3_receptor.pdbqt \\n  --box_enveloping prepared/ligand107_aligned.pdb \\n  --padding 6.0 \\n  --write_vina_box prepared/box.txt\n\ncat prepared/box.txt\nls -la prepared/crk3_receptor.pdbqt\ngrep -c "^ATOM" prepared/crk3_receptor.pdbqt
+  972  cat >> journal.md <<'EOF'\n- Superposition CRK3 -> CDK2 (1FVV) : RMSD 0.108 A sur 230 CA\n  => le squelette du modele est celui du template (MODELLER copie les coordonnees)\n  Limite a signaler : docking contre la geometrie de squelette de CDK2\n- Poche par proximite spatiale : 19 residus. Ecart d'un residu avec la methode\n  par alignement de sequence (D27 absent, A162 en plus)\n- Boite : centre -9.67 / 207.73 / 113.41, taille 24.8 x 18.4 x 20.4 A (padding 6 A)\nEOF
+  973  cd ~/TP1_CRK3\ncat > scripts/dock_all.sh <<'SHEOF'\n#!/usr/bin/env bash\nset -euo pipefail\nmkdir -p docking\nn=$(ls prepared/CDK2_*.pdbqt | wc -l | tr -d ' ')\ni=0\nfor ligand in prepared/CDK2_*.pdbqt; do\n  name=$(basename "$ligand" .pdbqt)\n  i=$((i+1))\n  echo "[$i/$n] docking $name"\n  vina \\n    --receptor prepared/crk3_receptor.pdbqt \\n    --ligand "$ligand" \\n    --config prepared/box.txt \\n    --exhaustiveness 8 \\n    --num_modes 9 \\n    --seed 2026 \\n    --out "docking/${name}_out.pdbqt" \\n    > "docking/${name}.log" 2>&1\ndone\necho "termine : $n ligands"\nSHEOF\n\nchmod +x scripts/dock_all.sh\nwc -l scripts/dock_all.sh
+  974  cd ~/TP1_CRK3\nbash scripts/dock_all.sh
+  975  cd ~/TP1_CRK3\nfor f in docking/CDK2_*_out.pdbqt; do\n  n=$(basename "$f" _out.pdbqt)\n  s=$(grep -m1 "REMARK VINA RESULT" "$f" | awk '{print $4}')\n  echo "$s  $n"\ndone | sort -n | tee docking/scores_bruts.txt
+  976  cd ~/TP1_CRK3\nfor f in docking/CDK2_*_out.pdbqt; do\n  n=$(basename "$f" _out.pdbqt)\n  s=$(grep -m1 "REMARK VINA RESULT" "$f" | awk '{print $4}')\n  echo "$s  $n"\ndone | LC_ALL=C sort -n | tee docking/scores_bruts.txt
+  977  cd ~/TP1_CRK3\nls -la ~/Downloads/collect_results.py
+  978  cd ~/TP1_CRK3\ncat > scripts/collect_results.py <<'PYEOF'\nimport csv, re, glob\nfrom pymol import cmd\nCONS = {30,37,50,52,70,83,99,100,105,108,152,163}\nSUBS = {27,28,29,101,102,103,104}\nrows = []\nfor p in sorted(glob.glob("docking/CDK2_*_out.pdbqt")):\n    n = p.split("/")[-1].replace("_out.pdbqt", "")\n    s = [float(m.group(1)) for m in\n         (re.match(r"REMARK VINA RESULT:\s+(-?\d+\.\d+)", l) for l in open(p)) if m]\n    if not s: continue\n    cmd.reinitialize()\n    cmd.load("prepared/crk3_aligned.pdb", "rec")\n    cmd.load(p, "poses"); cmd.create("p1", "poses", 1, 1)\n    r = set()\n    cmd.iterate("byres (rec within 4.0 of p1) and name CA", "r.add(int(resi))", space={"r": r})\n    rows.append({"ligand": n, "score": s[0], "etalement": round(s[-1]-s[0], 2),\n                 "n_conserves": len(r & CONS), "n_substitues": len(r & SUBS),\n                 "conserves": " ".join(map(str, sorted(r & CONS))),\n                 "substitues": " ".join(map(str, sorted(r & SUBS))),\n                 "hors_poche": " ".join(map(str, sorted(r - CONS - SUBS)))})\nrows.sort(key=lambda d: d["score"])\nwith open("docking/resultats.csv", "w", newline="") as f:\n    w = csv.DictWriter(f, fieldnames=list(rows[0].keys())); w.writeheader(); w.writerows(rows)\nprint(f"{'Ligand':<11}{'Score':>8}{'Etal':>6}{'Cons':>6}{'Subs':>6}  substitues | conserves")\nfor d in rows:\n    print(f"{d['ligand']:<11}{d['score']:8.2f}{d['etalement']:6.2f}"\n          f"{d['n_conserves']:6d}{d['n_substitues']:6d}  {d['substitues']:<18}| {d['conserves']}")\nprint("\nEcrit : docking/resultats.csv")\nPYEOF\n\nwc -l scripts/collect_results.py
+  979  cd ~/TP1_CRK3\npymol -cq scripts/collect_results.py | tee docking/resultats.txt
+  980  cd ~/TP1_CRK3\ncat docking/resultats.csv
+  981  cd ~/TP1_CRK3\ncat > scripts/check_poses.py <<'PYEOF'\nimport glob, numpy as np\nfrom pymol import cmd\ncmd.reinitialize()\ncmd.load("prepared/ligand107_aligned.pdb", "ref")\nref = cmd.get_coords("ref").mean(0)\nprint(f"centre du ligand 107 : {ref.round(2)}\n")\nprint(f"{'Ligand':<11}{'dist. centre':>14}{'n contacts 4A':>15}")\nfor p in sorted(glob.glob("docking/CDK2_*_out.pdbqt")):\n    n = p.split("/")[-1].replace("_out.pdbqt", "")\n    cmd.delete("poses"); cmd.delete("p1")\n    cmd.load(p, "poses"); cmd.create("p1", "poses", 1, 1)\n    c = cmd.get_coords("p1").mean(0)\n    cmd.delete("rec"); cmd.load("prepared/crk3_aligned.pdb", "rec")\n    r = set()\n    cmd.iterate("byres (rec within 4.0 of p1) and name CA", "r.add(int(resi))", space={"r": r})\n    print(f"{n:<11}{np.linalg.norm(c-ref):14.2f}{len(r):15d}")\nPYEOF\n\npymol -cq scripts/check_poses.py | tee docking/check_poses.txt
+  982  cd ~/TP1_CRK3\nsed -i '' 's/"byres (rec within 4\.0 of p1) and name CA"/"(byres (rec within 4.0 of p1)) and name CA"/' \\n  scripts/collect_results.py scripts/check_poses.py\n\ngrep -n "byres" scripts/collect_results.py scripts/check_poses.py
+  983  cd ~/TP1_CRK3\npymol -cq scripts/collect_results.py | tee docking/resultats.txt\npymol -cq scripts/check_poses.py     | tee docking/check_poses.txt
+  984  mv ~/Downloads/*Alignment.txt ~/TP1_CRK3/models/blastp_crk3_cdk2.txt\nhead -30 ~/TP1_CRK3/models/blastp_crk3_cdk2.txt
+  985  ls -la ~/Downloads/*Alignment*.txt
+  986  cd ~/TP1_CRK3\nmv ~/Downloads/H623R1XF114-Alignment.txt models/blastp_crk3_cdk2.txt\nrm ~/Downloads/H5SPCYZJ114-Alignment*.txt\nhead -25 models/blastp_crk3_cdk2.txt
+  987  cd ~/TP1_CRK3\nls -la ~/Downloads/*Alignment*.txt\nmv ~/Downloads/H63XHXRZ016-Alignment.txt models/blastp_crk3_pdb.txt
+  988  ls -la ~/TP1_CRK3/models/blastp_crk3_pdb.txt
+  989  cd ~/TP1_CRK3\nls -la ~/Downloads/figures.py\nmv ~/Downloads/figures.py scripts/\npymol -cq scripts/figures.py\nls -la figures/
+  990  mv "$(ls -td ~/Downloads/* | head -1)" ~/TP1_CRK3/figures/
+  991  ls -lt ~/TP1_CRK3/figures/ | head -3
+  992  cat ~/TP1_CRK3/models/crk3_template.ali
+  993  ls -l ~/Downloads/shotgun-assembly.yml
+  994  scp ~/Downloads/shotgun-assembly.yml MA27-llilia@10.201.27.2:~/
+  995  scp ~/Downloads/shotgun-assembly.yml ma27-llilia@10.201.27.2:~/
+  996  ssh ma27-llilia@10.201.27.2
+  997  scp "ma27-llilia@10.201.27.2:~/shotgun_assembly/data/quast_ERR22315*.html" ~/Downloads/
+  998  cd ~ && zip -r TP1_CRK3_Lassoued.zip TP1_CRK3 -x "*.DS_Store" "*__pycache__*"
+  999  ls -lh ~/TP1_CRK3_Lassoued.zip\nunzip -l ~/TP1_CRK3_Lassoued.zip | grep -E "journal|crk3_best_refine.pdb|resultats"
+ 1000  open -R ~/TP1_CRK3_Lassoued.zip
+ 1001  cd ~/session2/protocol-library\ngit remote -v 2>&1 | tee -a ../worklog-lilia-s2.txt\ngit status
+ 1002  git switch main\ngit fetch upstream 2>&1 | tee -a ../worklog-lilia-s2.txt\ngit log --oneline main..upstream/main 2>&1 | tee -a ../worklog-lilia-s2.txt\ngit diff main upstream/main --stat 2>&1 | tee -a ../worklog-lilia-s2.txt\ngit merge upstream/main 2>&1 | tee -a ../worklog-lilia-s2.txt\ngit push origin main 2>&1 | tee -a ../worklog-lilia-s2.txt
+ 1003  ls protocols/\ncat protocols/$(ls protocols | head -1)\ngrep -n "protocols/" README.md
+ 1004  git switch -c feat/bradford-assay-protocol
+ 1005  cat > protocols/bradford-assay.md << 'EOF'\n# Bradford Assay\n\nMeasure protein concentration with Coomassie dye and a BSA standard curve.\n\n## Reagents\n- Bradford reagent (Coomassie Brilliant Blue G-250)\n- BSA standard (2 mg/mL)\n- Dilution buffer (same buffer as the samples)\n- 96-well flat-bottom plate\n\n## Steps\n1. Bring the Bradford reagent to room temperature and mix gently.\n2. Prepare BSA standards in dilution buffer: 0, 125, 250, 500, 750 and 1000 µg/mL.\n3. Dilute the unknown samples so they fall within the standard range.\n4. Pipette 5 µL of each standard and sample into the wells, in triplicate.\n5. Add 250 µL of Bradford reagent to each well and mix.\n6. Incubate for 5-10 min at room temperature, then read within 1 h.\n7. Read the absorbance at 595 nm.\n8. Subtract the mean blank (0 µg/mL) from all readings.\n9. Plot the standard curve (A595 vs BSA concentration) and fit it.\n10. Calculate the sample concentrations from the curve and multiply by the dilution factor.\nEOF
+ 1006  perl -i -pe '$_ .= "- [Bradford assay](protocols/bradford-assay.md)\n" if $. == 21' README.md\nsed -n '18,23p' README.md
+ 1007  cat protocols/bradford-assay.md\ngit status\ngit add protocols/bradford-assay.md README.md\ngit diff --staged\ngit commit -m "feat: add Bradford assay protocol"\ngit push origin feat/bradford-assay-protocol 2>&1 | tee -a ../worklog-lilia-s2.txt
+ 1008  cd <chemin>/LASSOUED_MOUSQUES_SCHERRER\ngit switch main\ngit pull\ncat >> README.md << 'EOF'\n\n## Branching strategy\nWe chose trunk-based development: we are a team of three working on a small repository, so short-lived branches merged quickly into `main` through pull requests are enough and limit conflicts. Git Flow, with long-lived develop, release and hotfix branches, would add complexity we do not need since we never ship versioned releases.\nEOF\ngit add README.md\ngit commit -m "docs: add branching strategy"\ngit push
+ 1009  git status\ngit log --oneline -2
+ 1010  git reset --hard 0ae5438\ngit push --force-with-lease origin main
+ 1011  find ~ -maxdepth 4 -type d -name "LASSOUED_MOUSQUES_SCHERRER" 2>/dev/null
+ 1012  cd ~/LASSOUED_MOUSQUES_SCHERRER && git switch main && git pull && git status && tail -5 README.md
+ 1013  cat >> README.md << 'EOF'\n\n## Branching strategy\nWe chose trunk-based development: we are a team of three working on a small repository, so short-lived branches merged quickly into `main` through pull requests are enough and limit conflicts. Git Flow, with long-lived develop, release and hotfix branches, would add complexity we do not need since we never ship versioned releases.\nEOF
+ 1014  tail -5 README.md && git add README.md && git commit -m "docs: add branching strategy" && git push
+ 1015  cd ~/session2/protocol-library\ncat ../worklog-lilia-s2.txt
