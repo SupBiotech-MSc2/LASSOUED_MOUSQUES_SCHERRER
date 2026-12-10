@@ -1,0 +1,2047 @@
+Cloning into 'protocol-library'...
+origin	https://github.com/Louise03M/protocol-library.git (fetch)
+origin	https://github.com/Louise03M/protocol-library.git (push)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (fetch)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (push)
+Switched to a new branch 'docs/add-Louise03M'
+On branch docs/add-Louise03M
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	contributors/Louise03M.md
+
+nothing added to commit but untracked files present (use "git add" to track)
+diff --git a/contributors/Louise03M.md b/contributors/Louise03M.md
+new file mode 100644
+index 0000000..40fcb3f
+--- /dev/null
++++ b/contributors/Louise03M.md
+@@ -0,0 +1,7 @@
++# Louise03M
++
++- **Name:** Louise Mousques
++- **GitHub:** @Louise03M
++- **Group:** 3
++- **Favourite technique:** Western blot, because seeing the bands appear is so satisfying
++
+[docs/add-Louise03M f8b6599] docs: add Louise03M to contributors
+ 1 file changed, 7 insertions(+)
+ create mode 100644 contributors/Louise03M.md
+remote: 
+remote: Create a pull request for 'docs/add-Louise03M' on GitHub by visiting:        
+remote:      https://github.com/Louise03M/protocol-library/pull/new/docs/add-Louise03M        
+remote: 
+To https://github.com/Louise03M/protocol-library.git
+ * [new branch]      docs/add-Louise03M -> docs/add-Louise03M
+From https://github.com/SupBiotech-MSc2/protocol-library
+ * [new branch]      main       -> upstream/main
+Already up to date.
+Everything up-to-date
+remote: 
+remote: Create a pull request for 'feat/dna-ligation-protocol' on GitHub by visiting:        
+remote:      https://github.com/Louise03M/protocol-library/pull/new/feat/dna-ligation-protocol        
+remote: 
+To https://github.com/Louise03M/protocol-library.git
+ * [new branch]      feat/dna-ligation-protocol -> feat/dna-ligation-protocol
+Everything up-to-date
+ 1063  git add protocol.md
+ 1064  ls
+ 1065  ls protocol.md
+ 1066  cat protocol.md
+ 1067  git add protocol.md
+ 1068  ls
+ 1069  cat protocol.md
+ 1070  cat protocol.md git status
+ 1071  git status
+ 1072  git commit -m "feat : Essaie modification Louise"
+ 1073  git config --global user.name "Mousques Louise"
+ 1074  git commit -m "feat : Essaie modification Louise"
+ 1075  git config --global user.mail louise.mousques@gmail.com
+ 1076  git commit -m "feat : Essaie modification Louise"
+ 1077  git push
+ 1078  ls
+ 1079  cat protocol.md
+ 1080  qiime --version
+ 1081  conda --version
+ 1082  qiime --version
+ 1083  sudo apt-get update
+ 1084  sudo apt-get upgrade
+ 1085  ls
+ 1086  bash Anaconda3-2023.03-Linux-x86_64.sh
+ 1087  conda list
+ 1088  wget https://data.qiime2.org/distro/core/qiime2-2023.2-py38-linux
+ 1089  conda.yml 
+ 1090  conda env create -n qiime2-2023.2 --file qiime2-2023.2-py38-linux
+ 1091  conda.yml 
+ 1092  conda env create -n qiime2-2023.2 --file qiime2-2023.2-py38-linux
+ 1093  conda.yml
+ 1094  conda activate qiime2-2023.2
+ 1095  qiime info
+ 1096  mkdir MOUSQUES_moving_picture
+ 1097  cd MOUSQUES_moving_picture
+ 1098  mv C:\Users\louis\OneDrive\Desktop\M2\Metagenomics\sample-metadata.tsv
+ 1099  mv C:\Users\louis\OneDrive\Desktop\M2\Metagenomics\sample-metadata.tsv MOUSQUES-moving_picture
+ 1100  mv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/sample-metadata.tsv ~/MOUSQUES_moving_picture/
+ 1101  cd
+ 1102  ls
+ 1103  cd MOUSQUES_moving_picture
+ 1104  ls
+ 1105  mv /mnt/c/Users\louis\OneDrive\Desktop\M2\Metagenomics\barcodes.fastq ~/MOUSQUES_moving_picture/
+ 1106  mv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/barcodes.fastq.gz .
+ 1107  ls
+ 1108  rm /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/*:Zone.Identifier
+ 1109  ls
+ 1110  mkdir emp-single-end-sequences
+ 1111  ls
+ 1112  cs emp-single-end-sequences
+ 1113  cd emp-single-end-sequences
+ 1114  ls
+ 1115  cd..
+ 1116  cd -
+ 1117  ls
+ 1118  cd sample-metatdata.tsv
+ 1119  ls sample-metadata.tsv
+ 1120  cd sample-metadata.tsv
+ 1121  cat sample-metatdata.tsv
+ 1122  head sample-metadata.tsv
+ 1123  cat sample-metadata.tsv
+ 1124  tail -n +3 sample-metadata.tsv | wc -l
+ 1125  qiime tools import
+ 1126  qiime tools import \ --type EMPSingleEndSequences \ --input-path emp-single-end-sequences \ --output-path emps-single-end-sequences.qza
+ 1127  ls
+ 1128  ls emp-single-end-sequences
+ 1129  ls 
+ 1130  cd emp-single-end-squences
+ 1131  cd emp-single-end-sequences
+ 1132  gzip barcodes.fastq
+ 1133  gzip sequences.fastq
+ 1134  cd ..
+ 1135  ls
+ 1136  ls emp-single-end-squences
+ 1137  ls
+ 1138  cd emp-single-end-sequences
+ 1139  ls
+ 1140  qiime tools import --type EMPSingleEndSequences --input-path emp-single-end-sequences --output-path emp-single-end-sequences.qza
+ 1141  cd--
+ 1142  cd ..
+ 1143  qiime tools import --type EMPSingleEndSequences --input-path emp-single-end-sequences --output-path emp-single-end-sequences.qza
+ 1144  ls
+ 1145  qiime demux emp-single \ --i-seqs emp-single-end-sequences.qza \ --m-barcodes-file sample-metadata.tsv \ --m-barcodes-column barcode-sequence \ --o-per-sample-sequences demux.qza \ --o-error-correction-details demux-details.qza
+ 1146  qiime demux emp-single   --i-seqs emp-single-end-sequences.qza   --m-barcodes-file sample-metadata.tsv   --m-barcodes-column barcode-sequence   --o-per-sample-sequences demux.qza   --o-error-correction-details demux-details.qza
+ 1147  ls
+ 1148  qiime demux summarize \ --i-data demux.qza \ --o-visualization demux.qzv
+ 1149  qiime demux summarize     --i-data demux.qza     --o-visualization visualization.qzv
+ 1150  ls
+ 1151  cd demux.qza 
+ 1152  cat demux.qza
+ 1153  61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c?61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c1;1;128;128;1;0x61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;261;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c?61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c1;1;128;128;1;0x61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c?61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c
+ 1154  ls
+ 1155  cd MOUSQUES_moving_picture
+ 1156  ls
+ 1157  qiime tools view demux.qzv
+ 1158  conda activate qiime2-2023.2
+ 1159  qiime tools view demux.qzv
+ 1160  ls -lh demux*
+ 1161  qiime demux summarize --i-data demux.qza --o-visualization demux.qzv
+ 1162  ls -lh demux*
+ 1163  qiime tools view demux.qzv
+ 1164  cp demux.qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1165  qiime tools view demux.qzv
+ 1166  ls -lh demux*
+ 1167  qiime quality-filter q-score \ --i-demux demux.qza \ --o-filtered-sequences demux-filtered.qza \ --o-filter-stats demux-filter-stats.qza
+ 1168  qiime quality-filter q-score     --i-demux demuxed-seqs.qza     --o-filtered-sequences dumux-filtered.qza     --o-filter-stats demux-filter-stats.qza
+ 1169  ls
+ 1170  q score
+ 1171  ls
+ 1172  qiime deblur denoise-16S \ --i-demultiplexes-sesq demux-filtered.qza \ --p-trim-length 120 \ --o-representative-sequences rep-seqs-deblur.qza \ --o-table table-deblur.qza \ --p-sample-stats \ --o-stats deblur-stats.qza
+ 1173  denoise 16S
+ 1174  ls
+ 1175  mv dumux-filtered.qza demux-filtered.qza
+ 1176  denoise 16S
+ 1177  ls
+ 1178  cd MOUSQUES_moving_picture
+ 1179  ls
+ 1180  conda activate qiime2-2023.2
+ 1181  ls
+ 1182  qiime deblur denoise-16S \ --i-demultiplexed-seqs demux-filterd.qza \ --p-trim-length 120 \ --o-representative-sequences rep-seqs-deblur.qza \ --o-table table-deblur.qza \ --p-sample-stats \ --o-stats deblur-stats.qza
+ 1183  qiime deblur denoise-16S     --i-demultiplexed-seqs demux-filtered.qza     --p-trim-length 120     --p-sample-stats     --o-representative-sequences representative-sequences.qza     --o-table table.qza     --o-stats denoising-stats.qza
+ 1184  mv table-deblur.qza table.qza
+ 1185  ls
+ 1186  mv representative-sequences.qza rep-seqs.qza 
+ 1187  ls
+ 1188  cp denoising-stats.qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1189  cp deblur-stats.qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1190  qiime deblur visualize-stats --i-deblur-stats denoising-stats.qza --o-visualization deblur-stats.qzv
+ 1191  cp deblur-stats.qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1192  qiime feature-table summarize \ --i-table table.qza \ --o-visualization table 
+ 1193  qiime feature-table summarize \ --i-table table.qza \ --o-visualization table.qzv \ --m-sample-metadata-file sample-metadata.tsv qiime feature-table tabulate-seqs \ --i-data rep-seqs.qza \ --o-visualization rep-seqs.qzv
+ 1194  qiime feature-table summarize --i-table table.qza --o-visualization table.qzv --m-sample-metadata-file sample-metadata.tsvqiime feature-table tabulate-seqs --i-data representative-sequences.qza --o-visualization representative-sequences.qzv
+ 1195  qiime feature-table summarize --i-table table.qza --o-visualization table.qzv --m-sample-metadata-file sample-metadata.tsv
+ 1196  qiime feature-table tabulate-seqs --i-data representative-sequences.qza --o-visualization representative-sequences.qzv
+ 1197  ls
+ 1198  qiime feature-table tabulate-seqs --i-data rep-seqs.qza --o-visualization rep-seqs.qzv
+ 1199  cp table.qzv representative-sequences.qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1200  cp table.qzv .qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1201  ls
+ 1202  qiime phylogeny align-to-tree-mafft-fasttree \ --i-sequences rep-seqs.qza \ --o-alignment aligned-rep-seqs.qza \ --o-masked-alignment masked-aligned-rep-seqs.qza \ --o-tree unrooted-tree.qza \ --o-rooted-tree rooted-tree.qza
+ 1203  qiime phylogeny align-to-tree-mafft-fasttree     --i-sequences rep-seqs.qza     --o-alignment aligned-rep-seqs.qza     --o-masked-alignment masked-aligned-rep-seqs.qza     --o-tree unrooted-tree.qza     --o-rooted-tree rooted-tree.qza
+ 1204  ls
+ 1205  qiime tools export --input-path rooted-tree.qza --output-path exported-tree
+ 1206  cp exported-tree/tree.nwk /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1207  cp rooted-tree.qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1208  qiime tools export --input-path rooted-tree.qza --output-path exported-tree
+ 1209  ls exported-tree
+ 1210  cp exported-tree/tree.nwk /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1211  ls
+ 1212  ls rooted-tree.qza
+ 1213  cd rooted-tree.qza
+ 1214  cat rooted-tree.qza
+ 1215  conda activate qiime2-2023.2
+ 1216  ls
+ 1217  cd MOUSQUES_moving_picture
+ 1218  ls
+ 1219  qiime empress --help
+ 1220  ls exported-tree
+ 1221  cp exported-tree/tree.nwk /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1222  ls
+ 1223  cd table.qzv
+ 1224  --p-sampling-depth 514
+ 1225  qiime diversity core-metrics-phylogenetic   --i-phylogeny rooted-tree.qza   --i-table table.qza   --p-sampling-depth 514   --m-metadata-file metadata.tsv   --output-dir core-metrics-results
+ 1226  ls
+ 1227  qiime diversity core-metrics-phylogenetic   --i-phylogeny rooted-tree.qza   --i-table table.qza   --p-sampling-depth 514   --m-metadata-file sample-metadata.tsv   --output-dir core-metrics-results
+ 1228  qiime diversity alpha-group-significance \ --i-alpha-diversity core-metrics-results/faith_pd_vector.qza \ --m-metadata-file sample-metadata.tsv \ --o-visulization core-metrics-results/faith-pd-group-significance.qzv
+ 1229  qiime diversity alpha-group-significance     --i-alpha-diversity alpha-div-faith-pd.qza     --m-metadata-file metadata.tsv     --o-visualization visualization.qzv
+ 1230  ls
+ 1231  qiime diversity alpha-group-significance     --i-alpha-diversity core-metrics-results/faith_pd_vector.qza     --m-metadata-file sample-metadata.tsv     --o-visualization alpha-group-significance-faith-pd.qzv
+ 1232  qiime diversity alpha-group-significance \ --i-alpha-diversity core-metrics-results/evenness_vector.qza \ --m-metadata-file sample-metadata.tsv \ --o-visualization core-metrics-results/evenness-group-significance.qzv
+ 1233  qiime diversity alpha-group-significance     --i-alpha-diversity alpha-div-faith-pd.qza     --m-metadata-file metadata.tsv     --o-visualization visualization.qzv
+ 1234  ls
+ 1235  qiime diversity alpha-group-significance     --i-alpha-diversity core-metrics-results/faith_pd_vector.qza     --m-metadata-file sample-metadata.tsv     --o-visualization alpha-group-significance-faith-pd.qzv
+ 1236  ls
+ 1237  ls core-metrics-results
+ 1238  ls  alpha-group-significance-faith-pd.qzv
+ 1239  cat alpha-group-significance-faith-pd.qzv
+ 1240  ls
+ 1241  ls  alpha-group-significance-faith-pd.qzv
+ 1242  cp core-metrics-results/faith-pd-group-significance.qzv ~/metagénomique/
+ 1243  cp alpha-group-significance-faith-pd.qzv ~/metagénomique/
+ 1244  qiime tools view alpha-group-significance-faith-pd.qzv
+ 1245  ls
+ 1246  qiime diversity beta-group-significance \ --i-distance-matrix core-metrics-results/unweighted_unifrac_distance_matrix.qza \ --m-metadata-file sample-metadata.tsv \ --m-metadata-column body-site \ --o-visualization core-metrics-results/unweighted-unifrac-body-site-significance.qzv \ --p-pairwise
+ 1247  ls
+ 1248  qiime diversity beta-group-significance   --i-distance-matrix core-metrics-results/unweighted_unifrac_distance_matrix.qza   --m-metadata-file sample-metadata.tsv   --m-metadata-column body-site   --o-visualization core-metrics-results/unweighted-unifrac-body-site-significance.qzv   --p-pairwise
+ 1249  qiime diversity beta-group-significance \ --i-distance-matrix core-metrics-results/unweighted_unifrac_distance_matrix.qza \ --m-metadata-file sample-metadata.tsv \ --m-metadata-column subject \ --o-visualization core-metrics-results/unweighted-unifrac-subject-group-significance.qzv \ --p-pairwise
+ 1250  qiime diversity beta-group-significance --i-distance-matrix core-metrics-results/unweighted_unifrac_distance_matrix.qza --m-metadata-file sample-metadata.tsv --m-metadata-column subject --o-visualization core-metrics-results/unweighted-unifrac-subject-group-significance.qzv --p-pairwise
+ 1251  ls
+ 1252  ls core-metrics-results/
+ 1253  cp core-metrics-results/unweighted-unifrac-body-site-significance.qzv core-metrics-results/unweighted-unifrac-subject-group-significance.qzv /mnt/c/Users/VOTRE_NOM/Documents/metagenomique/
+ 1254  ls
+ 1255  cp unweighted-unifrac-body-site-significance.qzv ~/metagénomique/
+ 1256  cp core-metrics-results/unweighted-unifrac-body-site-significance.qzv core-metrics-results/unweighted-unifrac-subject-group-significance.qzv ~/metagénomique/
+ 1257  qiime emperor plot \ --i-pcoa core-metrics-results/unweighted_unifrac_pcoa_results.qza \ --m-metadata-file sample-metadata.tsv \ --p-custom-axes days-since-experiment-start \ --o-visulization core-metrics-results/unweighted-unifrac-emperor-days-since-experiment-start.qzv
+ 1258  emperor plot
+ 1259  qiime emperor plot     --i-pcoa pcoa-result.qza     --m-metadata-file sample-metadata.tsv     --o-visualization plot.qzv
+ 1260  ls
+ 1261  qiime tools view core-metrics-results/unweighted_unifrac_emperor.qzv
+ 1262  qiime diversity alpha-rarefaction \ --i-table table.qza \ --i-phylogeny rooted-tree.qza \ --p-max-depth 4000\ --m-metadata-file sample-metadata.tsv \ --o-visualization alpha-rarefaction.qzv
+ 1263  ls
+ 1264  qiime diversity alpha-rarefaction --i-table table.qza --i-phylogeny rooted-tree.qza --p-max-depth 4000 --m-metadata-file sample-metadata.tsv --o-visualization alpha-rarefaction.qzv
+ 1265  qiime feature-classify-sklearn \ --i-classifier gg-13-8-99-515-806-nb-classifier.qza \ --i-reads rep-seqs.qza \ --o-classification taxonomy.qza
+ 1266  qiime feature-classifier classify-sklearn --i-classifier gg-13-8-99-515-806-nb-classifier.qza --i-reads rep-seqs.qza --o-classification taxonomy.qza
+ 1267  wget https://data.qiime2.org/2023.2/common/gg-13-8-99-515-806-nb-classifier.qza
+ 1268  qiime feature-classifier classify-sklearn --i-classifier gg-13-8-99-515-806-nb-classifier.qza --i-reads rep-seqs.qza --o-classification taxonomy.qza
+ 1269  qiime metadata tabulate \ --m-input-file taxonomy.qza \ --o-visualization taxonomy.qzv
+ 1270  qiime metadata tabulate --m-input-file taxonomy.qza --o-visualization taxonomy.qzv
+ 1271  qiime taxa barplot \ --i-table table.qza \ --i-taxonomy taxonomy.qza \ --m-metadata-file sample-metadata.tsv \ --o-visualization taxa-bar-plots.qzv
+ 1272  qiime taxa barplot --i-table table.qza --i-taxonomy taxonomy.qza --m-metadata-file sample-metadata.tsv --o-visualization taxa-bar-plots.qzv
+ 1273  qiime feature-table filter-samples \ --i-table table.qza \ --m-metadata-file sample-metadata.tsv \ --p-where "[body-site]='gut'" \ --o-filtered-table gut-table.qza
+ 1274  qiime feature-table filter-samples --i-table table.qza --m-metadata-file sample-metadata.tsv --p-where "[body-site]='gut'" --o-filtered-table gut-table.qza
+ 1275  qiime composition add-pseudocount \ --i-table gut-table.qza \ --o-composition-table comp-ut-table.qza
+ 1276  qiime composition add-pseudocount --i-table gut-table.qza --o-composition-table comp-gut-table.qza
+ 1277  qiime composition ancom \ --i-table comp-gut-table.qza \ --m-metadata-file sample-metadata.tsv \ --m-metadata-column subject \ --o-visualization ancom-subject.qzv
+ 1278  qiime composition ancom --i-table comp-gut-table.qza --m-metadata-file sample-metadata.tsv --m-metadata-column subject --o-visualization ancom-subject.qzv
+ 1279  qiime taxa collapse --i-table gut-table.qza --i-taxonomy taxonomy.qza --p-level 6 --o-collapsed-table gut-table-l6.qza
+ 1280  qiime composition add-pseudocount --i-table gut-table-l6.qza --o-composition-table comp-gut-table-l6.qza
+ 1281  qiime composition ancom --i-table comp-gut-table-l6.qza --m-metadata-file sample-metadata.tsv --m-metadata-column subject --o-visualization l6-ancom-subject.qzv
+ 1282  wsl
+ 1283  ls
+ 1284  ls
+ 1285  cd LASSOUED_MOUSQUES_SCHERRER
+ 1286  ls
+ 1287  cat protocol.md
+ 1288  git push origin main
+ 1289  ls
+ 1290  cat protocol.md
+ 1291  git push origin main
+ 1292  ls
+ 1293  cat protocol.md
+ 1294  git push origin main
+ 1295  ls
+ 1296  git push origin main
+ 1297  ls
+ 1298  cd protocol.md
+ 1299  cat protocol.md
+ 1300  git pull origin main
+ 1301  git push origin main
+ 1302  ls
+ 1303  cat protocol.md
+ 1304  git push origin main
+ 1305  wsl --shutdown
+ 1306  ls
+ 1307  cd LASSOUED_MOUSQUES_SCHERRER
+ 1308  ls
+ 1309  cat protocol.md
+ 1310  git push origin main
+ 1311  ls
+ 1312  cat protocol.md
+ 1313  git push origin main
+ 1314  ls
+ 1315  cd LASSOUED_MOUSQUES_SCHERRER
+ 1316  ls
+ 1317  cat protocol.md
+ 1318  git push origin main
+ 1319  ls
+ 1320  cd LASSOUED_MOUSQUES_SCHERRER
+ 1321  ls
+ 1322  cat protocol.md
+ 1323  clear git push origin main
+ 1324  ls
+ 1325  cat protocol.md
+ 1326  git push origin main
+ 1327  git pull origin main
+ 1328  git pull --no-rebase origin main
+ 1329  git push origin main
+ 1330  ls
+ 1331  cat protocol.md
+ 1332  git push origin main
+ 1333  git pull origin main
+ 1334  git status
+ 1335  nano protocol.md
+ 1336  ls
+ 1337  cat protocol.md
+ 1338  ls
+ 1339  cd protocol.md
+ 1340  cat protocol.md
+ 1341  perl -0 -i -pe 's/<<<<<<< HEAD\n(Modification essaie Louise\n)=======\n((?:.\n)?)>>>>>>> [^\n]*\n/$2$1/' protocol.md
+ 1342  tail -5 protocol.md
+ 1343  ls
+ 1344  cat protocol.md
+ 1345  sed -i '/^<<<<<<< /d; /^=======/d; /^>>>>>>> /d' protocol.md
+ 1346  ls
+ 1347  cat protocol.md
+ 1348  sed -i '/^Modification essaie Louise/d' protocol.md
+ 1349  echo 'Louise : step 5 could add a negative control (non-targeting sgRNA)' >> protocol.md
+ 1350  tail -5 protocol.md
+ 1351  git push origin main
+ 1352  ls
+ 1353  cat protocol.md
+ 1354  git add protocol.md
+ 1355  git commit --no-edit 2>&1 | tee -a worklog-louise.txt
+ 1356  git push origin main 2>&1 | tee -a worklog-louise.txt
+ 1357  git config --global user.name "Louise Mousques"
+ 1358  git config --global user.email "louise.mousques-girard@supbiotech.fr"
+ 1359  git pull --no-edit origin main 2>&1 | tee -a worklog-louise.txt
+ 1360  git push origin main 2>&1 | tee -a worklog-louise.txt
+ 1361  git log --oneline | tee -a worklog-louise.txt
+ 1362  git config --global pull.rebase false
+ 1363  git pull --no-edit origin main 2>&1 | tee -a worklog-louise.txt
+ 1364  git push origin main 2>&1 | tee -a worklog-louise.txt
+ 1365  ls
+ 1366  cat protocol.md
+ 1367  ls
+ 1368  git restore
+ 1369  echo "**Status:** BROKEN" >> protocol.md
+ 1370  git status
+ 1371  git restore protocol.md
+ 1372  git status
+ 1373  tail -5 protocol.md
+ 1374  git status
+ 1375  echo "test throwaway" >> protocol.md
+ 1376  git add protocol.md
+ 1377  git commit -m "test: throwaway commit"
+ 1378  git log --oneline
+ 1379  git reset HEAD~1
+ 1380  git status
+ 1381  git log --oneline
+ 1382  git restore protocol.md
+ 1383  git status
+ 1384  echo "test throwaway" >> protocol.md
+ 1385  git add protocol.md
+ 1386  git commit -m "test: throwaway commit"
+ 1387  git log --oneline
+ 1388  git reset HEAD~1
+ 1389  git status
+ 1390  git restore protocol.md
+ 1391  git status
+ 1392  git log --oneline
+ 1393  021eb15 feat : Essaie modification Louise
+ 1394  Essaie modification Louise
+ 1395  git revert 021eb15
+ 1396  git push origin main
+ 1397  git log --oneline
+ 1398  tail -8 protocol.md
+ 1399  echo "Louise : step 5 could add a negative control (non-targeting sgRNA)" >> protocol.md
+ 1400  git add protocol.md
+ 1401  git commit -m "feat: restore team note from louise"
+ 1402  git push origin main
+ 1403  git status
+ 1404  cd protocol.md
+ 1405  cat protocol.md
+ 1406  sed -i '/^<<<<<<< /d;/^=======$/d;/^>>>>>>> /d' protocol.md
+ 1407  awk '!(/^Louise : step 5 could add a negative control/ && seen++)' protocol.md > tmp.md && mv tmp.md protocol.md
+ 1408  grep -n "<<<<<<<\|=======\|>>>>>>>" protocol.md
+ 1409  tail -8 protocol.md
+ 1410  git add protocol.md
+ 1411  git commit -m "fix: remove leftover conflict markers"
+ 1412  git push origin main
+ 1413  echo "Louise : test revert line" >> protocol.md
+ 1414  git add protocol.md
+ 1415  git commit -m "feat: add louise test line"
+ 1416  git push origin main
+ 1417  git revert --no-edit HEAD
+ 1418  git push origin main
+ 1419  git log --oneline
+ 1420  tail -8 protocol.md
+ 1421  git push origin main
+ 1422  git pull --no-rebase --no-edit origin main
+ 1423  grep -n "<<<<<<<\|=======\|>>>>>>>" protocol.md
+ 1424  git push origin main
+ 1425  git status
+ 1426  git log --oneline
+ 1427  tail -8 protocol.md
+ 1428  grep -n "Louise" protocol.md
+ 1429  git revert --no-edit 2d46bcb
+ 1430  git log
+ 1431  git show 63e53e8
+ 1432  git show 0178a55
+ 1433  git show --stat 63e53e8
+ 1434  [200~echo "test" >> protocol.md
+ 1435  git diff
+ 1436  git restore protocol.md~
+ 1437  echo "test" >> protocol.md
+ 1438  git diff
+ 1439  git add protocol.md
+ 1440  git diff --staged
+ 1441  git restore --staged protocol.md
+ 1442  git restore protocol.md
+ 1443  git status
+ 1444  git checkout -b feature/louise-idea
+ 1445  git branch
+ 1446  sed -i '/^- Trypsin-EDTA/a - Cell culture medium (DMEM + 10% FBS)' protocol.md
+ 1447  git diff
+ 1448  git add protocol.md
+ 1449  git commit -m "feat: add culture medium to reagents list"
+ 1450  git push origin feature/louise-idea
+ 1451  git switch main
+ 1452  git status
+ 1453  grep -n "Cell culture medium" protocol.md
+ 1454  git switch feature/louise-idea
+ 1455  grep -n "Cell culture medium" protocol.md
+ 1456  rm "how 2d46bcb"
+ 1457  git status
+ 1458  git branch
+ 1459  sed -i '/^- Cell culture medium/a - Antibiotic-free recovery medium' protocol.md
+ 1460  git add protocol.md
+ 1461  git commit -m "feat: add recovery medium to reagents list"
+ 1462  git log --oneline main
+ 1463  git log --oneline
+ 1464  git rebase main
+ 1465  git log --oneline --graph
+ 1466  git log --oneline --graph --all
+ 1467  git fetch origin
+ 1468  git branch -r --merged origin/main
+ 1469  git branch -r --no-merged origin/main
+ 1470  git switch main
+ 1471  git pull origin main
+ 1472  git add worklog-louise.txt
+ 1473  git commit -m "docs: add louise worklog"
+ 1474  git push origin main
+ 1475  git status
+ 1476  git push origin feature/louise-idea
+ 1477  git merge feature/louise-idea
+ 1478  git push origin main
+ 1479  git status
+ 1480  git merge --abort
+ 1481  git pull --no-rebase --no-edit origin main
+ 1482  git merge feature/louise-idea
+ 1483  grep -n -B2 -A8 "<<<<<<<" protocol.md
+ 1484  sed -i '/^<<<<<<< /d;/^=======$/d;/^>>>>>>> /d' protocol.md
+ 1485  grep -n "<<<<<<<\|=======\|>>>>>>>" protocol.md
+ 1486  sed -n '10,25p' protocol.md
+ 1487  git add protocol.md
+ 1488  git commit --no-edit
+ 1489  git push origin main
+ 1490  git status
+ 1491  git branch -r --no-merged origin/main
+ 1492  git log --oneline --graph --all
+ 1493  git switch main 2>&1 | tee -a worklog-louise.txt
+ 1494  git pull --no-edit origin main 2>&1 | tee -a worklog-louise.txt
+ 1495  sed -i '/^- Antibiotic-free recovery medium$/d' protocol.md
+ 1496  sed -n '/## Reagents/,/## Steps/p' protocol.md
+ 1497  git add protocol.md
+ 1498  git commit -m "fix: remove duplicate recovery medium" | tee -a worklog-louise.txt
+ 1499  git push origin main 2>&1 | tee -a worklog-louise.txt
+ 1500  echo 'ligne de test' >> protocol.md
+ 1501  git add protocol.md
+ 1502  git commit -m "test: throwaway commit" | tee -a worklog-louise.txt
+ 1503  git log --oneline -3 | tee -a worklog-louise.txt
+ 1504  git reset HEAD~1 2>&1 | tee -a worklog-louise.txt
+ 1505  git log --oneline -3 | tee -a worklog-louise.txt
+ 1506  git status | tee -a worklog-louise.txt
+ 1507  git restore protocol.md
+ 1508  git status | tee -a worklog-louise.txt
+ 1509  git add worklog-louise.txt
+ 1510  git commit -m "docs: update worklog for louise"
+ 1511  git push origin main
+ 1512  git status
+ 1513  cd ~/LASSOUED_MOUSQUES_SCHERRER
+ 1514  git switch main
+ 1515  git pull --no-edit origin main
+ 1516  git status
+ 1517  ls
+ 1518  conda env list
+ 1519  conda activate tp_crk3
+ 1520  conda install -c conda-forge vina meeko -y
+ 1521  conda create -n tp_crk3 python=3.11 -y 
+ 1522  conda activate t_crk3
+ 1523  conda activate tp_crk3
+ 1524  conda install -c conda-forge \ 
+ 1525  pymol-open-source \ 
+ 1526  vina \ 
+ 1527  meeko \ 
+ 1528  prody \ 
+ 1529  rdkit \ 
+ 1530  openbabel \ 
+ 1531  pdbfixer \ 
+ 1532  openmm \ 
+ 1533  biopython \ 
+ 1534  gemmi \ 
+ 1535  numpy \ 
+ 1536  pandas -y 
+ 1537  conda install -c conda-forge vina meeko prody rdkit openbabel -y
+ 1538  conda create -n tp_crk3 python=3.11 -y 
+ 1539  conda activate tp_crk3 
+ 1540  $ conda activate tp_crk3
+ 1541  conda activate tp_crk3
+ 1542  conda info --envs 
+ 1543  python --version 
+ 1544  conda install -c conda-forge \ 
+ 1545  pymol-open-source \ 
+ 1546  vina \ 
+ 1547  meeko \ 
+ 1548  prody \ 
+ 1549  rdkit \ 
+ 1550  openbabel \ 
+ 1551  pdbfixer \ 
+ 1552  openmm \ 
+ 1553  biopython \ 
+ 1554  gemmi \ 
+ 1555  numpy \ 
+ 1556  pandas -y
+ 1557  conda install -c conda-forge pymol-open-source vina meeko prody rdkit openbabel pdbfixer openmm biopython gemmi numpy pandas -y
+ 1558  conda install -n base -c conda-forge conda-libmamba-solver
+ 1559  conda config --set solver libmamba
+ 1560  conda install -c conda-forge \ 
+ 1561  pymol-open-source \ 
+ 1562  vina \ 
+ 1563  meeko \ 
+ 1564  prody \ 
+ 1565  rdkit \ 
+ 1566  openbabel \ 
+ 1567  pdbfixer \ 
+ 1568  openmm \ 
+ 1569  biopython \ 
+ 1570  gemmi \ 
+ 1571  numpy \ 
+ 1572  pandas -y
+ 1573  conda info --envs 
+ 1574  python --version 
+ 1575  conda list | grep -E "rdkit|vina|meeko|prody|openbabel|pdbfixer|openmm|biopython|gemmi|pymol|numpy|pandas"
+ 1576  which conda
+ 1577  conda --version
+ 1578  conda install -n base -c conda-forge conda-libmamba-solver -y
+ 1579  conda config --set solver classic
+ 1580  conda install -n base -c conda-forge conda-libmamba-solver -y
+ 1581  conda install -c conda-forge \ 
+ 1582  pymol-open-source \ 
+ 1583  vina \ 
+ 1584  meeko \ 
+ 1585  prody \ 
+ 1586  rdkit \ 
+ 1587  openbabel \ 
+ 1588  pdbfixer \ 
+ 1589  openmm \ 
+ 1590  biopython \ 
+ 1591  gemmi \ 
+ 1592  numpy \ 
+ 1593  pandas -y
+ 1594  conda env list
+ 1595  conda deactivate
+ 1596  conda delete tp_crk3
+ 1597  conda remove --name tp_crk3
+ 1598  conda remove tp_crk3
+ 1599  conda env list
+ 1600  conda remove -h
+ 1601  conda remove -n tp_crk3
+ 1602  conda activate tp_crk3
+ 1603  conda remove -n tp_crk3
+ 1604  conda install -c conda-forge \ 
+ 1605  pymol-open-source \ 
+ 1606  vina \ 
+ 1607  meeko \ 
+ 1608  prody \ 
+ 1609  rdkit \ 
+ 1610  openbabel \ 
+ 1611  pdbfixer \ 
+ 1612  openmm \ 
+ 1613  biopython \ 
+ 1614  gemmi \ 
+ 1615  numpy \ 
+ 1616  pandas -y
+ 1617  conda install -c conda-forge pymol-open-source vina meeko prody rdkit openbabel pdbfixer 
+ 1618  conda install -c conda-forge vina meeko prody rdkit openbabel pdbfixer -y
+ 1619  conda version
+ 1620  anaconda version
+ 1621  conda version
+ 1622  conda verify
+ 1623  conda version
+ 1624  conda activate tp_crk3 
+ 1625  conda info --envs 
+ 1626  python --version
+ 1627  conda --version
+ 1628  ls -d ~/miniforge3 ~/miniconda3 ~/anaconda3 2>/dev/null
+ 1629  ~/miniforge3/bin/conda init bash
+ 1630  ls -d ~/miniforge3 ~/miniconda3 ~/anaconda3 2>/dev/null
+ 1631  /home/louise/anaconda3/bin/conda --version
+ 1632  cd ~
+ 1633  wget https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh
+ 1634  bash Miniforge3-Linux-x86_64.sh
+ 1635  which conda
+ 1636  conda --version
+ 1637  which conda
+ 1638  conda --version
+ 1639  conda create -n tp_crk3 python=3.11 -y
+ 1640  conda activate tp_crk3
+ 1641  conda actiate tp_crk3
+ 1642  conda install -c conda-forge \ 
+ 1643  pymol-open-source \ 
+ 1644  vina \ 
+ 1645  meeko \ 
+ 1646  prody \ 
+ 1647  rdkit \ 
+ 1648  openbabel \ 
+ 1649  pdbfixer \ 
+ 1650  openmm \ 
+ 1651  biopython \ 
+ 1652  gemmi \ 
+ 1653  numpy \ 
+ 1654  pandas -y
+ 1655  python -c "import rdkit, Bio, prody, openmm, meeko, gemmi, pandas, numpy; print('ok')"
+ 1656  which python
+ 1657  conda install -c conda-forge rdkit openbabel vina meeko prody pdbfixer openmm biopython gemmi numpy pandas -y
+ 1658  conda config --show solver
+ 1659  conda config --set solver libmamba
+ 1660  conda install -c conda-forge rdkit openbabel vina meeko prody pdbfixer openmm biopython gemmi numpy pandas -y
+ 1661  python -c "import rdkit, Bio, prody, openmm, meeko, gemmi, pandas, numpy; print('ok')"
+ 1662  vina --help | head -n 3
+ 1663  conda install -c conda-forge pymol-open-source -y
+ 1664  pymol -c -q
+ 1665  pymol
+ 1666  conda activate tp_crk3
+ 1667  conda install -c salilab modeller -y
+ 1668  export KEY_MODELLER=ta_cle
+ 1669  conda install -c salilab modeller -y
+ 1670  python -c "import modeller; print('ok')"
+ 1671  conda activate tp_crk3 
+ 1672  conda install -c salilab modeller -y
+ 1673  conda activate tp_crk3
+ 1674  CONFIG=$(find $CONDA_PREFIX -name config.py -path "*modeller*" | head -n 1)
+ 1675  echo "Fichier trouvé : $CONFIG"
+ 1676  sed -i "s/^license *=.*/license = 'MODELIRANJE'/" "$CONFIG"
+ 1677  grep license "$CONFIG"
+ 1678  python -c "from modeller import *; env = Environ(); print('Modeller OK')"
+ 1679  python --version 
+ 1680  vina --help 
+ 1681  mk_prepare_receptor.py -h 
+ 1682  mk_prepare_ligand.py -h 
+ 1683  mk_export.py -h 
+ 1684  pdbfixer --help 
+ 1685  obabel -V 
+ 1686  pymol 
+ 1687  python -c "import prody, rdkit, Bio; print('Imports OK')" 
+ 1688  python -c "from modeller import Environ; Environ(); print('MODELLER OK')" 
+ 1689  cd ~
+ 1690  mkdir -p TP1_CRK3/{data,scripts,models,prepared,docking,figures}
+ 1691  cd TP1_CRK3
+ 1692  cp CHEMIN_TP_CDK2/1FVV_CDK2_A_ligand107.pdb data/
+ 1693  cp CHEMIN_TP_CDK2/CDK2_*.sdf data/
+ 1694  cd ~
+ 1695  mkdir -p TP1_CRK3/{data,scripts,models,prepared,docking,figures}
+ 1696  cd TP1_CRK3
+ 1697  cp CHEMIN_TP_CDK2/1FVV_CDK2_A_ligand107.pdb data/
+ 1698  cp CHEMIN_TP_CDK2/CDK2_*.sdf data/
+ 1699  find /mnt/c/Users/louis -name "1FVV_CDK2_A_ligand107.pdb" 2>/dev/null
+ 1700  find /mnt/c/Users/louis -name "CDK2_01.sdf" 2>/dev/null
+ 1701  cd ~/TP1_CRK3
+ 1702  cp /mnt/c/Users/louis/Documents/TP_CDK2/1FVV_CDK2_A_ligand107.pdb data/
+ 1703  cp /mnt/c/Users/louis/Documents/TP_CDK2/CDK2_*.sdf data/
+ 1704  cd ~/TP1_CRK3
+ 1705  SRC="/mnt/c/Users/louis/OneDrive/Desktop/M2/Molécular modélization/Données TP1"
+ 1706  cp "$SRC/1FVV_CDK2_A_ligand107.pdb" data/
+ 1707  cp "$SRC"/CDK2_*.sdf data/
+ 1708  ls
+ 1709  ls -l data/
+ 1710  ls data/CDK2_*.sdf | wc -l
+ 1711  ls
+ 1712  cd data
+ 1713  ls
+ 1714  cd..
+ 1715  cd ..
+ 1716  nano data/crk3.fasta
+ 1717  LS
+ 1718  ls
+ 1719  ls tp_crk3
+ 1720  cd tp_crk3
+ 1721  wget -L -O mgltools.tar.gz 
+ 1722  "https://github.com/sannerlab/downloads/releases/download/mgltools-1.5.7/
+ 1723  mgltools_x86_64Linux2_1.5.7p1.tar.gz" 
+ 1724  tar -xzvf mgltools.tar.gz cd mgltools_x86_64Linux2_1.5.7/ 
+ 1725  ./install.sh 
+ 1726  ./bin/adt 
+ 1727  ls
+ 1728  conda active tp_cdk3
+ 1729  td_cdk3
+ 1730  conda active td_cdk3
+ 1731  conda activate tp_crk3
+ 1732  ls
+ 1733  cd tp_crk3
+ 1734  cd
+ 1735  conda activate tp_crk3
+ 1736  conda env list
+ 1737  cd ~/TP1_CRK3
+ 1738  # 0. Activer l'environnement
+ 1739  conda activate tp_crk3
+ 1740  # 1. Créer l'arborescence
+ 1741  mkdir -p ~/TP1_CRK3/{data,scripts,models,prepared,docking,figures}
+ 1742  cd ~/TP1_CRK3
+ 1743  # 2. Copier les fichiers fournis (PDB de référence + 10 ligands)
+ 1744  SRC="/mnt/c/Users/louis/OneDrive/Desktop/M2/Molécular modélization/Données TP1"
+ 1745  cp "$SRC/1FVV_CDK2_A_ligand107.pdb" data/
+ 1746  cp "$SRC"/CDK2_*.sdf data/
+ 1747  # 3. Vérifier la présence des fichiers
+ 1748  ls -l data/
+ 1749  echo "Nombre de ligands SDF : $(ls data/CDK2_*.sdf | wc -l) (attendu : 10)"
+ 1750  [ -f data/1FVV_CDK2_A_ligand107.pdb ] && echo "PDB : OK" || echo "PDB : MANQUANT"
+ 1751  [ -f data/crk3.fasta ] && echo "FASTA : OK" || echo "FASTA : MANQUANT"
+ 1752  # 4. Afficher l'arborescence
+ 1753  ls -R
+ 1754  cat > data/crk3.fasta << 'EOF'
+ 1755  >CRK3
+ 1756  COLLEZ_ICI_LA_SEQUENCE
+ 1757  EOF
+ 1758  head -c 200 data/crk3.fasta
+ 1759  grep -v ">" data/crk3.fasta | tr -d '\n' | wc -c
+ 1760  conda activate tp_crk3
+ 1761  cd ~/TP1_CRK3
+ 1762  curl -s "https://rest.uniprot.org/uniprotkb/P54666.fasta" -o data/crk3.fasta
+ 1763  head -n 2 data/crk3.fasta
+ 1764  grep -v ">" data/crk3.fasta | tr -d '\n' | wc -c
+ 1765  sed -i '1s/.*/>CRK3/' data/crk3.fasta
+ 1766  head -n 2 data/crk3.fasta
+ 1767  ls -R data/ | head -n 20
+ 1768  for d in data scripts models prepared docking figures; do [ -d $d ] && echo "$d : OK" || echo "$d : MANQUANT"; done
+ 1769  ls -R
+ 1770  ls
+ 1771  cd models
+ 1772  ls
+ 1773  cd..
+ 1774  cd ..
+ 1775  ls
+ 1776  ls -R data/ | head -n 20
+ 1777  conda activate tp_crk3 
+ 1778  conda install -c salilab modeller -y 
+ 1779  python --version 
+ 1780  vina --help 
+ 1781  mk_prepare_receptor.py -h 
+ 1782  mk_prepare_ligand.py -h 
+ 1783  mk_export.py -h 
+ 1784  pdbfixer --help 
+ 1785  obabel -Vpython -c "import prody, rdkit, Bio; print('Imports OK')" 
+ 1786  python -c "from modeller import Environ; Environ(); print('MODELLER OK')" # Finally launch PyMOL  pymol 
+ 1787  conda list modeller
+ 1788  mkdir -p data scripts models prepared docking figures
+ 1789  ls
+ 1790  ls data/
+ 1791  tree
+ 1792  nano data/crk3.fasta
+ 1793  conda install -c conda-forge biopython -y
+ 1794  python scripts/align_crk3.py
+ 1795  nano scripts/align_crk3.py
+ 1796  ls scripts/
+ 1797  cat -A scripts/align_crk3.py | sed -n '18,26p'
+ 1798  python scripts/align_crk3.py
+ 1799  ls models/
+ 1800  cat models/crk3_template.pap
+ 1801  python scripts/align_crk3.py 
+ 1802  ls
+ 1803  ls scripts
+ 1804  head -3 models/crk3_template.ali
+ 1805  grep -A1 ">P1;CRK3" models/crk3_template.ali
+ 1806  nano scripts/build_crk3.py
+ 1807  ls
+ 1808  ls scripts
+ 1809  python scripts/build_crk3.py
+ 1810  ls
+ 1811  ls scripts
+ 1812  cat build_crk3.py
+ 1813  nano build_crk3.py
+ 1814  nano scripts/build_crk3.py
+ 1815  cat -A scripts/build_crk3.py | sed -n '8,16p'
+ 1816  python scripts/build_crk3.py
+ 1817  ls
+ 1818  cd ..
+ 1819  ls
+ 1820  cd TP1_CRK3
+ 1821  ls
+ 1822  ls models
+ 1823  cp /mnt/c/Users/louis/Downloads/AF-P54666-F1-model_v*.pdb ~/TP1_CRK3/models/crk3_alphafold.pdb
+ 1824  ls /mnt/c/Users/louis/Downloads/ | grep AF-
+ 1825  cp /mnt/c/Users/louis/Downloads/AF-P54666-F1-model_v6.pdb ~/TP1_CRK3/models/crk3_alphafold.pdb
+ 1826  grep " CA " ~/TP1_CRK3/models/crk3_alphafold.pdb | wc -l
+ 1827  grep " CA " models/crk3_alphafold.pdb | awk '{s+=substr($0,61,6); n++} END {print "pLDDT moyen (1-311):", s/n}'
+ 1828  grep " CA " models/crk3_alphafold.pdb | awk '{r=substr($0,23,4)+0; if(r>=23 && r<=306){s+=substr($0,61,6); n++}} END {print "pLDDT moyen 23-306:", s/n, "sur", n, "residus"}'
+ 1829  grep " CA " models/crk3_alphafold.pdb | awk '{if (substr($0,61,6)+0 < 70) print substr($0,18,3), substr($0,23,4)+0, substr($0,61,6)+0}'
+ 1830  pymol
+ 1831  ls
+ 1832  ls models
+ 1833  ls crk3_template.pap
+ 1834  cat crk3_template.pap
+ 1835  cd crk3_template.pap
+ 1836  ls
+ 1837  pdbfixer models/crk3_best.pdb \ --ph=7.4 \ --keep-heterogens=none \ --output=prepared/crk3_H.pdb 
+ 1838  pdbfixer models/crk3_best.pdb --ph=7.4 --keep-heterogens=none --output=prepared/crk3_H.pdb
+ 1839  ls -lh prepared/crk3_H.pdb
+ 1840  grep -c " H " prepared/crk3_H.pdb
+ 1841  grep " CA " prepared/crk3_H.pdb | head -1
+ 1842  grep " CA " prepared/crk3_H.pdb | tail -1
+ 1843  pymol
+ 1844  data/CDK2_01.sdf 
+ 1845  data/CDK2_02.sdf 
+ 1846  ... 
+ 1847  data/CDK2_10.sdf 
+ 1848  ls -l data/CDK2_*.sdf
+ 1849  grep -c '\$\$\$\$' data/CDK2_*.sdf
+ 1850  ls data/inventory.csv
+ 1851  head -5 data/inventory.csv
+ 1852  column -s, -t data/inventory.csv | head -12
+ 1853  find ~ -name "inventory.csv" 2>/dev/null
+ 1854  find /mnt/c/Users/louis/Downloads -name "*inventory*" 2>/dev/null
+ 1855  cp /mnt/c/Users/louis/Downloads/inventory.csv data/
+ 1856  ls
+ 1857  ls data
+ 1858  ls
+ 1859  nano scripts/prepare_ligands.py
+ 1860  ls
+ 1861  ls scipts
+ 1862  ls scripts
+ 1863  python scripts/prepare_ligands.py
+ 1864  nano scripts/prepare_ligands.py
+ 1865  python scripts/prepare_ligands.py 
+ 1866  for ligand in prepared/CDK2_*_H.sdf; do  name=$(basename "$ligand" _H.sdf) ; mk_prepare_ligand.py \ -i "$ligand" \ -o "prepared/${name}.pdbqt" ; done
+ 1867  for ligand in prepared/CDK2_*_H.sdf; do name=$(basename "$ligand" _H.sdf); mk_prepare_ligand.py -i "$ligand" -o "prepared/${name}.pdbqt"; done
+ 1868  pymol
+ 1869  mk_prepare_receptor.py \ -i prepared/crk3_aligned.pdb \ --write_pdbqt prepared/crk3_receptor.pdbqt \ --box_enveloping prepared/ligand107_aligned.pdb \ --padding 6.0 \ --write_vina_box prepared/box.txt 
+ 1870  mk_prepare_receptor.py -i prepared/crk3_aligned.pdb -p prepared/crk3_receptor.pdbqt --box_enveloping prepared/ligand107_aligned.pdb --padding 6.0 -v prepared/box.txt
+ 1871  ls -lh prepared/crk3_receptor.pdbqt prepared/box.txt
+ 1872  conda activate tp_crk3 
+ 1873  vina  --receptor prepared/crk3_receptor.pdbqt  
+ 1874  cat prepared/box.txt
+ 1875  vina --receptor prepared/crk3_receptor.pdbqt --ligand prepared/CDK2_XXX.pdbqt --center_x X --center_y Y --center_z Z --size_x X --size_y Y --size_z Z --out results/docking_result.pdbqt
+ 1876  vina --receptor prepared/crk3_receptor.pdbqt --ligand prepared/CDK2_NOM.pdbqt --center_x -9.974 --center_y 208.451 --center_z 113.404 --size_x 24.824 --size_y 18.397 --size_z 20.385 --out results/docking_result.pdbqt
+ 1877  ls prepared/CDK2_*.pdbqt
+ 1878  mkdir -p results && vina --receptor prepared/crk3_receptor.pdbqt --ligand prepared/CDK2_01.pdbqt --center_x -9.974 --center_y 208.451 --center_z 113.404 --size_x 24.824 --size_y 18.397 --size_z 20.385 --out results/CDK2_01_docked.pdbqt
+ 1879  nano scripts/dock_all.sh
+ 1880  bash scripts/dock_all.sh 
+ 1881  nano scripts/dock_all.sh
+ 1882  bash scripts/dock_all.sh 
+ 1883  mk_export.py \ 
+ 1884  docking/CDK2_01_out.pdbqt \ -s docking/CDK2_01_docked.sdf 
+ 1885  mk_export.py docking/CDK2_01_out.pdbqt -s docking/CDK2_01_docked.sdf
+ 1886  ls -lh docking/CDK2_01_docked.sdf
+ 1887  pymol
+ 1888  # Si les SDF contiennent la propriété du score
+ 1889  for f in docking/CDK2_*_docked.sdf; do   echo -n "$f : ";   grep -A1 -m1 "minimizedAffinity\|vina\|score" "$f" | tail -1; done
+ 1890  ls docking/
+ 1891  for i in 01 02 03 04 05 06 07 08 09 10; do   echo -n "CDK2_$i : ";   grep -m1 "REMARK VINA RESULT" docking/CDK2_${i}_out.pdbqt | awk '{print $4}'; done
+ 1892  from pymol import cmd
+ 1893  cmd.load("prepared/crk3_aligned.pdb", "crk3")
+ 1894  cmd.remove("hydrogens")
+ 1895  for i in ["01","02","03","04","05","06","07","08","09","10"]:;     lig = f"lig_{i}"
+ 1896  pymol -cq contacts.py
+ 1897  cat > contacts.py << 'EOF'
+ 1898  from pymol import cmd
+ 1899  cmd.load("prepared/crk3_aligned.pdb", "crk3")
+ 1900  cmd.remove("hydrogens")
+ 1901  for i in ["01","02","03","04","05","06","07","08","09","10"]:
+ 1902      lig = f"lig_{i}"
+ 1903      cmd.load(f"docking/CDK2_{i}_out.pdbqt", lig, 1)
+ 1904      cmd.remove(f"{lig} and hydrogens")
+ 1905      cmd.select("pk", f"byres (crk3 within 4.0 of {lig})")
+ 1906      res = []
+ 1907      cmd.iterate("pk and name CA", "res.append(resn+str(resi))", space={"res": res})
+ 1908      n_clash = cmd.select("cl", f"crk3 within 2.8 of {lig}")
+ 1909      print(f"CDK2_{i} | clash<2.8A: {n_clash} | {' '.join(res)}")
+ 1910      cmd.delete(lig); cmd.delete("cl")
+ 1911  EOF
+ 1912  ls contacts.py
+ 1913  pymol -cq contacts.py
+ 1914  ls
+ 1915  ls scripts
+ 1916  zip -r scripts.zip scripts/
+ 1917  sudo apt install zip
+ 1918  zip -r scripts.zip scripts/
+ 1919  scp ~/Downloads/shotgun-assembly.yml username@server_ip:~/
+ 1920  ls /mnt/c/Users/louis/Downloads/shotgun-assembly.yml
+ 1921  ssh username@server_ip
+ 1922  ssh ma27-mlouise@10.201.27.2
+ 1923  ls -l ~/shotgun-assembly.yml
+ 1924  conda env create -f ~/shotgun-assembly.yml
+ 1925  ssh ma27-mlouise@10.201.27.2
+ 1926  ls -l ~/shotgun-assembly.yml
+ 1927  conda env create -f ~/shotgun-assembly.yml
+ 1928  ssh ma27-mlouise@10.201.27.2
+ 1929  ls
+ 1930  mkdir projet1_metagenomics
+ 1931  ls 
+ 1932  cd projet1_metagenomics
+ 1933  ls
+ 1934  cd ..
+ 1935  ls
+ 1936  cd  projet1_metagenomics
+ 1937  ls
+ 1938  cd ..
+ 1939  ls
+ 1940  cd Downloads
+ 1941  ls
+ 1942  cd ..
+ 1943  ls
+ 1944  cd projet1_metagenomics
+ 1945  ls
+ 1946  C:\Users\louis\OneDrive\Desktop\M2\Metagenomics\projet 1\metadata.tsv
+ 1947  cp "/mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/projet 1/metadata.tsv" .
+ 1948  ls
+ 1949  ls -lh
+ 1950  head -n 3 metadata.tsv
+ 1951  ls
+ 1952  head -n 5 metadata.tsv
+ 1953  cd /mnt/c/Users/louis/projet1_metagenomics
+ 1954  mkdir -p reads qiime2_output
+ 1955  # copiez ou téléchargez ici les fichiers *_R1*.fastq.gz et *_R2*.fastq.gz
+ 1956  ls reads | head
+ 1957  ls reads | wc -l
+ 1958  cat > make_manifest.py << 'EOF'
+ 1959  import glob, os
+ 1960  import pandas as pd
+ 1961  READS_DIR = os.path.abspath("reads")
+ 1962  meta = pd.read_csv("metadata.tsv", sep="\t", skiprows=[1], dtype=str)
+ 1963  meta = meta[meta["Sequenced 16S"] == "Y"]
+ 1964  print(f"{len(meta)} échantillons marqués 'Sequenced 16S = Y'")
+ 1965  def find(key):
+ 1966      if not isinstance(key, str) or not key.strip():
+ 1967          return None
+ 1968      r1 = sorted(glob.glob(f"{READS_DIR}/*{key}*R1*.fastq*"))
+ 1969      r2 = sorted(glob.glob(f"{READS_DIR}/*{key}*R2*.fastq*"))
+ 1970      return (r1[0], r2[0]) if len(r1) == 1 and len(r2) == 1 else None
+ 1971  rows, missing = [], []
+ 1972  for _, r in meta.iterrows():
+ 1973      hit = find(r["sample-uuid"]) or find(r["sample-id"])
+ 1974      if hit:
+ 1975          rows.append((r["sample-id"], hit[0], hit[1]))
+ 1976      else:
+ 1977          missing.append(r["sample-id"])
+ 1978  pd.DataFrame(rows, columns=["sample-id", "forward-absolute-filepath",
+ 1979                              "reverse-absolute-filepath"]) \
+ 1980    .to_csv("manifest.tsv", sep="\t", index=False)
+ 1981  pd.Series(missing, name="sample-id").to_csv("samples_without_reads.tsv",
+ 1982                                              index=False)
+ 1983  print(f"{len(rows)} échantillons dans le manifeste, {len(missing)} sans reads")
+ 1984  EOF
+ 1985  python make_manifest.py
+ 1986  head -n 3 manifest.tsv
+ 1987  ls
+ 1988  scp /mnt/c/Users/louis/Downloads/shotgun-assembly.yml ma27-mlouise@10.201.27.2:~/
+ 1989  ls -l ~/shotgun-assembly.yml
+ 1990  scp "ma27-mlouise@10.201.27.2:~/shotgun_assembly/data/quast_ERR22315*.html" /mnt/c/Users/louis/Downloads/
+ 1991  ls
+ 1992  git --version
+ 1993  cd LASSOUED_MOUSQUES_SCHERRER
+ 1994  ls
+ 1995  git clone https://github.com/<votre-nom-utilisateur>/protocol-library.git
+ 1996  cd protocol-library
+ 1997  git clone https://github.com/Louise03M/protocol-library.git 2>&1 | tee -a worklog-louise-s2.txt
+ 1998  cd protocol-library
+ 1999  git remote add upstream https://github.com/SupBiotech-MSc2/protocol-library.git
+ 2000  git remote -v 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2001  git remote remove upstream
+ 2002  git remote -v
+ 2003  rm worklog-louise-s2.txt ../worklog-louise-s2.txt
+ 2004  cd /mnt/c/Users/louis
+ 2005  mkdir seance2
+ 2006  cd seance2
+ 2007  git config --global credential.helper store
+ 2008  git clone https://github.com/Louise03M/protocol-library.git 2>&1 | tee -a worklog-louise-s2.txt
+ 2009  ls
+ 2010  cd protocol-library
+ 2011  git remote add upstream https://github.com/SupBiotech-MSc2/protocol-library.git
+ 2012  git remote -v 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2013  git switch -c docs/add-Louise03M 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2014  cp contributors/TEMPLATE.md contributors/Louise03M.md
+ 2015  code .
+ 2016  nano contributors/Louise03M.md
+ 2017  cat contributors/Louise03M.md
+ 2018  git status 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2019  git diff 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2020  git add contributors/Louise03M.md
+ 2021  git diff --staged 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2022  git commit -m "docs: add Louise03M to contributors" 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2023  git push origin docs/add-Louise03M 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2024  git switch main
+ 2025  git switch -c feat/add-dna-ligation-protocol
+ 2026  # DNA Ligation (T4 DNA ligase)
+ 2027  ## Materials
+ 2028  - Linearised vector (e.g. 50 ng)
+ 2029  - Insert DNA (vector:insert molar ratio 1:3)
+ 2030  - T4 DNA ligase
+ 2031  - 10X T4
+ 2032  code protocols/dna-ligation.md
+ 2033  nano protocols/dna-ligation.md
+ 2034  https://github.com/Louise03M/protocol-library/pull/new/docs/add-Louise03M
+ 2035  cd /mnt/c/Users/louis/seance2/protocol-library
+ 2036  git switch main
+ 2037  git fetch upstream 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2038  git merge upstream/main 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2039  git push origin main 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2040  git switch -c feat/dna-ligation-protocol
+ 2041  git branch -d feat/add-dna-ligation-protocol
+ 2042  cat protocols/dna-ligation.md
+ 2043  nano
+ 2044  nano protocols/dna-ligation.md
+ 2045  ls
+ 2046  cs protocols
+ 2047  cd protocols
+ 2048  ls
+ 2049  cd ..
+ 2050  cat protocols/dna-ligation.md
+ 2051  perl -0777 -i -pe 's/^(## .*)\n\n/$1\n/mg' protocols/dna-ligation.md
+ 2052  cat protocols/dna-ligation.md
+ 2053  perl -i -pe '$_ .= "- [DNA ligation](protocols/dna-ligation.md)
+" if $. == 21' README.md
+ 2054  sed -n '18,23p' README.md
+ 2055  git add protocols/dna-ligation.md README.md
+ 2056  git diff --staged
+ 2057  git commit -m "feat: add DNA ligation protocol"
+ 2058  git push origin feat/dna-ligation-protocol 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2059  git commit -m "feat: add DNA ligation protocol"
+ 2060  git push origin feat/dna-ligation-protocol 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2061  cd /mnt/c/Users/louis/seance2/protocol-library
+ 2062  history >> ../worklog-louise-s2.txt && cp ../worklog-louise-s2.txt ~/LASSOUED_MOUSQUES_SCHERRER/ && cd ~/LASSOUED_MOUSQUES_SCHERRER && git pull && git add worklog-louise-s2.txt && git commit -m "chore: add session 2 work log" && git push
+ 1067  git add protocol.md
+ 1068  ls
+ 1069  cat protocol.md
+ 1070  cat protocol.md git status
+ 1071  git status
+ 1072  git commit -m "feat : Essaie modification Louise"
+ 1073  git config --global user.name "Mousques Louise"
+ 1074  git commit -m "feat : Essaie modification Louise"
+ 1075  git config --global user.mail louise.mousques@gmail.com
+ 1076  git commit -m "feat : Essaie modification Louise"
+ 1077  git push
+ 1078  ls
+ 1079  cat protocol.md
+ 1080  qiime --version
+ 1081  conda --version
+ 1082  qiime --version
+ 1083  sudo apt-get update
+ 1084  sudo apt-get upgrade
+ 1085  ls
+ 1086  bash Anaconda3-2023.03-Linux-x86_64.sh
+ 1087  conda list
+ 1088  wget https://data.qiime2.org/distro/core/qiime2-2023.2-py38-linux
+ 1089  conda.yml 
+ 1090  conda env create -n qiime2-2023.2 --file qiime2-2023.2-py38-linux
+ 1091  conda.yml 
+ 1092  conda env create -n qiime2-2023.2 --file qiime2-2023.2-py38-linux
+ 1093  conda.yml
+ 1094  conda activate qiime2-2023.2
+ 1095  qiime info
+ 1096  mkdir MOUSQUES_moving_picture
+ 1097  cd MOUSQUES_moving_picture
+ 1098  mv C:\Users\louis\OneDrive\Desktop\M2\Metagenomics\sample-metadata.tsv
+ 1099  mv C:\Users\louis\OneDrive\Desktop\M2\Metagenomics\sample-metadata.tsv MOUSQUES-moving_picture
+ 1100  mv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/sample-metadata.tsv ~/MOUSQUES_moving_picture/
+ 1101  cd
+ 1102  ls
+ 1103  cd MOUSQUES_moving_picture
+ 1104  ls
+ 1105  mv /mnt/c/Users\louis\OneDrive\Desktop\M2\Metagenomics\barcodes.fastq ~/MOUSQUES_moving_picture/
+ 1106  mv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/barcodes.fastq.gz .
+ 1107  ls
+ 1108  rm /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/*:Zone.Identifier
+ 1109  ls
+ 1110  mkdir emp-single-end-sequences
+ 1111  ls
+ 1112  cs emp-single-end-sequences
+ 1113  cd emp-single-end-sequences
+ 1114  ls
+ 1115  cd..
+ 1116  cd -
+ 1117  ls
+ 1118  cd sample-metatdata.tsv
+ 1119  ls sample-metadata.tsv
+ 1120  cd sample-metadata.tsv
+ 1121  cat sample-metatdata.tsv
+ 1122  head sample-metadata.tsv
+ 1123  cat sample-metadata.tsv
+ 1124  tail -n +3 sample-metadata.tsv | wc -l
+ 1125  qiime tools import
+ 1126  qiime tools import \ --type EMPSingleEndSequences \ --input-path emp-single-end-sequences \ --output-path emps-single-end-sequences.qza
+ 1127  ls
+ 1128  ls emp-single-end-sequences
+ 1129  ls 
+ 1130  cd emp-single-end-squences
+ 1131  cd emp-single-end-sequences
+ 1132  gzip barcodes.fastq
+ 1133  gzip sequences.fastq
+ 1134  cd ..
+ 1135  ls
+ 1136  ls emp-single-end-squences
+ 1137  ls
+ 1138  cd emp-single-end-sequences
+ 1139  ls
+ 1140  qiime tools import --type EMPSingleEndSequences --input-path emp-single-end-sequences --output-path emp-single-end-sequences.qza
+ 1141  cd--
+ 1142  cd ..
+ 1143  qiime tools import --type EMPSingleEndSequences --input-path emp-single-end-sequences --output-path emp-single-end-sequences.qza
+ 1144  ls
+ 1145  qiime demux emp-single \ --i-seqs emp-single-end-sequences.qza \ --m-barcodes-file sample-metadata.tsv \ --m-barcodes-column barcode-sequence \ --o-per-sample-sequences demux.qza \ --o-error-correction-details demux-details.qza
+ 1146  qiime demux emp-single   --i-seqs emp-single-end-sequences.qza   --m-barcodes-file sample-metadata.tsv   --m-barcodes-column barcode-sequence   --o-per-sample-sequences demux.qza   --o-error-correction-details demux-details.qza
+ 1147  ls
+ 1148  qiime demux summarize \ --i-data demux.qza \ --o-visualization demux.qzv
+ 1149  qiime demux summarize     --i-data demux.qza     --o-visualization visualization.qzv
+ 1150  ls
+ 1151  cd demux.qza 
+ 1152  cat demux.qza
+ 1153  61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c?61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c1;1;128;128;1;0x61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;261;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c?61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c1;1;128;128;1;0x61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c?61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c61;4;6;7;14;21;22;23;24;28;32;42;52c
+ 1154  ls
+ 1155  cd MOUSQUES_moving_picture
+ 1156  ls
+ 1157  qiime tools view demux.qzv
+ 1158  conda activate qiime2-2023.2
+ 1159  qiime tools view demux.qzv
+ 1160  ls -lh demux*
+ 1161  qiime demux summarize --i-data demux.qza --o-visualization demux.qzv
+ 1162  ls -lh demux*
+ 1163  qiime tools view demux.qzv
+ 1164  cp demux.qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1165  qiime tools view demux.qzv
+ 1166  ls -lh demux*
+ 1167  qiime quality-filter q-score \ --i-demux demux.qza \ --o-filtered-sequences demux-filtered.qza \ --o-filter-stats demux-filter-stats.qza
+ 1168  qiime quality-filter q-score     --i-demux demuxed-seqs.qza     --o-filtered-sequences dumux-filtered.qza     --o-filter-stats demux-filter-stats.qza
+ 1169  ls
+ 1170  q score
+ 1171  ls
+ 1172  qiime deblur denoise-16S \ --i-demultiplexes-sesq demux-filtered.qza \ --p-trim-length 120 \ --o-representative-sequences rep-seqs-deblur.qza \ --o-table table-deblur.qza \ --p-sample-stats \ --o-stats deblur-stats.qza
+ 1173  denoise 16S
+ 1174  ls
+ 1175  mv dumux-filtered.qza demux-filtered.qza
+ 1176  denoise 16S
+ 1177  ls
+ 1178  cd MOUSQUES_moving_picture
+ 1179  ls
+ 1180  conda activate qiime2-2023.2
+ 1181  ls
+ 1182  qiime deblur denoise-16S \ --i-demultiplexed-seqs demux-filterd.qza \ --p-trim-length 120 \ --o-representative-sequences rep-seqs-deblur.qza \ --o-table table-deblur.qza \ --p-sample-stats \ --o-stats deblur-stats.qza
+ 1183  qiime deblur denoise-16S     --i-demultiplexed-seqs demux-filtered.qza     --p-trim-length 120     --p-sample-stats     --o-representative-sequences representative-sequences.qza     --o-table table.qza     --o-stats denoising-stats.qza
+ 1184  mv table-deblur.qza table.qza
+ 1185  ls
+ 1186  mv representative-sequences.qza rep-seqs.qza 
+ 1187  ls
+ 1188  cp denoising-stats.qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1189  cp deblur-stats.qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1190  qiime deblur visualize-stats --i-deblur-stats denoising-stats.qza --o-visualization deblur-stats.qzv
+ 1191  cp deblur-stats.qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1192  qiime feature-table summarize \ --i-table table.qza \ --o-visualization table 
+ 1193  qiime feature-table summarize \ --i-table table.qza \ --o-visualization table.qzv \ --m-sample-metadata-file sample-metadata.tsv qiime feature-table tabulate-seqs \ --i-data rep-seqs.qza \ --o-visualization rep-seqs.qzv
+ 1194  qiime feature-table summarize --i-table table.qza --o-visualization table.qzv --m-sample-metadata-file sample-metadata.tsvqiime feature-table tabulate-seqs --i-data representative-sequences.qza --o-visualization representative-sequences.qzv
+ 1195  qiime feature-table summarize --i-table table.qza --o-visualization table.qzv --m-sample-metadata-file sample-metadata.tsv
+ 1196  qiime feature-table tabulate-seqs --i-data representative-sequences.qza --o-visualization representative-sequences.qzv
+ 1197  ls
+ 1198  qiime feature-table tabulate-seqs --i-data rep-seqs.qza --o-visualization rep-seqs.qzv
+ 1199  cp table.qzv representative-sequences.qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1200  cp table.qzv .qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1201  ls
+ 1202  qiime phylogeny align-to-tree-mafft-fasttree \ --i-sequences rep-seqs.qza \ --o-alignment aligned-rep-seqs.qza \ --o-masked-alignment masked-aligned-rep-seqs.qza \ --o-tree unrooted-tree.qza \ --o-rooted-tree rooted-tree.qza
+ 1203  qiime phylogeny align-to-tree-mafft-fasttree     --i-sequences rep-seqs.qza     --o-alignment aligned-rep-seqs.qza     --o-masked-alignment masked-aligned-rep-seqs.qza     --o-tree unrooted-tree.qza     --o-rooted-tree rooted-tree.qza
+ 1204  ls
+ 1205  qiime tools export --input-path rooted-tree.qza --output-path exported-tree
+ 1206  cp exported-tree/tree.nwk /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1207  cp rooted-tree.qzv /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1208  qiime tools export --input-path rooted-tree.qza --output-path exported-tree
+ 1209  ls exported-tree
+ 1210  cp exported-tree/tree.nwk /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1211  ls
+ 1212  ls rooted-tree.qza
+ 1213  cd rooted-tree.qza
+ 1214  cat rooted-tree.qza
+ 1215  conda activate qiime2-2023.2
+ 1216  ls
+ 1217  cd MOUSQUES_moving_picture
+ 1218  ls
+ 1219  qiime empress --help
+ 1220  ls exported-tree
+ 1221  cp exported-tree/tree.nwk /mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/
+ 1222  ls
+ 1223  cd table.qzv
+ 1224  --p-sampling-depth 514
+ 1225  qiime diversity core-metrics-phylogenetic   --i-phylogeny rooted-tree.qza   --i-table table.qza   --p-sampling-depth 514   --m-metadata-file metadata.tsv   --output-dir core-metrics-results
+ 1226  ls
+ 1227  qiime diversity core-metrics-phylogenetic   --i-phylogeny rooted-tree.qza   --i-table table.qza   --p-sampling-depth 514   --m-metadata-file sample-metadata.tsv   --output-dir core-metrics-results
+ 1228  qiime diversity alpha-group-significance \ --i-alpha-diversity core-metrics-results/faith_pd_vector.qza \ --m-metadata-file sample-metadata.tsv \ --o-visulization core-metrics-results/faith-pd-group-significance.qzv
+ 1229  qiime diversity alpha-group-significance     --i-alpha-diversity alpha-div-faith-pd.qza     --m-metadata-file metadata.tsv     --o-visualization visualization.qzv
+ 1230  ls
+ 1231  qiime diversity alpha-group-significance     --i-alpha-diversity core-metrics-results/faith_pd_vector.qza     --m-metadata-file sample-metadata.tsv     --o-visualization alpha-group-significance-faith-pd.qzv
+ 1232  qiime diversity alpha-group-significance \ --i-alpha-diversity core-metrics-results/evenness_vector.qza \ --m-metadata-file sample-metadata.tsv \ --o-visualization core-metrics-results/evenness-group-significance.qzv
+ 1233  qiime diversity alpha-group-significance     --i-alpha-diversity alpha-div-faith-pd.qza     --m-metadata-file metadata.tsv     --o-visualization visualization.qzv
+ 1234  ls
+ 1235  qiime diversity alpha-group-significance     --i-alpha-diversity core-metrics-results/faith_pd_vector.qza     --m-metadata-file sample-metadata.tsv     --o-visualization alpha-group-significance-faith-pd.qzv
+ 1236  ls
+ 1237  ls core-metrics-results
+ 1238  ls  alpha-group-significance-faith-pd.qzv
+ 1239  cat alpha-group-significance-faith-pd.qzv
+ 1240  ls
+ 1241  ls  alpha-group-significance-faith-pd.qzv
+ 1242  cp core-metrics-results/faith-pd-group-significance.qzv ~/metagénomique/
+ 1243  cp alpha-group-significance-faith-pd.qzv ~/metagénomique/
+ 1244  qiime tools view alpha-group-significance-faith-pd.qzv
+ 1245  ls
+ 1246  qiime diversity beta-group-significance \ --i-distance-matrix core-metrics-results/unweighted_unifrac_distance_matrix.qza \ --m-metadata-file sample-metadata.tsv \ --m-metadata-column body-site \ --o-visualization core-metrics-results/unweighted-unifrac-body-site-significance.qzv \ --p-pairwise
+ 1247  ls
+ 1248  qiime diversity beta-group-significance   --i-distance-matrix core-metrics-results/unweighted_unifrac_distance_matrix.qza   --m-metadata-file sample-metadata.tsv   --m-metadata-column body-site   --o-visualization core-metrics-results/unweighted-unifrac-body-site-significance.qzv   --p-pairwise
+ 1249  qiime diversity beta-group-significance \ --i-distance-matrix core-metrics-results/unweighted_unifrac_distance_matrix.qza \ --m-metadata-file sample-metadata.tsv \ --m-metadata-column subject \ --o-visualization core-metrics-results/unweighted-unifrac-subject-group-significance.qzv \ --p-pairwise
+ 1250  qiime diversity beta-group-significance --i-distance-matrix core-metrics-results/unweighted_unifrac_distance_matrix.qza --m-metadata-file sample-metadata.tsv --m-metadata-column subject --o-visualization core-metrics-results/unweighted-unifrac-subject-group-significance.qzv --p-pairwise
+ 1251  ls
+ 1252  ls core-metrics-results/
+ 1253  cp core-metrics-results/unweighted-unifrac-body-site-significance.qzv core-metrics-results/unweighted-unifrac-subject-group-significance.qzv /mnt/c/Users/VOTRE_NOM/Documents/metagenomique/
+ 1254  ls
+ 1255  cp unweighted-unifrac-body-site-significance.qzv ~/metagénomique/
+ 1256  cp core-metrics-results/unweighted-unifrac-body-site-significance.qzv core-metrics-results/unweighted-unifrac-subject-group-significance.qzv ~/metagénomique/
+ 1257  qiime emperor plot \ --i-pcoa core-metrics-results/unweighted_unifrac_pcoa_results.qza \ --m-metadata-file sample-metadata.tsv \ --p-custom-axes days-since-experiment-start \ --o-visulization core-metrics-results/unweighted-unifrac-emperor-days-since-experiment-start.qzv
+ 1258  emperor plot
+ 1259  qiime emperor plot     --i-pcoa pcoa-result.qza     --m-metadata-file sample-metadata.tsv     --o-visualization plot.qzv
+ 1260  ls
+ 1261  qiime tools view core-metrics-results/unweighted_unifrac_emperor.qzv
+ 1262  qiime diversity alpha-rarefaction \ --i-table table.qza \ --i-phylogeny rooted-tree.qza \ --p-max-depth 4000\ --m-metadata-file sample-metadata.tsv \ --o-visualization alpha-rarefaction.qzv
+ 1263  ls
+ 1264  qiime diversity alpha-rarefaction --i-table table.qza --i-phylogeny rooted-tree.qza --p-max-depth 4000 --m-metadata-file sample-metadata.tsv --o-visualization alpha-rarefaction.qzv
+ 1265  qiime feature-classify-sklearn \ --i-classifier gg-13-8-99-515-806-nb-classifier.qza \ --i-reads rep-seqs.qza \ --o-classification taxonomy.qza
+ 1266  qiime feature-classifier classify-sklearn --i-classifier gg-13-8-99-515-806-nb-classifier.qza --i-reads rep-seqs.qza --o-classification taxonomy.qza
+ 1267  wget https://data.qiime2.org/2023.2/common/gg-13-8-99-515-806-nb-classifier.qza
+ 1268  qiime feature-classifier classify-sklearn --i-classifier gg-13-8-99-515-806-nb-classifier.qza --i-reads rep-seqs.qza --o-classification taxonomy.qza
+ 1269  qiime metadata tabulate \ --m-input-file taxonomy.qza \ --o-visualization taxonomy.qzv
+ 1270  qiime metadata tabulate --m-input-file taxonomy.qza --o-visualization taxonomy.qzv
+ 1271  qiime taxa barplot \ --i-table table.qza \ --i-taxonomy taxonomy.qza \ --m-metadata-file sample-metadata.tsv \ --o-visualization taxa-bar-plots.qzv
+ 1272  qiime taxa barplot --i-table table.qza --i-taxonomy taxonomy.qza --m-metadata-file sample-metadata.tsv --o-visualization taxa-bar-plots.qzv
+ 1273  qiime feature-table filter-samples \ --i-table table.qza \ --m-metadata-file sample-metadata.tsv \ --p-where "[body-site]='gut'" \ --o-filtered-table gut-table.qza
+ 1274  qiime feature-table filter-samples --i-table table.qza --m-metadata-file sample-metadata.tsv --p-where "[body-site]='gut'" --o-filtered-table gut-table.qza
+ 1275  qiime composition add-pseudocount \ --i-table gut-table.qza \ --o-composition-table comp-ut-table.qza
+ 1276  qiime composition add-pseudocount --i-table gut-table.qza --o-composition-table comp-gut-table.qza
+ 1277  qiime composition ancom \ --i-table comp-gut-table.qza \ --m-metadata-file sample-metadata.tsv \ --m-metadata-column subject \ --o-visualization ancom-subject.qzv
+ 1278  qiime composition ancom --i-table comp-gut-table.qza --m-metadata-file sample-metadata.tsv --m-metadata-column subject --o-visualization ancom-subject.qzv
+ 1279  qiime taxa collapse --i-table gut-table.qza --i-taxonomy taxonomy.qza --p-level 6 --o-collapsed-table gut-table-l6.qza
+ 1280  qiime composition add-pseudocount --i-table gut-table-l6.qza --o-composition-table comp-gut-table-l6.qza
+ 1281  qiime composition ancom --i-table comp-gut-table-l6.qza --m-metadata-file sample-metadata.tsv --m-metadata-column subject --o-visualization l6-ancom-subject.qzv
+ 1282  wsl
+ 1283  ls
+ 1284  ls
+ 1285  cd LASSOUED_MOUSQUES_SCHERRER
+ 1286  ls
+ 1287  cat protocol.md
+ 1288  git push origin main
+ 1289  ls
+ 1290  cat protocol.md
+ 1291  git push origin main
+ 1292  ls
+ 1293  cat protocol.md
+ 1294  git push origin main
+ 1295  ls
+ 1296  git push origin main
+ 1297  ls
+ 1298  cd protocol.md
+ 1299  cat protocol.md
+ 1300  git pull origin main
+ 1301  git push origin main
+ 1302  ls
+ 1303  cat protocol.md
+ 1304  git push origin main
+ 1305  wsl --shutdown
+ 1306  ls
+ 1307  cd LASSOUED_MOUSQUES_SCHERRER
+ 1308  ls
+ 1309  cat protocol.md
+ 1310  git push origin main
+ 1311  ls
+ 1312  cat protocol.md
+ 1313  git push origin main
+ 1314  ls
+ 1315  cd LASSOUED_MOUSQUES_SCHERRER
+ 1316  ls
+ 1317  cat protocol.md
+ 1318  git push origin main
+ 1319  ls
+ 1320  cd LASSOUED_MOUSQUES_SCHERRER
+ 1321  ls
+ 1322  cat protocol.md
+ 1323  clear git push origin main
+ 1324  ls
+ 1325  cat protocol.md
+ 1326  git push origin main
+ 1327  git pull origin main
+ 1328  git pull --no-rebase origin main
+ 1329  git push origin main
+ 1330  ls
+ 1331  cat protocol.md
+ 1332  git push origin main
+ 1333  git pull origin main
+ 1334  git status
+ 1335  nano protocol.md
+ 1336  ls
+ 1337  cat protocol.md
+ 1338  ls
+ 1339  cd protocol.md
+ 1340  cat protocol.md
+ 1341  perl -0 -i -pe 's/<<<<<<< HEAD\n(Modification essaie Louise\n)=======\n((?:.\n)?)>>>>>>> [^\n]*\n/$2$1/' protocol.md
+ 1342  tail -5 protocol.md
+ 1343  ls
+ 1344  cat protocol.md
+ 1345  sed -i '/^<<<<<<< /d; /^=======/d; /^>>>>>>> /d' protocol.md
+ 1346  ls
+ 1347  cat protocol.md
+ 1348  sed -i '/^Modification essaie Louise/d' protocol.md
+ 1349  echo 'Louise : step 5 could add a negative control (non-targeting sgRNA)' >> protocol.md
+ 1350  tail -5 protocol.md
+ 1351  git push origin main
+ 1352  ls
+ 1353  cat protocol.md
+ 1354  git add protocol.md
+ 1355  git commit --no-edit 2>&1 | tee -a worklog-louise.txt
+ 1356  git push origin main 2>&1 | tee -a worklog-louise.txt
+ 1357  git config --global user.name "Louise Mousques"
+ 1358  git config --global user.email "louise.mousques-girard@supbiotech.fr"
+ 1359  git pull --no-edit origin main 2>&1 | tee -a worklog-louise.txt
+ 1360  git push origin main 2>&1 | tee -a worklog-louise.txt
+ 1361  git log --oneline | tee -a worklog-louise.txt
+ 1362  git config --global pull.rebase false
+ 1363  git pull --no-edit origin main 2>&1 | tee -a worklog-louise.txt
+ 1364  git push origin main 2>&1 | tee -a worklog-louise.txt
+ 1365  ls
+ 1366  cat protocol.md
+ 1367  ls
+ 1368  git restore
+ 1369  echo "**Status:** BROKEN" >> protocol.md
+ 1370  git status
+ 1371  git restore protocol.md
+ 1372  git status
+ 1373  tail -5 protocol.md
+ 1374  git status
+ 1375  echo "test throwaway" >> protocol.md
+ 1376  git add protocol.md
+ 1377  git commit -m "test: throwaway commit"
+ 1378  git log --oneline
+ 1379  git reset HEAD~1
+ 1380  git status
+ 1381  git log --oneline
+ 1382  git restore protocol.md
+ 1383  git status
+ 1384  echo "test throwaway" >> protocol.md
+ 1385  git add protocol.md
+ 1386  git commit -m "test: throwaway commit"
+ 1387  git log --oneline
+ 1388  git reset HEAD~1
+ 1389  git status
+ 1390  git restore protocol.md
+ 1391  git status
+ 1392  git log --oneline
+ 1393  021eb15 feat : Essaie modification Louise
+ 1394  Essaie modification Louise
+ 1395  git revert 021eb15
+ 1396  git push origin main
+ 1397  git log --oneline
+ 1398  tail -8 protocol.md
+ 1399  echo "Louise : step 5 could add a negative control (non-targeting sgRNA)" >> protocol.md
+ 1400  git add protocol.md
+ 1401  git commit -m "feat: restore team note from louise"
+ 1402  git push origin main
+ 1403  git status
+ 1404  cd protocol.md
+ 1405  cat protocol.md
+ 1406  sed -i '/^<<<<<<< /d;/^=======$/d;/^>>>>>>> /d' protocol.md
+ 1407  awk '!(/^Louise : step 5 could add a negative control/ && seen++)' protocol.md > tmp.md && mv tmp.md protocol.md
+ 1408  grep -n "<<<<<<<\|=======\|>>>>>>>" protocol.md
+ 1409  tail -8 protocol.md
+ 1410  git add protocol.md
+ 1411  git commit -m "fix: remove leftover conflict markers"
+ 1412  git push origin main
+ 1413  echo "Louise : test revert line" >> protocol.md
+ 1414  git add protocol.md
+ 1415  git commit -m "feat: add louise test line"
+ 1416  git push origin main
+ 1417  git revert --no-edit HEAD
+ 1418  git push origin main
+ 1419  git log --oneline
+ 1420  tail -8 protocol.md
+ 1421  git push origin main
+ 1422  git pull --no-rebase --no-edit origin main
+ 1423  grep -n "<<<<<<<\|=======\|>>>>>>>" protocol.md
+ 1424  git push origin main
+ 1425  git status
+ 1426  git log --oneline
+ 1427  tail -8 protocol.md
+ 1428  grep -n "Louise" protocol.md
+ 1429  git revert --no-edit 2d46bcb
+ 1430  git log
+ 1431  git show 63e53e8
+ 1432  git show 0178a55
+ 1433  git show --stat 63e53e8
+ 1434  [200~echo "test" >> protocol.md
+ 1435  git diff
+ 1436  git restore protocol.md~
+ 1437  echo "test" >> protocol.md
+ 1438  git diff
+ 1439  git add protocol.md
+ 1440  git diff --staged
+ 1441  git restore --staged protocol.md
+ 1442  git restore protocol.md
+ 1443  git status
+ 1444  git checkout -b feature/louise-idea
+ 1445  git branch
+ 1446  sed -i '/^- Trypsin-EDTA/a - Cell culture medium (DMEM + 10% FBS)' protocol.md
+ 1447  git diff
+ 1448  git add protocol.md
+ 1449  git commit -m "feat: add culture medium to reagents list"
+ 1450  git push origin feature/louise-idea
+ 1451  git switch main
+ 1452  git status
+ 1453  grep -n "Cell culture medium" protocol.md
+ 1454  git switch feature/louise-idea
+ 1455  grep -n "Cell culture medium" protocol.md
+ 1456  rm "how 2d46bcb"
+ 1457  git status
+ 1458  git branch
+ 1459  sed -i '/^- Cell culture medium/a - Antibiotic-free recovery medium' protocol.md
+ 1460  git add protocol.md
+ 1461  git commit -m "feat: add recovery medium to reagents list"
+ 1462  git log --oneline main
+ 1463  git log --oneline
+ 1464  git rebase main
+ 1465  git log --oneline --graph
+ 1466  git log --oneline --graph --all
+ 1467  git fetch origin
+ 1468  git branch -r --merged origin/main
+ 1469  git branch -r --no-merged origin/main
+ 1470  git switch main
+ 1471  git pull origin main
+ 1472  git add worklog-louise.txt
+ 1473  git commit -m "docs: add louise worklog"
+ 1474  git push origin main
+ 1475  git status
+ 1476  git push origin feature/louise-idea
+ 1477  git merge feature/louise-idea
+ 1478  git push origin main
+ 1479  git status
+ 1480  git merge --abort
+ 1481  git pull --no-rebase --no-edit origin main
+ 1482  git merge feature/louise-idea
+ 1483  grep -n -B2 -A8 "<<<<<<<" protocol.md
+ 1484  sed -i '/^<<<<<<< /d;/^=======$/d;/^>>>>>>> /d' protocol.md
+ 1485  grep -n "<<<<<<<\|=======\|>>>>>>>" protocol.md
+ 1486  sed -n '10,25p' protocol.md
+ 1487  git add protocol.md
+ 1488  git commit --no-edit
+ 1489  git push origin main
+ 1490  git status
+ 1491  git branch -r --no-merged origin/main
+ 1492  git log --oneline --graph --all
+ 1493  git switch main 2>&1 | tee -a worklog-louise.txt
+ 1494  git pull --no-edit origin main 2>&1 | tee -a worklog-louise.txt
+ 1495  sed -i '/^- Antibiotic-free recovery medium$/d' protocol.md
+ 1496  sed -n '/## Reagents/,/## Steps/p' protocol.md
+ 1497  git add protocol.md
+ 1498  git commit -m "fix: remove duplicate recovery medium" | tee -a worklog-louise.txt
+ 1499  git push origin main 2>&1 | tee -a worklog-louise.txt
+ 1500  echo 'ligne de test' >> protocol.md
+ 1501  git add protocol.md
+ 1502  git commit -m "test: throwaway commit" | tee -a worklog-louise.txt
+ 1503  git log --oneline -3 | tee -a worklog-louise.txt
+ 1504  git reset HEAD~1 2>&1 | tee -a worklog-louise.txt
+ 1505  git log --oneline -3 | tee -a worklog-louise.txt
+ 1506  git status | tee -a worklog-louise.txt
+ 1507  git restore protocol.md
+ 1508  git status | tee -a worklog-louise.txt
+ 1509  git add worklog-louise.txt
+ 1510  git commit -m "docs: update worklog for louise"
+ 1511  git push origin main
+ 1512  git status
+ 1513  cd ~/LASSOUED_MOUSQUES_SCHERRER
+ 1514  git switch main
+ 1515  git pull --no-edit origin main
+ 1516  git status
+ 1517  ls
+ 1518  conda env list
+ 1519  conda activate tp_crk3
+ 1520  conda install -c conda-forge vina meeko -y
+ 1521  conda create -n tp_crk3 python=3.11 -y 
+ 1522  conda activate t_crk3
+ 1523  conda activate tp_crk3
+ 1524  conda install -c conda-forge \ 
+ 1525  pymol-open-source \ 
+ 1526  vina \ 
+ 1527  meeko \ 
+ 1528  prody \ 
+ 1529  rdkit \ 
+ 1530  openbabel \ 
+ 1531  pdbfixer \ 
+ 1532  openmm \ 
+ 1533  biopython \ 
+ 1534  gemmi \ 
+ 1535  numpy \ 
+ 1536  pandas -y 
+ 1537  conda install -c conda-forge vina meeko prody rdkit openbabel -y
+ 1538  conda create -n tp_crk3 python=3.11 -y 
+ 1539  conda activate tp_crk3 
+ 1540  $ conda activate tp_crk3
+ 1541  conda activate tp_crk3
+ 1542  conda info --envs 
+ 1543  python --version 
+ 1544  conda install -c conda-forge \ 
+ 1545  pymol-open-source \ 
+ 1546  vina \ 
+ 1547  meeko \ 
+ 1548  prody \ 
+ 1549  rdkit \ 
+ 1550  openbabel \ 
+ 1551  pdbfixer \ 
+ 1552  openmm \ 
+ 1553  biopython \ 
+ 1554  gemmi \ 
+ 1555  numpy \ 
+ 1556  pandas -y
+ 1557  conda install -c conda-forge pymol-open-source vina meeko prody rdkit openbabel pdbfixer openmm biopython gemmi numpy pandas -y
+ 1558  conda install -n base -c conda-forge conda-libmamba-solver
+ 1559  conda config --set solver libmamba
+ 1560  conda install -c conda-forge \ 
+ 1561  pymol-open-source \ 
+ 1562  vina \ 
+ 1563  meeko \ 
+ 1564  prody \ 
+ 1565  rdkit \ 
+ 1566  openbabel \ 
+ 1567  pdbfixer \ 
+ 1568  openmm \ 
+ 1569  biopython \ 
+ 1570  gemmi \ 
+ 1571  numpy \ 
+ 1572  pandas -y
+ 1573  conda info --envs 
+ 1574  python --version 
+ 1575  conda list | grep -E "rdkit|vina|meeko|prody|openbabel|pdbfixer|openmm|biopython|gemmi|pymol|numpy|pandas"
+ 1576  which conda
+ 1577  conda --version
+ 1578  conda install -n base -c conda-forge conda-libmamba-solver -y
+ 1579  conda config --set solver classic
+ 1580  conda install -n base -c conda-forge conda-libmamba-solver -y
+ 1581  conda install -c conda-forge \ 
+ 1582  pymol-open-source \ 
+ 1583  vina \ 
+ 1584  meeko \ 
+ 1585  prody \ 
+ 1586  rdkit \ 
+ 1587  openbabel \ 
+ 1588  pdbfixer \ 
+ 1589  openmm \ 
+ 1590  biopython \ 
+ 1591  gemmi \ 
+ 1592  numpy \ 
+ 1593  pandas -y
+ 1594  conda env list
+ 1595  conda deactivate
+ 1596  conda delete tp_crk3
+ 1597  conda remove --name tp_crk3
+ 1598  conda remove tp_crk3
+ 1599  conda env list
+ 1600  conda remove -h
+ 1601  conda remove -n tp_crk3
+ 1602  conda activate tp_crk3
+ 1603  conda remove -n tp_crk3
+ 1604  conda install -c conda-forge \ 
+ 1605  pymol-open-source \ 
+ 1606  vina \ 
+ 1607  meeko \ 
+ 1608  prody \ 
+ 1609  rdkit \ 
+ 1610  openbabel \ 
+ 1611  pdbfixer \ 
+ 1612  openmm \ 
+ 1613  biopython \ 
+ 1614  gemmi \ 
+ 1615  numpy \ 
+ 1616  pandas -y
+ 1617  conda install -c conda-forge pymol-open-source vina meeko prody rdkit openbabel pdbfixer 
+ 1618  conda install -c conda-forge vina meeko prody rdkit openbabel pdbfixer -y
+ 1619  conda version
+ 1620  anaconda version
+ 1621  conda version
+ 1622  conda verify
+ 1623  conda version
+ 1624  conda activate tp_crk3 
+ 1625  conda info --envs 
+ 1626  python --version
+ 1627  conda --version
+ 1628  ls -d ~/miniforge3 ~/miniconda3 ~/anaconda3 2>/dev/null
+ 1629  ~/miniforge3/bin/conda init bash
+ 1630  ls -d ~/miniforge3 ~/miniconda3 ~/anaconda3 2>/dev/null
+ 1631  /home/louise/anaconda3/bin/conda --version
+ 1632  cd ~
+ 1633  wget https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh
+ 1634  bash Miniforge3-Linux-x86_64.sh
+ 1635  which conda
+ 1636  conda --version
+ 1637  which conda
+ 1638  conda --version
+ 1639  conda create -n tp_crk3 python=3.11 -y
+ 1640  conda activate tp_crk3
+ 1641  conda actiate tp_crk3
+ 1642  conda install -c conda-forge \ 
+ 1643  pymol-open-source \ 
+ 1644  vina \ 
+ 1645  meeko \ 
+ 1646  prody \ 
+ 1647  rdkit \ 
+ 1648  openbabel \ 
+ 1649  pdbfixer \ 
+ 1650  openmm \ 
+ 1651  biopython \ 
+ 1652  gemmi \ 
+ 1653  numpy \ 
+ 1654  pandas -y
+ 1655  python -c "import rdkit, Bio, prody, openmm, meeko, gemmi, pandas, numpy; print('ok')"
+ 1656  which python
+ 1657  conda install -c conda-forge rdkit openbabel vina meeko prody pdbfixer openmm biopython gemmi numpy pandas -y
+ 1658  conda config --show solver
+ 1659  conda config --set solver libmamba
+ 1660  conda install -c conda-forge rdkit openbabel vina meeko prody pdbfixer openmm biopython gemmi numpy pandas -y
+ 1661  python -c "import rdkit, Bio, prody, openmm, meeko, gemmi, pandas, numpy; print('ok')"
+ 1662  vina --help | head -n 3
+ 1663  conda install -c conda-forge pymol-open-source -y
+ 1664  pymol -c -q
+ 1665  pymol
+ 1666  conda activate tp_crk3
+ 1667  conda install -c salilab modeller -y
+ 1668  export KEY_MODELLER=ta_cle
+ 1669  conda install -c salilab modeller -y
+ 1670  python -c "import modeller; print('ok')"
+ 1671  conda activate tp_crk3 
+ 1672  conda install -c salilab modeller -y
+ 1673  conda activate tp_crk3
+ 1674  CONFIG=$(find $CONDA_PREFIX -name config.py -path "*modeller*" | head -n 1)
+ 1675  echo "Fichier trouvé : $CONFIG"
+ 1676  sed -i "s/^license *=.*/license = 'MODELIRANJE'/" "$CONFIG"
+ 1677  grep license "$CONFIG"
+ 1678  python -c "from modeller import *; env = Environ(); print('Modeller OK')"
+ 1679  python --version 
+ 1680  vina --help 
+ 1681  mk_prepare_receptor.py -h 
+ 1682  mk_prepare_ligand.py -h 
+ 1683  mk_export.py -h 
+ 1684  pdbfixer --help 
+ 1685  obabel -V 
+ 1686  pymol 
+ 1687  python -c "import prody, rdkit, Bio; print('Imports OK')" 
+ 1688  python -c "from modeller import Environ; Environ(); print('MODELLER OK')" 
+ 1689  cd ~
+ 1690  mkdir -p TP1_CRK3/{data,scripts,models,prepared,docking,figures}
+ 1691  cd TP1_CRK3
+ 1692  cp CHEMIN_TP_CDK2/1FVV_CDK2_A_ligand107.pdb data/
+ 1693  cp CHEMIN_TP_CDK2/CDK2_*.sdf data/
+ 1694  cd ~
+ 1695  mkdir -p TP1_CRK3/{data,scripts,models,prepared,docking,figures}
+ 1696  cd TP1_CRK3
+ 1697  cp CHEMIN_TP_CDK2/1FVV_CDK2_A_ligand107.pdb data/
+ 1698  cp CHEMIN_TP_CDK2/CDK2_*.sdf data/
+ 1699  find /mnt/c/Users/louis -name "1FVV_CDK2_A_ligand107.pdb" 2>/dev/null
+ 1700  find /mnt/c/Users/louis -name "CDK2_01.sdf" 2>/dev/null
+ 1701  cd ~/TP1_CRK3
+ 1702  cp /mnt/c/Users/louis/Documents/TP_CDK2/1FVV_CDK2_A_ligand107.pdb data/
+ 1703  cp /mnt/c/Users/louis/Documents/TP_CDK2/CDK2_*.sdf data/
+ 1704  cd ~/TP1_CRK3
+ 1705  SRC="/mnt/c/Users/louis/OneDrive/Desktop/M2/Molécular modélization/Données TP1"
+ 1706  cp "$SRC/1FVV_CDK2_A_ligand107.pdb" data/
+ 1707  cp "$SRC"/CDK2_*.sdf data/
+ 1708  ls
+ 1709  ls -l data/
+ 1710  ls data/CDK2_*.sdf | wc -l
+ 1711  ls
+ 1712  cd data
+ 1713  ls
+ 1714  cd..
+ 1715  cd ..
+ 1716  nano data/crk3.fasta
+ 1717  LS
+ 1718  ls
+ 1719  ls tp_crk3
+ 1720  cd tp_crk3
+ 1721  wget -L -O mgltools.tar.gz 
+ 1722  "https://github.com/sannerlab/downloads/releases/download/mgltools-1.5.7/
+ 1723  mgltools_x86_64Linux2_1.5.7p1.tar.gz" 
+ 1724  tar -xzvf mgltools.tar.gz cd mgltools_x86_64Linux2_1.5.7/ 
+ 1725  ./install.sh 
+ 1726  ./bin/adt 
+ 1727  ls
+ 1728  conda active tp_cdk3
+ 1729  td_cdk3
+ 1730  conda active td_cdk3
+ 1731  conda activate tp_crk3
+ 1732  ls
+ 1733  cd tp_crk3
+ 1734  cd
+ 1735  conda activate tp_crk3
+ 1736  conda env list
+ 1737  cd ~/TP1_CRK3
+ 1738  # 0. Activer l'environnement
+ 1739  conda activate tp_crk3
+ 1740  # 1. Créer l'arborescence
+ 1741  mkdir -p ~/TP1_CRK3/{data,scripts,models,prepared,docking,figures}
+ 1742  cd ~/TP1_CRK3
+ 1743  # 2. Copier les fichiers fournis (PDB de référence + 10 ligands)
+ 1744  SRC="/mnt/c/Users/louis/OneDrive/Desktop/M2/Molécular modélization/Données TP1"
+ 1745  cp "$SRC/1FVV_CDK2_A_ligand107.pdb" data/
+ 1746  cp "$SRC"/CDK2_*.sdf data/
+ 1747  # 3. Vérifier la présence des fichiers
+ 1748  ls -l data/
+ 1749  echo "Nombre de ligands SDF : $(ls data/CDK2_*.sdf | wc -l) (attendu : 10)"
+ 1750  [ -f data/1FVV_CDK2_A_ligand107.pdb ] && echo "PDB : OK" || echo "PDB : MANQUANT"
+ 1751  [ -f data/crk3.fasta ] && echo "FASTA : OK" || echo "FASTA : MANQUANT"
+ 1752  # 4. Afficher l'arborescence
+ 1753  ls -R
+ 1754  cat > data/crk3.fasta << 'EOF'
+ 1755  >CRK3
+ 1756  COLLEZ_ICI_LA_SEQUENCE
+ 1757  EOF
+ 1758  head -c 200 data/crk3.fasta
+ 1759  grep -v ">" data/crk3.fasta | tr -d '\n' | wc -c
+ 1760  conda activate tp_crk3
+ 1761  cd ~/TP1_CRK3
+ 1762  curl -s "https://rest.uniprot.org/uniprotkb/P54666.fasta" -o data/crk3.fasta
+ 1763  head -n 2 data/crk3.fasta
+ 1764  grep -v ">" data/crk3.fasta | tr -d '\n' | wc -c
+ 1765  sed -i '1s/.*/>CRK3/' data/crk3.fasta
+ 1766  head -n 2 data/crk3.fasta
+ 1767  ls -R data/ | head -n 20
+ 1768  for d in data scripts models prepared docking figures; do [ -d $d ] && echo "$d : OK" || echo "$d : MANQUANT"; done
+ 1769  ls -R
+ 1770  ls
+ 1771  cd models
+ 1772  ls
+ 1773  cd..
+ 1774  cd ..
+ 1775  ls
+ 1776  ls -R data/ | head -n 20
+ 1777  conda activate tp_crk3 
+ 1778  conda install -c salilab modeller -y 
+ 1779  python --version 
+ 1780  vina --help 
+ 1781  mk_prepare_receptor.py -h 
+ 1782  mk_prepare_ligand.py -h 
+ 1783  mk_export.py -h 
+ 1784  pdbfixer --help 
+ 1785  obabel -Vpython -c "import prody, rdkit, Bio; print('Imports OK')" 
+ 1786  python -c "from modeller import Environ; Environ(); print('MODELLER OK')" # Finally launch PyMOL  pymol 
+ 1787  conda list modeller
+ 1788  mkdir -p data scripts models prepared docking figures
+ 1789  ls
+ 1790  ls data/
+ 1791  tree
+ 1792  nano data/crk3.fasta
+ 1793  conda install -c conda-forge biopython -y
+ 1794  python scripts/align_crk3.py
+ 1795  nano scripts/align_crk3.py
+ 1796  ls scripts/
+ 1797  cat -A scripts/align_crk3.py | sed -n '18,26p'
+ 1798  python scripts/align_crk3.py
+ 1799  ls models/
+ 1800  cat models/crk3_template.pap
+ 1801  python scripts/align_crk3.py 
+ 1802  ls
+ 1803  ls scripts
+ 1804  head -3 models/crk3_template.ali
+ 1805  grep -A1 ">P1;CRK3" models/crk3_template.ali
+ 1806  nano scripts/build_crk3.py
+ 1807  ls
+ 1808  ls scripts
+ 1809  python scripts/build_crk3.py
+ 1810  ls
+ 1811  ls scripts
+ 1812  cat build_crk3.py
+ 1813  nano build_crk3.py
+ 1814  nano scripts/build_crk3.py
+ 1815  cat -A scripts/build_crk3.py | sed -n '8,16p'
+ 1816  python scripts/build_crk3.py
+ 1817  ls
+ 1818  cd ..
+ 1819  ls
+ 1820  cd TP1_CRK3
+ 1821  ls
+ 1822  ls models
+ 1823  cp /mnt/c/Users/louis/Downloads/AF-P54666-F1-model_v*.pdb ~/TP1_CRK3/models/crk3_alphafold.pdb
+ 1824  ls /mnt/c/Users/louis/Downloads/ | grep AF-
+ 1825  cp /mnt/c/Users/louis/Downloads/AF-P54666-F1-model_v6.pdb ~/TP1_CRK3/models/crk3_alphafold.pdb
+ 1826  grep " CA " ~/TP1_CRK3/models/crk3_alphafold.pdb | wc -l
+ 1827  grep " CA " models/crk3_alphafold.pdb | awk '{s+=substr($0,61,6); n++} END {print "pLDDT moyen (1-311):", s/n}'
+ 1828  grep " CA " models/crk3_alphafold.pdb | awk '{r=substr($0,23,4)+0; if(r>=23 && r<=306){s+=substr($0,61,6); n++}} END {print "pLDDT moyen 23-306:", s/n, "sur", n, "residus"}'
+ 1829  grep " CA " models/crk3_alphafold.pdb | awk '{if (substr($0,61,6)+0 < 70) print substr($0,18,3), substr($0,23,4)+0, substr($0,61,6)+0}'
+ 1830  pymol
+ 1831  ls
+ 1832  ls models
+ 1833  ls crk3_template.pap
+ 1834  cat crk3_template.pap
+ 1835  cd crk3_template.pap
+ 1836  ls
+ 1837  pdbfixer models/crk3_best.pdb \ --ph=7.4 \ --keep-heterogens=none \ --output=prepared/crk3_H.pdb 
+ 1838  pdbfixer models/crk3_best.pdb --ph=7.4 --keep-heterogens=none --output=prepared/crk3_H.pdb
+ 1839  ls -lh prepared/crk3_H.pdb
+ 1840  grep -c " H " prepared/crk3_H.pdb
+ 1841  grep " CA " prepared/crk3_H.pdb | head -1
+ 1842  grep " CA " prepared/crk3_H.pdb | tail -1
+ 1843  pymol
+ 1844  data/CDK2_01.sdf 
+ 1845  data/CDK2_02.sdf 
+ 1846  ... 
+ 1847  data/CDK2_10.sdf 
+ 1848  ls -l data/CDK2_*.sdf
+ 1849  grep -c '\$\$\$\$' data/CDK2_*.sdf
+ 1850  ls data/inventory.csv
+ 1851  head -5 data/inventory.csv
+ 1852  column -s, -t data/inventory.csv | head -12
+ 1853  find ~ -name "inventory.csv" 2>/dev/null
+ 1854  find /mnt/c/Users/louis/Downloads -name "*inventory*" 2>/dev/null
+ 1855  cp /mnt/c/Users/louis/Downloads/inventory.csv data/
+ 1856  ls
+ 1857  ls data
+ 1858  ls
+ 1859  nano scripts/prepare_ligands.py
+ 1860  ls
+ 1861  ls scipts
+ 1862  ls scripts
+ 1863  python scripts/prepare_ligands.py
+ 1864  nano scripts/prepare_ligands.py
+ 1865  python scripts/prepare_ligands.py 
+ 1866  for ligand in prepared/CDK2_*_H.sdf; do  name=$(basename "$ligand" _H.sdf) ; mk_prepare_ligand.py \ -i "$ligand" \ -o "prepared/${name}.pdbqt" ; done
+ 1867  for ligand in prepared/CDK2_*_H.sdf; do name=$(basename "$ligand" _H.sdf); mk_prepare_ligand.py -i "$ligand" -o "prepared/${name}.pdbqt"; done
+ 1868  pymol
+ 1869  mk_prepare_receptor.py \ -i prepared/crk3_aligned.pdb \ --write_pdbqt prepared/crk3_receptor.pdbqt \ --box_enveloping prepared/ligand107_aligned.pdb \ --padding 6.0 \ --write_vina_box prepared/box.txt 
+ 1870  mk_prepare_receptor.py -i prepared/crk3_aligned.pdb -p prepared/crk3_receptor.pdbqt --box_enveloping prepared/ligand107_aligned.pdb --padding 6.0 -v prepared/box.txt
+ 1871  ls -lh prepared/crk3_receptor.pdbqt prepared/box.txt
+ 1872  conda activate tp_crk3 
+ 1873  vina  --receptor prepared/crk3_receptor.pdbqt  
+ 1874  cat prepared/box.txt
+ 1875  vina --receptor prepared/crk3_receptor.pdbqt --ligand prepared/CDK2_XXX.pdbqt --center_x X --center_y Y --center_z Z --size_x X --size_y Y --size_z Z --out results/docking_result.pdbqt
+ 1876  vina --receptor prepared/crk3_receptor.pdbqt --ligand prepared/CDK2_NOM.pdbqt --center_x -9.974 --center_y 208.451 --center_z 113.404 --size_x 24.824 --size_y 18.397 --size_z 20.385 --out results/docking_result.pdbqt
+ 1877  ls prepared/CDK2_*.pdbqt
+ 1878  mkdir -p results && vina --receptor prepared/crk3_receptor.pdbqt --ligand prepared/CDK2_01.pdbqt --center_x -9.974 --center_y 208.451 --center_z 113.404 --size_x 24.824 --size_y 18.397 --size_z 20.385 --out results/CDK2_01_docked.pdbqt
+ 1879  nano scripts/dock_all.sh
+ 1880  bash scripts/dock_all.sh 
+ 1881  nano scripts/dock_all.sh
+ 1882  bash scripts/dock_all.sh 
+ 1883  mk_export.py \ 
+ 1884  docking/CDK2_01_out.pdbqt \ -s docking/CDK2_01_docked.sdf 
+ 1885  mk_export.py docking/CDK2_01_out.pdbqt -s docking/CDK2_01_docked.sdf
+ 1886  ls -lh docking/CDK2_01_docked.sdf
+ 1887  pymol
+ 1888  # Si les SDF contiennent la propriété du score
+ 1889  for f in docking/CDK2_*_docked.sdf; do   echo -n "$f : ";   grep -A1 -m1 "minimizedAffinity\|vina\|score" "$f" | tail -1; done
+ 1890  ls docking/
+ 1891  for i in 01 02 03 04 05 06 07 08 09 10; do   echo -n "CDK2_$i : ";   grep -m1 "REMARK VINA RESULT" docking/CDK2_${i}_out.pdbqt | awk '{print $4}'; done
+ 1892  from pymol import cmd
+ 1893  cmd.load("prepared/crk3_aligned.pdb", "crk3")
+ 1894  cmd.remove("hydrogens")
+ 1895  for i in ["01","02","03","04","05","06","07","08","09","10"]:;     lig = f"lig_{i}"
+ 1896  pymol -cq contacts.py
+ 1897  cat > contacts.py << 'EOF'
+ 1898  from pymol import cmd
+ 1899  cmd.load("prepared/crk3_aligned.pdb", "crk3")
+ 1900  cmd.remove("hydrogens")
+ 1901  for i in ["01","02","03","04","05","06","07","08","09","10"]:
+ 1902      lig = f"lig_{i}"
+ 1903      cmd.load(f"docking/CDK2_{i}_out.pdbqt", lig, 1)
+ 1904      cmd.remove(f"{lig} and hydrogens")
+ 1905      cmd.select("pk", f"byres (crk3 within 4.0 of {lig})")
+ 1906      res = []
+ 1907      cmd.iterate("pk and name CA", "res.append(resn+str(resi))", space={"res": res})
+ 1908      n_clash = cmd.select("cl", f"crk3 within 2.8 of {lig}")
+ 1909      print(f"CDK2_{i} | clash<2.8A: {n_clash} | {' '.join(res)}")
+ 1910      cmd.delete(lig); cmd.delete("cl")
+ 1911  EOF
+ 1912  ls contacts.py
+ 1913  pymol -cq contacts.py
+ 1914  ls
+ 1915  ls scripts
+ 1916  zip -r scripts.zip scripts/
+ 1917  sudo apt install zip
+ 1918  zip -r scripts.zip scripts/
+ 1919  scp ~/Downloads/shotgun-assembly.yml username@server_ip:~/
+ 1920  ls /mnt/c/Users/louis/Downloads/shotgun-assembly.yml
+ 1921  ssh username@server_ip
+ 1922  ssh ma27-mlouise@10.201.27.2
+ 1923  ls -l ~/shotgun-assembly.yml
+ 1924  conda env create -f ~/shotgun-assembly.yml
+ 1925  ssh ma27-mlouise@10.201.27.2
+ 1926  ls -l ~/shotgun-assembly.yml
+ 1927  conda env create -f ~/shotgun-assembly.yml
+ 1928  ssh ma27-mlouise@10.201.27.2
+ 1929  ls
+ 1930  mkdir projet1_metagenomics
+ 1931  ls 
+ 1932  cd projet1_metagenomics
+ 1933  ls
+ 1934  cd ..
+ 1935  ls
+ 1936  cd  projet1_metagenomics
+ 1937  ls
+ 1938  cd ..
+ 1939  ls
+ 1940  cd Downloads
+ 1941  ls
+ 1942  cd ..
+ 1943  ls
+ 1944  cd projet1_metagenomics
+ 1945  ls
+ 1946  C:\Users\louis\OneDrive\Desktop\M2\Metagenomics\projet 1\metadata.tsv
+ 1947  cp "/mnt/c/Users/louis/OneDrive/Desktop/M2/Metagenomics/projet 1/metadata.tsv" .
+ 1948  ls
+ 1949  ls -lh
+ 1950  head -n 3 metadata.tsv
+ 1951  ls
+ 1952  head -n 5 metadata.tsv
+ 1953  cd /mnt/c/Users/louis/projet1_metagenomics
+ 1954  mkdir -p reads qiime2_output
+ 1955  # copiez ou téléchargez ici les fichiers *_R1*.fastq.gz et *_R2*.fastq.gz
+ 1956  ls reads | head
+ 1957  ls reads | wc -l
+ 1958  cat > make_manifest.py << 'EOF'
+ 1959  import glob, os
+ 1960  import pandas as pd
+ 1961  READS_DIR = os.path.abspath("reads")
+ 1962  meta = pd.read_csv("metadata.tsv", sep="\t", skiprows=[1], dtype=str)
+ 1963  meta = meta[meta["Sequenced 16S"] == "Y"]
+ 1964  print(f"{len(meta)} échantillons marqués 'Sequenced 16S = Y'")
+ 1965  def find(key):
+ 1966      if not isinstance(key, str) or not key.strip():
+ 1967          return None
+ 1968      r1 = sorted(glob.glob(f"{READS_DIR}/*{key}*R1*.fastq*"))
+ 1969      r2 = sorted(glob.glob(f"{READS_DIR}/*{key}*R2*.fastq*"))
+ 1970      return (r1[0], r2[0]) if len(r1) == 1 and len(r2) == 1 else None
+ 1971  rows, missing = [], []
+ 1972  for _, r in meta.iterrows():
+ 1973      hit = find(r["sample-uuid"]) or find(r["sample-id"])
+ 1974      if hit:
+ 1975          rows.append((r["sample-id"], hit[0], hit[1]))
+ 1976      else:
+ 1977          missing.append(r["sample-id"])
+ 1978  pd.DataFrame(rows, columns=["sample-id", "forward-absolute-filepath",
+ 1979                              "reverse-absolute-filepath"]) \
+ 1980    .to_csv("manifest.tsv", sep="\t", index=False)
+ 1981  pd.Series(missing, name="sample-id").to_csv("samples_without_reads.tsv",
+ 1982                                              index=False)
+ 1983  print(f"{len(rows)} échantillons dans le manifeste, {len(missing)} sans reads")
+ 1984  EOF
+ 1985  python make_manifest.py
+ 1986  head -n 3 manifest.tsv
+ 1987  ls
+ 1988  scp /mnt/c/Users/louis/Downloads/shotgun-assembly.yml ma27-mlouise@10.201.27.2:~/
+ 1989  ls -l ~/shotgun-assembly.yml
+ 1990  scp "ma27-mlouise@10.201.27.2:~/shotgun_assembly/data/quast_ERR22315*.html" /mnt/c/Users/louis/Downloads/
+ 1991  ls
+ 1992  git --version
+ 1993  cd LASSOUED_MOUSQUES_SCHERRER
+ 1994  ls
+ 1995  git clone https://github.com/<votre-nom-utilisateur>/protocol-library.git
+ 1996  cd protocol-library
+ 1997  git clone https://github.com/Louise03M/protocol-library.git 2>&1 | tee -a worklog-louise-s2.txt
+ 1998  cd protocol-library
+ 1999  git remote add upstream https://github.com/SupBiotech-MSc2/protocol-library.git
+ 2000  git remote -v 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2001  git remote remove upstream
+ 2002  git remote -v
+ 2003  rm worklog-louise-s2.txt ../worklog-louise-s2.txt
+ 2004  cd /mnt/c/Users/louis
+ 2005  mkdir seance2
+ 2006  cd seance2
+ 2007  git config --global credential.helper store
+ 2008  git clone https://github.com/Louise03M/protocol-library.git 2>&1 | tee -a worklog-louise-s2.txt
+ 2009  ls
+ 2010  cd protocol-library
+ 2011  git remote add upstream https://github.com/SupBiotech-MSc2/protocol-library.git
+ 2012  git remote -v 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2013  git switch -c docs/add-Louise03M 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2014  cp contributors/TEMPLATE.md contributors/Louise03M.md
+ 2015  code .
+ 2016  nano contributors/Louise03M.md
+ 2017  cat contributors/Louise03M.md
+ 2018  git status 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2019  git diff 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2020  git add contributors/Louise03M.md
+ 2021  git diff --staged 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2022  git commit -m "docs: add Louise03M to contributors" 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2023  git push origin docs/add-Louise03M 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2024  git switch main
+ 2025  git switch -c feat/add-dna-ligation-protocol
+ 2026  # DNA Ligation (T4 DNA ligase)
+ 2027  ## Materials
+ 2028  - Linearised vector (e.g. 50 ng)
+ 2029  - Insert DNA (vector:insert molar ratio 1:3)
+ 2030  - T4 DNA ligase
+ 2031  - 10X T4
+ 2032  code protocols/dna-ligation.md
+ 2033  nano protocols/dna-ligation.md
+ 2034  https://github.com/Louise03M/protocol-library/pull/new/docs/add-Louise03M
+ 2035  cd /mnt/c/Users/louis/seance2/protocol-library
+ 2036  git switch main
+ 2037  git fetch upstream 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2038  git merge upstream/main 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2039  git push origin main 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2040  git switch -c feat/dna-ligation-protocol
+ 2041  git branch -d feat/add-dna-ligation-protocol
+ 2042  cat protocols/dna-ligation.md
+ 2043  nano
+ 2044  nano protocols/dna-ligation.md
+ 2045  ls
+ 2046  cs protocols
+ 2047  cd protocols
+ 2048  ls
+ 2049  cd ..
+ 2050  cat protocols/dna-ligation.md
+ 2051  perl -0777 -i -pe 's/^(## .*)\n\n/$1\n/mg' protocols/dna-ligation.md
+ 2052  cat protocols/dna-ligation.md
+ 2053  perl -i -pe '$_ .= "- [DNA ligation](protocols/dna-ligation.md)
+" if $. == 21' README.md
+ 2054  sed -n '18,23p' README.md
+ 2055  git add protocols/dna-ligation.md README.md
+ 2056  git diff --staged
+ 2057  git commit -m "feat: add DNA ligation protocol"
+ 2058  git push origin feat/dna-ligation-protocol 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2059  git commit -m "feat: add DNA ligation protocol"
+ 2060  git push origin feat/dna-ligation-protocol 2>&1 | tee -a ../worklog-louise-s2.txt
+ 2061  cd /mnt/c/Users/louis/seance2/protocol-library
+ 2062  history >> ../worklog-louise-s2.txt && cp ../worklog-louise-s2.txt ~/LASSOUED_MOUSQUES_SCHERRER/ && cd ~/LASSOUED_MOUSQUES_SCHERRER && git pull && git add worklog-louise-s2.txt && git commit -m "chore: add session 2 work log" && git push
+ 2063  cd ~
+ 2064  git clone https://github.com/SupBiotech-MSc2/LASSOUED_MOUSQUES_SCHERRER.git
+ 2065  cd /mnt/c/Users/louis/seance2/protocol-library
+ 2066  history >> ../worklog-louise-s2.txt && cp ../worklog-louise-s2.txt ~/LASSOUED_MOUSQUES_SCHERRER/ && cd ~/LASSOUED_MOUSQUES_SCHERRER && git pull && git add worklog-louise-s2.txt && git commit -m "chore: add session 2 work log" && git push
