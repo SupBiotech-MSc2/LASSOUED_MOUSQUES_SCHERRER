@@ -1,0 +1,632 @@
+Cloning into 'protocol-library'...
+remote: Repository not found.
+fatal: repository 'https://github.com/auroresch09/protocol-library.git/' not found
+Cloning into 'protocol-library'...
+origin	https://github.com/auroresch09/protocol-library.git (fetch)
+origin	https://github.com/auroresch09/protocol-library.git (push)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (fetch)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (push)
+Switched to a new branch 'docs/add-auroresch09'
+On branch docs/add-auroresch09
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	contributors/auroresch09.md
+
+nothing added to commit but untracked files present (use "git add" to track)
+diff --git a/contributors/auroresch09.md b/contributors/auroresch09.md
+new file mode 100644
+index 0000000..b584027
+--- /dev/null
++++ b/contributors/auroresch09.md
+@@ -0,0 +1,6 @@
++# auroresch09
++
++- **Name:** Aurore Scherrer
++- **GitHub:** @auroresch09
++- **Group:** MSc 2
++- **Favourite technique:** chromatography
+[docs/add-auroresch09 f7aec28] docs: add auroresch09 to contributors
+ 1 file changed, 6 insertions(+)
+ create mode 100644 contributors/auroresch09.md
+remote: 
+remote: Create a pull request for 'docs/add-auroresch09' on GitHub by visiting:        
+remote:      https://github.com/auroresch09/protocol-library/pull/new/docs/add-auroresch09        
+remote: 
+To https://github.com/auroresch09/protocol-library.git
+ * [new branch]      docs/add-auroresch09 -> docs/add-auroresch09
+On branch docs/add-auroresch09
+nothing to commit, working tree clean
+f7aec28 docs: add auroresch09 to contributors
+74e1ec2 docs: clarify issue #1 linking and how to resolve PR conflicts
+d8c3ad5 Add org and author details
+On branch docs/add-auroresch09
+nothing to commit, working tree clean
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+Switched to a new branch 'docs/western-tbst-recipe'
+diff --git a/protocols/western-blot.md b/protocols/western-blot.md
+index f33ddb9..0e12932 100644
+--- a/protocols/western-blot.md
++++ b/protocols/western-blot.md
+@@ -9,6 +9,7 @@ Detect a specific protein in a sample using an antibody.
+ - Blocking buffer (5% non-fat milk in TBST)
+ - Primary and HRP-conjugated secondary antibodies
+ - ECL substrate
++- 1x TBST: 20 mM Tris-HCl (pH 7.6), 150 mM NaCl, 0.1% (v/v) Tween-20 in deionised water
+ 
+ ## Steps
+ 1. Heat the samples at 95 °C for 5 min and load them on an SDS-PAGE gel with a protein ladder.
+[docs/western-tbst-recipe 951f5cf] docs: add TBST recipe to western blot protocol
+ 1 file changed, 1 insertion(+)
+remote: 
+remote: Create a pull request for 'docs/western-tbst-recipe' on GitHub by visiting:        
+remote:      https://github.com/auroresch09/protocol-library/pull/new/docs/western-tbst-recipe        
+remote: 
+To https://github.com/auroresch09/protocol-library.git
+ * [new branch]      docs/western-tbst-recipe -> docs/western-tbst-recipe
+* ea81c19 chore: add session 2 work log
+* 0f332c8 chore: add session 2 work log
+* 9c5d0b1 docs: add branching strategy
+* e26b229 docs: add worklog for aurore
+* 17f44e4 docs: update worklog for louise
+* 7ab1108 fix: remove duplicate recovery medium
+*   674d309 Merge branch 'feature/louise-idea'
+|\  
+| * a611905 feat: add recovery medium to reagents list
+| * 5a2fce6 feat: add culture medium to reagents list
+* |   f814205 Merge branch 'main' of https://github.com/SupBiotech-MSc2/LASSOUED_MOUSQUES_SCHERRER
+|\ \  
+| * | cbea33f docs: add louise worklog
+* | | 6dc0faf docs: add worklog for lilia
+|/ /  
+* |   a746bf2 Merge branch 'feature/lilia-idea'
+|\ \  
+| |/  
+|/|   
+| * d3e97a6 docs: specify incubation conditions for recovery
+| * 643122d feat: add recovery media to reagents
+* |   b026773 Merge branch 'main' of https://github.com/SupBiotech-MSc2/LASSOUED_MOUSQUES_SCHERRER
+|\ \  
+| * \   c1ed833 Merge branch 'main' of https://github.com/SupBiotech-MSc2/LASSOUED_MOUSQUES_SCHERRER
+| |\ \  
+| * \ \   147a342 Merge branch 'feature/status-review'
+| |\ \ \  
+| | * | | 3386c3f chore: mark status as under review
+* | | | | 0178a55 Revert "feat: add louise test line"
+* | | | | e6264c5 feat: add louise test line
+| |_|/ /  
+|/| | |   
+* | | | 63e53e8 fix: remove leftover conflict markers
+* | | | 2d46bcb feat: restore team note from louise
+|/ / /  
+* | |   0a1beba Merge branch 'main' of https://github.com/SupBiotech-MSc2/LASSOUED_MOUSQUES_SCHERRER
+|\ \ \  
+| * | | 0c61f98 chore: bump status to draft v2
+| |/ /  
+* | | 33c3cc0 Merge branch 'main' of https://github.com/SupBiotech-MSc2/LASSOUED_MOUSQUES_SCHERRER
+|\| | 
+| * |   b9d8d71 chore: merge feature/aurore-idea into main
+| |\ \  
+| | * | be16ccd feat: add trypsin to reagents list
+| | * | 8656a9a feat: add PBS to reagents list
+| * | | 7cdab95 feat: restore team note from lilia
+| * | | dd36228 Revert "feat : modification essai  lilia"
+| |/ /  
+| * | 35c243c feat: restore team note from aurore
+| * | 6ebe954 Revert "feat: add team note from aurore"
+| |/  
+| *   9786471 Merge branch 'main' of https://github.com/SupBiotech-MSc2/LASSOUED_MOUSQUES_SCHERRER
+| |\  
+| | * 6fbae55 feat : modification essai  lilia
+| * | dda1843 feat: add team note from aurore
+| |/  
+* / 021eb15 feat : Essaie modification Louise
+|/  
+* d024386 Initial commit
+* 951f5cf docs: add TBST recipe to western blot protocol
+| * f7aec28 docs: add auroresch09 to contributors
+|/  
+* 74e1ec2 docs: clarify issue #1 linking and how to resolve PR conflicts
+* d8c3ad5 Add org and author details
+* e036880 Initial commit
+   20      autopct="%1.1f%%",
+   21      colors=["#4C72B0", "#C44E52"],
+   22      wedgeprops={"width": 0.4},
+   23  )
+   24  plt.title("Proportion globale de DEATH_EVENT")
+   25  plt.tight_layout() plt.savefig(f"{OUTPUT_DIR}/07_doughnut_death_event.png", dpi=150)
+   26  plt.close() tab = pd.crosstab(df["high_blood_pressure"], df["DEATH_EVENT"], normalize="index") * 100
+   27  tab.index = ["Non-hypertendus", "Hypertendus"]
+   28  tab.columns = ["Survivants (0)", "Deces (1)"]
+   29  plt.figure(figsize=(6, 4))
+   30  tab.plot(kind="bar", stacked=True, color=["#4C72B0", "#C44E52"], ax=plt.gca())
+   31  plt.title("DEATH_EVENT selon l'hypertension (barres empilees 100%)")
+   32  plt.ylabel("% de patients")
+   33  plt.xticks(rotation=0)
+   34  plt.legend(title="DEATH_EVENT")
+   35  plt.tight_layout() plt.savefig(f"{OUTPUT_DIR}/08_stacked_death_par_hta.png", dpi=150)
+   36  plt.close() print("=== EXERCICE 4 : proportion globale DEATH_EVENT (%) ===")
+   37  print(df["DEATH_EVENT"].value_counts(normalize=True) * 100)
+   38  print("=== EXERCICE 4 : DEATH_EVENT par hypertension (%) ===")
+   39  print(tab)
+   40  print() def classer_ejection_fraction(ef):
+   41      if ef < 40:;         return "HFrEF";     elif ef < 50:
+   42          return "HFmrEF"
+   43      else:
+   44          return "HFpEF"
+   45  df["fe_class"] = df["ejection_fraction"].apply(classer_ejection_fraction)
+   46  ordre = ["HFrEF", "HFmrEF", "HFpEF"]
+   47  tab2 = pd.crosstab(df["fe_class"], df["DEATH_EVENT"], normalize="index").reindex(ordre) * 100
+   48  tab2.columns = ["Survivants (0)", "Deces (1)"]
+   49  plt.figure(figsize=(7, 4))
+   50  tab2.plot(kind="bar", stacked=True, color=["#4C72B0", "#C44E52"], ax=plt.gca())
+   51  plt.title("DEATH_EVENT selon la classe de fraction d'ejection (fe_class)")
+   52  plt.ylabel("% de patients")
+   53  plt.xticks(rotation=0)
+   54  plt.legend(title="DEATH_EVENT")
+   55  plt.tight_layout() plt.savefig(f"{OUTPUT_DIR}/09_stacked_death_par_fe_class.png", dpi=150)
+   56  plt.close() print("=== EXERCICE 5 : effectifs par fe_class ===")
+   57  print(df["fe_class"].value_counts().reindex(ordre))
+   58  print("=== EXERCICE 5 : DEATH_EVENT par fe_class (%) ===")
+   59  print(tab2)
+   60  print()
+   61  python -m pip install pandas matplotlib
+   62  curl -L -O "https://github.com/conda-forge/miniforge/releases/latest/download/Min
+   63  curl -L -O "https://github.com/conda-forge/miniforge/releases/latest/download/Min
+   64  name: supbiotech-sc
+   65  channels:
+   66    - conda-forge
+   67  dependencies:
+   68    - python=3.13
+   69    - pip
+   70    - git                  # needed by pip to install RESOLUTE from GitHub (Windows has no git by default)
+   71    - pip:
+   72        # --- core single-cell ---
+   73        - scanpy==1.11.5
+   74        - anndata==0.12.19
+   75        - numpy==2.5.3
+   76        - scipy==1.18.1
+   77        - pandas==2.3.3
+   78        - scikit-learn==1.9.1
+   79        - scikit-image==0.26.0        # required by sc.pp.scrublet (doublet detection)
+   80        - numba==0.68.0
+   81        - umap-learn==0.5.12
+   82        - pynndescent==0.6.0
+   83        - h5py==3.16.0
+   84        - statsmodels==0.15.0
+   85        # --- clustering (Leiden, igraph flavor) ---
+   86        - leidenalg==0.12.0
+   87        - python-igraph==1.0.0
+   88        # --- batch correction ---
+   89        # harmonypy 2.x has no Windows package: on Windows we use 0.0.10 (the notebook handles both output shapes)
+   90        - 'harmonypy==2.1.0; sys_platform != "win32"'
+   91        - 'harmonypy==0.0.10; sys_platform == "win32"'
+   92        # --- clustering resolution (RESOLUTE, installs as `sc_resolute`; commit used in the tests) ---
+   93        - git+https://github.com/spatial-cell-id/resolute.git@68e4473c627b64e7b48e34935fffd6cd2ca8d572
+   94        # --- gene set enrichment (advanced notebook) ---
+   95        - gseapy==1.3.1
+   96        # --- plotting ---
+   97        - matplotlib==3.11.2
+   98        - seaborn==0.13.2
+   99        # --- Jupyter ---
+  100        - ipykernel==7.4.0
+  101        - jupyterlab
+  102  curl -L -O "https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-$(uname)-$(uname -m).sh"
+  103  bash Miniforge3-$(uname)-$(uname -m).sh
+  104  yes
+  105  curl -L -O "https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-$(uname)-$(uname -m).sh"
+  106  bash Miniforge3-$(uname)-$(uname -m).sh
+  107  conda --version
+  108  cd ~/supbiotech
+  109  lscd ~/supbiotech
+  110  cd ~/SingleCellAnalysis
+  111  cd ~/SingleCellAnalysis ls
+  112  cd ~//Users/aurorescherrer/Desktop/MSc2\ SUPBIOTECH/SingleCellAnalysis ls
+  113  cd ~/Users/aurorescherrer/Desktop/MSc2\ SUPBIOTECH/SingleCellAnalysis
+  114  cd ~//Users/aurorescherrer/Desktop/MSc2\SUPBIOTECH/SingleCellAnalysis
+  115  cd ~/SingleCellAnalysis
+  116  cd ~/Users/aurorescherrer/Desktop/MSc2\ SUPBIOTECH/SingleCellAnalysis 
+  117  cd ~/Users/aurorescherrer/Desktop/MSc2\ SUPBIOTECH/SingleCellAnalysis 
+  118  ls ~/Desktop
+  119  cd ~/Desktop/"MSc2 SUPBIOTECH"/SingleCellAnalysis
+  120  ls
+  121  cd /Users/aurorescherrer/Desktop/MSc2\ SUPBIOTECH/SingleCellAnalysis 
+  122  ls
+  123  conda env create -f environment.yml
+  124  conda activate supbiotech-sc
+  125  python -m ipykernel install --user --name skinwound --display-name "Python (skinwound)python -c "import scanpy; print(scanpy.__version__)"
+  126  python -m ipykernel install --user --name skinwound --display-name "Python (skinwound)"
+  127  python -c "import scanpy; print(scanpy.__version__)"
+  128  unzip DATA.zip
+  129  ls DATA
+  130  jupyter lab
+  131  fig, axes = plt.subplots(1, 3, figsize=(15, 4))
+  132  for ax, bins in zip(axes, [10, 20, 40]):
+  133      ax.hist(df["age"], bins=bins, color="#4C72B0", edgecolor="white")
+  134      ax.set_title(f"Age - {bins} bins")
+  135      ax.set_xlabel("Age (annees)")
+  136      ax.set_ylabel("Nombre de patients")
+  137  plt.tight_layout() plt.savefig(f"{OUTPUT_DIR}/04_histogramme_age.png", dpi=150)
+  138  plt.close() plt.figure(figsize=(7, 4))
+  139  plt.hist(df["ejection_fraction"], bins=20, color="#8172B2", edgecolor="white")
+  140  plt.axvline(40, color="red", linestyle="--", label="Seuil 40%")
+  141  plt.axvline(50, color="orange", linestyle="--", label="Seuil 50%")
+  142  plt.title("Distribution de la fraction d'ejection")
+  143  plt.xlabel("Ejection fraction (%)")
+  144  plt.ylabel("Nombre de patients")
+  145  plt.legend() plt.tight_layout()
+  146  plt.savefig(f"{OUTPUT_DIR}/05_histogramme_ejection_fraction.png", dpi=150)
+  147  plt.close() plt.figure(figsize=(6, 5))
+  148  data_survivants = df.loc[df["DEATH_EVENT"] == 0, "serum_creatinine"]
+  149  data_deces = df.loc[df["DEATH_EVENT"] == 1, "serum_creatinine"]
+  150  plt.boxplot([data_survivants, data_deceplt.boxplot([data_survivants, data_dDeces (1)"])
+  151  plt.title("Serum creatinine selon DEATH_EVENT")
+  152  plt.ylabel("Serum creatinine (mg/dL)")
+  153  plt.tight_layout() plt.savefig(f"{OUTPUT_DIR}/06_boxplot_serum_creatinine.png", dpi=150)
+  154  plt.close() print("=== EXERCICE 3 : mediane serum_creatinine par DEATH_EVENT ===")
+  155  print(df.groupby("DEATH_EVENT")["serum_creatinine"].median())
+  156  qiime tools import   --type EMPSingleEndSequences   --input-path emp-single-end-sequences   --output-path emp-single-end-sequences.qza
+  157  qiime tools import   --type EMPSingleEndSequences   --input-path emp-single-end-sequences   --output-path emp-single-end-sequences.qza
+  158  curl -L -o sample-metadata.tsv https://data.qiime2.org/2024.10/tutorials/moving-pictures/sample_metadata.tsv
+  159  conda activate rachis-qiime2-2026.7
+  160  curl -L -o sample-metadata.tsv https://data.qiime2.org/2024.10/tutorials/moving-pictures/sample_metadata.tsv
+  161  qiime metadata tabulate --m-input-file sample-metadata.tsv --o-visualization tabulated-sample-metadata.qzv
+  162  qiime tools view tabulated-sample-metadata.qzv
+  163  qiime tools import --type EMPSingleEndSequences --input-path emp-single-end-sequences --output-path emp-single-end-sequences.qza
+  164  curl -L -o 85_otus.fasta https://data.qiime2.org/2024.10/tutorials/training-feature-classifiers/85_otus.fasta
+  165  curl -L -o 85_otu_taxonomy.txt https://data.qiime2.org/2024.10/tutorials/training-feature-classifiers/85_otu_taxonomy.txt
+  166  qiime tools import --type 'FeatureData[Sequence]' --input-path 85_otus.fasta --output-path 85_otus.qza
+  167  qiime tools import --type 'FeatureData[Taxonomy]' --input-format HeaderlessTSVTaxonomyFormat --input-path 85_otu_taxonomy.txt --output-path ref-taxonomy.qza
+  168  qiime feature-classifier extract-reads --i-sequences 85_otus.qza --p-f-primer GTGCCAGCMGCCGCGGTAA --p-r-primer GGACTACHVGGGTWTCTAAT --p-trunc-len 120 --p-min-length 100 --p-max-length 400 --o-reads ref-seqs.qza
+  169  qiime feature-classifier extract-reads --i-sequences 85_otus.qza --p-f-primer GTGCCAGCMGCCGCGGTAA --p-r-primer GGACTACHVGGGTWTCTAAT --p-trunc-len 120 --p-min-length 100 --p-max-length 400 --o-reads ref-seqs.qza --o-read-extraction-stats read-extraction-stats.qza
+  170  qiime feature-classifier fit-classifier-naive-bayes --i-reference-reads ref-seqs.qza --i-reference-taxonomy ref-taxonomy.qza --o-classifier classifier.qza
+  171  qiime feature-classifier classify-sklearn --i-classifier classifier.qza --i-reads rep-seqs.qza --o-classification taxonomy.qza
+  172  ls ~/tp-qiime2-v2/rep-seqs.qza
+  173  ls ~/qiime2-moving-pictures-tutorial/rep-seqs.qza
+  174  cd ~/tp-qiime2-v2
+  175  cd ~/qiime2-moving-pictures-tutorial
+  176  cp ~/classifier.qza .
+  177  qiime feature-classifier classify-sklearn --i-classifier classifier.qza --i-reads rep-seqs.qza --o-classification taxonomy.qza
+  178  qiime metadata tabulate --m-input-file taxonomy.qza --o-visualization taxonomy.qzv
+  179  qiime tools view taxonomy.qzv
+  180  qiime taxa barplot --i-table table.qza --i-taxonomy taxonomy.qza --m-metadata-file sample-metadata.tsv --o-visualization taxa-bar-plots.qzv
+  181  qiime tools view taxa-bar-plots.qzv
+  182  qiime feature-table filter-samples --i-table table.qza --m-metadata-file sample-metadata.tsv --p-where "[body-site]='gut'" --o-filtered-table gut-table.qza
+  183  qiime composition add-pseudocount --i-table gut-table.qza --o-composition-table comp-gut-table.qza
+  184  qiime composition ancom --i-table comp-gut-table.qza --m-metadata-file sample-metadata.tsv --m-metadata-column subject --o-visualization ancom-subject.qzv
+  185  qiime tools view ancom-subject.qzv
+  186  qiime tools export --input-path rep-seqs.qza --output-path exported-rep-seqs
+  187  cat exported-rep-seqs/dna-sequences.fasta
+  188  grep -A 1 -e 4b5eeb300368260019c1fbc7a3c718fc -e 868528ca947bc57b69ffdf83e6b73bae exported-rep-seqs/dna-sequences.fasta
+  189  qiime taxa collapse --i-table gut-table.qza --i-taxonomy taxonomy.qza --p-level 6 --o-collapsed-table gut-table-l6.qza
+  190  qiime composition add-pseudocount --i-table gut-table-l6.qza --o-composition-table comp-gut-table-l6.qza
+  191  qiime composition ancom --i-table comp-gut-table-l6.qza --m-metadata-file sample-metadata.tsv --m-metadata-column subject --o-visualization l6-ancom-subject.qzv
+  192  qiime tools view l6-ancom-subject.qzv
+  193  ls -ahrlt
+  194  pwd
+  195  conda activate tp_crk3
+  196  python -c "from modeller import Environ; Environ(); print('MODELLER OK')"
+  197  nano /Users/aurorescherrer/miniconda3/envs/tp_crk3/lib/modeller-10.8/modlib/modeller/config.py
+  198  conda activate tp_crk3
+  199  python -c "from modeller import Environ; Environ(); print('MODELLER OK')"
+  200  git status 2>&1 | tee -a ../worklog-aurore-s2.txt
+  201  git log --oneline -3 2>&1 | tee -a ../worklog-aurore-s2.txt
+  202  conda create -n tp_crk3 python=3.11 -y
+  203  conda activate tp_crk3conda install -c conda-forge pymol-open-source vina meeko prody rdkit openbabel pdbfixer openmm biopython gemmi numpy pandas -y
+  204  conda activate tp_crk3
+  205  conda install -c salilab modeller -ypython --version
+  206  vina --help
+  207  mk_prepare_receptor.py -h
+  208  mk_prepare_ligand.py -h
+  209  mk_export.py -h
+  210  pdbfixer --help
+  211  obabel -V
+  212  python -c "import prody, rdkit, Bio; print('Imports OK')"
+  213  python -c "from modeller import Environ; Environ(); print('MODELLER OK')"
+  214  pymolconda install -c conda-forge pymol-open-source vina meeko prody rdkit openbabel pdbfixer openmm biopython gemmi numpy pandas -y
+  215  conda install -c conda-forge pymol-open-source vina meeko prody rdkit openbabel pdbfixer openmm biopython gemmi numpy pandas -y
+  216  conda install -c salilab modeller -y
+  217  python --version
+  218  vina --help
+  219  mk_prepare_receptor.py -h
+  220  mk_prepare_ligand.py -h
+  221  mk_export.py -h
+  222  pdbfixer --help
+  223  obabel -V
+  224  python -c "import prody, rdkit, Bio; print('Imports OK')"
+  225  python -c "from modeller import Environ; Environ(); print('MODELLER OK')"
+  226  pymolconda install -c conda-forge "setuptools<81" -y
+  227  python -c "import prody, rdkit, Bio; print('Imports OK')"conda install -c conda-forge "setuptools<81" -y
+  228  conda install -c conda-forge "setuptools<81" -y
+  229  python -c "import prody, rdkit, Bio; print('Imports OK')"
+  230  python -c "from modeller import Environ; Environ(); print('MODELLER OK')"
+  231  pymol
+  232  conda install -c conda-forge libjpeg-turbo -y
+  233  pymol
+  234  conda activate tp_crk3
+  235  python -c "from modeller import Environ; Environ(); print('MODELLER OK')"
+  236  mod10.8 
+  237  python -c "from modeller import Environ; Environ(); print('MODELLER OK')"
+  238  vi /Users/aurorescherrer/miniconda3/envs/tp_crk3/lib/modeller-10.8/modlib/modeller/config.py
+  239  python -c "from modeller import Environ; Environ(); print('MODELLER OK')"
+  240  mkdir -p ~/TP1_CRK3/{data,scripts,models,prepared,docking,figures}
+  241  cd ~/TP1_CRK3
+  242  pwd
+  243  TP1_CRK3/
+  244  ├── data/
+  245  │ ├── crk3.fasta
+  246  │ ├── 1FVV_CDK2_A_ligand107.pdb
+  247  │ └── CDK2_01.sdf ... CDK2_10.sdf
+  248  ├── scripts/
+  249  ├── models/
+  250  ├── prepared/
+  251  ├── docking/
+  252  └── figures/
+  253  ls ~/TP1_CRK3
+  254  ls "$HOME/Desktop/MSc2/modelisation moléculaire/data-2"
+  255  ls ~/Desktop/MSc2
+  256  ls ~
+  257  ls ~/Desktop
+  258  ls ~/Desktop/MSc2\ SUPBIOTECH
+  259  ls ~/Desktop/MSc2\ SUPBIOTECH/Modelisation/moléculaire
+  260  ls "$HOME/Desktop/MSc2 SUPBIOTECH/Modelisation moléculaire"
+  261  ls "$HOME/Desktop/MSc2 SUPBIOTECH/Modelisation moléculaire/data-2"
+  262  cp "$HOME/Desktop/MSc2 SUPBIOTECH/Modelisation moléculaire/data-2/1FVV_CDK2_A_ligand107.pdb" ~/TP1_CRK3/data/
+  263  cp "$HOME/Desktop/MSc2 SUPBIOTECH/Modelisation moléculaire/data-2/"CDK2_*.sdf ~/TP1_CRK3/data/
+  264  ls ~/TP1_CRK3/data
+  265  curl -o ~/TP1_CRK3/data/crk3.fasta "https://rest.uniprot.org/uniprotkb/P54666.fasta"
+  266  cat ~/TP1_CRK3/data/crk3.fasta
+  267  grep -v ">" ~/TP1_CRK3/data/crk3.fasta | tr -d '\n' | wc -c
+  268  cd ~/TP1_CRK3
+  269  nano scripts/align_crk3.py
+  270  nano scripts/align_crk3.py
+  271  cd ~/TP1_CRK3
+  272  python scripts/align_crk3.py
+  273  ls ~/TP1_CRK3/models
+  274  cat ~/TP1_CRK3/models/crk3_template.pap
+  275  cd ~/TP1_CRK3
+  276  nano scripts/build_crk3.py
+  277  python scripts/build_crk3.py
+  278  ls ~/TP1_CRK3/models
+  279  mv ~/Downloads/AF-P54666-F1-model_v*.pdb ~/TP1_CRK3/models/crk3_alphafold.pdb
+  280  ls ~/TP1_CRK3/models
+  281  mv ~/Downloads/AF-P54666-F1-model_v*.pdb ~/TP1_CRK3/models/crk3_alphafold.pdb
+  282  ls ~/TP1_CRK3/models
+  283  mv ~/Downloads/AF-P54666-F1-model_v*.pdb ~/TP1_CRK3/models/crk3_alphafold.pdb
+  284  ls ~/TP1_CRK3/models
+  285  head -n 5 ~/TP1_CRK3/models/crk3_alphafold.pdb
+  286  python scripts/align_crk3.py
+  287  python scripts/build_crk3.py
+  288  pdbfixer models/crk3_best.pdb --ph=7.4 --keep-heterogens=none --output=prepared/crk3_H.pdb
+  289  conda activate tp_crk3
+  290  cd ~/TP1_CRK3
+  291  ls models
+  292  pdbfixer models/crk3_best.pdb --ph=7.4 --keep-heterogens=none --output=prepared/crk3_H.pdb
+  293  ls -l prepared
+  294  select ala116, crk3 and resi 116
+  295  show sticks, ala116
+  296  select pocket_check, byres (crk3 within 5 of ligand107)
+  297  cd /Users/aurorescherrer/TP1_CRK3
+  298  load prepared/crk3_H.pdb, crk3
+  299  load data/1FVV_CDK2_A_ligand107.pdb, cdk2_ref
+  300  select cdk2_A, cdk2_ref and polymer.protein and chain A
+  301  select ligand107, cdk2_ref and resn 107 and chain A
+  302  count_atoms ligand107
+  303  align crk3 and name CA, cdk2_A and name CA
+  304  save prepared/crk3_aligned.pdb, crk3
+  305  save prepared/ligand107_aligned.pdb, ligand107
+  306  pymol
+  307  git status | tee -a worklog-<yourname>.txt
+  308  git add protocol.md
+  309  git commit -m "feat: add team note from <yourname>" | tee -a worklog-<yourname>.txt
+  310  mdfind -name LASSOUED_MOUSQUES_SCHERRER
+  311  cd "/Users/aurorescherrer/Desktop/MSc2 SUPBIOTECH/Github/LASSOUED_MOUSQUES_SCHERRER"
+  312  pwd
+  313  git status
+  314  git branch
+  315  git log --oneline --graph --all
+  316  GitHub (origin/main) :  Initial commit
+  317  Ton Mac (main)       :  Initial commit ── ta note d'équipe   ← 1 commit d'avance
+  318  git fetch
+  319  git log --oneline --graph --all
+  320  git pull origin main
+  321  git config pull.rebase false
+  322  git pull origin main
+  323  git push origin main
+  324  git log --oneline --graph --all | tee -a worklog-aurore.txt
+  325  git status
+  326  open -e protocol.md
+  327  git add protocol.md
+  328  git commit -m "test: message Aurore"
+  329  git push origin main
+  330  echo "**Status:** BROKEN" >> protocol.md
+  331  git status | tee -a worklog-aurore.txt
+  332  git diff | tee -a worklog-aurore.txt
+  333  git restore protocol.md
+  334  git fetch
+  335  git log --oneline --graph --all | tee -a worklog-aurore.txt
+  336  git log --oneline --graph --all --decorate | tee -a worklog-aurore.txt
+  337  git status | tee -a worklog-aurore.txt
+  338  echo "Test reset Aurore" >> protocol.md
+  339  git add protocol.md
+  340  git commit -m "test: throwaway commit" | tee -a worklog-aurore.txt
+  341  git log --oneline | tee -a worklog-aurore.txt
+  342  git reset HEAD~1 | tee -a worklog-aurore.txt
+  343  git status | tee -a worklog-aurore.txt
+  344  git log --oneline | tee -a worklog-aurore.txt
+  345  git restore protocol.md
+  346  git status | tee -a worklog-aurore.txt
+  347  Avant :  ... ── dda1843 (ta note) ── 9786471 (fusion)
+  348  Après :  ... ── dda1843 ── 9786471 ── abc1234 (Revert "ta note")   ← les deux restent visibles
+  349  git log --oneline | tee -a worklog-aurore.txt
+  350  git revert dda1843 --no-edit | tee -a worklog-aurore.txt
+  351  git log --oneline | tee -a worklog-aurore.txt
+  352  cat protocol.md
+  353  git config --global user.name "Aurore Scherrer"
+  354  git config --global user.email "aurore.scherrer@supbiotech.fr"
+  355  git config --global user.name
+  356  git config --global user.email
+  357  git pull origin main | tee -a worklog-aurore.txt
+  358  git push origin main | tee -a worklog-aurore.txtecho "Aurore a écrit cette phrase de test" >> protocol.md
+  359  git add protocol.md
+  360  git commit -m "feat: restore team note from aurore" | tee -a worklog-aurore.txt
+  361  git push origin main | tee -a worklog-aurore.txtecho "Aurore a écrit cette phrase de test" >> protocol.md
+  362  git add protocol.md
+  363  git commit -m "feat: restore team note from aurore" | tee -a worklog-aurore.txt
+  364  git push origin main | tee -a worklog-aurore.txt
+  365  ls
+  366  rm "Aurore a "*
+  367  rm worklog-aurore.txtecho
+  368  ls
+  369  echo "Aurore a écrit cette phrase de test" >> protocol.md
+  370  git status
+  371  git add protocol.md
+  372  git commit -m "feat: restore team note from aurore" | tee -a worklog-aurore.txt
+  373  git log --oneline --graph --all --decorate | tee -a worklog-aurore.txt
+  374  GitHub (origin/main) :  ... ── 6ebe954 (Revert)
+  375  Ton Mac (main)       :  ... ── 6ebe954 ── 35c243c (restore)   ← 1 commit d'avance
+  376  git push origin main | tee -a worklog-aurore.txt
+  377  git log -1 | tee -a worklog-aurore.txt
+  378  git log | tee -a worklog-aurore.txt
+  379  git log --oneline | tee -a worklog-aurore.txt
+  380  git show dda1843 | tee -a worklog-aurore.txt
+  381  git show 6ebe954 | tee -a worklog-aurore.txt
+  382  git show 6fbae55 | tee -a worklog-aurore.txt
+  383  git status
+  384  git checkout -b feature/aurore-idea | tee -a worklog-aurore.txt
+  385  git branch | tee -a worklog-aurore.txt
+  386  open -e protocol.md
+  387  git diff | tee -a worklog-aurore.txt
+  388  git branch
+  389  git restore protocol.md
+  390  open -e protocol.md
+  391  git diff
+  392  git add protocol.md
+  393  git commit -m "feat: add PBS to reagents list" | tee -a worklog-aurore.txt
+  394  git push origin feature/aurore-idea | tee -a worklog-aurore.txt
+  395  git switch main | tee -a worklog-aurore.txt
+  396  cat protocol.md
+  397  git switch feature/aurore-idea | tee -a worklog-aurore.txt
+  398  cat protocol.md
+  399  git status
+  400  git branch -r
+  401  git switch main
+  402  git pull origin main
+  403  git switch feature/aurore-idea
+  404  open -e protocol.md
+  405  git diff
+  406  git add protocol.md
+  407  git commit -m "feat: add trypsin to reagents list" | tee -a worklog-aurore.txt
+  408  git log --oneline main | tee -a worklog-aurore.txt
+  409  git log --oneline | tee -a worklog-aurore.txt
+  410  git rebase main | tee -a worklog-aurore.txt
+  411  git log --oneline --graph --decorate | tee -a worklog-aurore.txt
+  412  git switch main | tee -a worklog-aurore.txt
+  413  git pull origin main | tee -a worklog-aurore.txt
+  414  git log --oneline --decorate -3 | tee -a worklog-aurore.txt
+  415  git show 7cdab95 | tee -a worklog-aurore.txt
+  416  git merge --no-ff feature/aurore-idea -m "chore: merge feature/aurore-idea into main" | tee -a worklog-aurore.txt
+  417  git push origin main | tee -a worklog-aurore.txt
+  418  git push origin feature/aurore-idea | tee -a worklog-aurore.txt
+  419  git log --oneline --graph --decorate | tee -a worklog-aurore.txt
+  420  git status
+  421  git pull origin main | tee -a worklog-aurore.txt
+  422  git checkout -b feature/status-v2 | tee -a worklog-aurore.txt
+  423  open -e protocol.md
+  424  git diff
+  425  git add protocol.md
+  426  git commit -m "chore: bump status to draft v2" | tee -a worklog-aurore.txt
+  427  git checkout main | tee -a worklog-aurore.txt
+  428  git merge feature/status-v2 | tee -a worklog-aurore.txt
+  429  git push origin main | tee -a worklog-aurore.txt
+  430  git log --oneline --graph --decorate -5 | tee -a worklog-aurore.txt
+  431  git status
+  432  git fetch
+  433  git log origin/main --format="%h  %an : %s" | tee -a worklog-aurore.txt
+  434  git shortlog -sn --all
+  435  git pull origin main | tee -a worklog-aurore.txt
+  436  cat protocol.md
+  437  git fetch
+  438  git branch -r
+  439  git log --oneline --graph --all --decorate -15
+  440  grep -n "<<<<<<<\|=======\|>>>>>>>" protocol.md
+  441  grep -n "CONFLICT" worklog-lilia.txt worklog-louise.txt
+  442  git show -s --format='%an' 3386c3f
+  443  git branch -r --no-merged origin/main
+  444  git reflog | tee -a worklog-aurore.txt
+  445  git log --oneline --graph --all --decorate | tee -a worklog-aurore.txt
+  446  git status | tee -a worklog-aurore.txt
+  447  git add worklog-aurore.txt
+  448  git commit -m "docs: add worklog for aurore"
+  449  git pull origin main
+  450  git push origin main
+  451  git status
+  452  ls
+  453  cd "/Users/aurorescherrer/Desktop/MSc2 SUPBIOTECH/Github/LASSOUED_MOUSQUES_SCHERRER"
+  454  git switch main
+  455  git pull --no-edit origin main
+  456  git status
+  457  cd "/Users/aurorescherrer/Desktop/MSc2 SUPBIOTECH/Github"
+  458  git clone https://github.com/auroresch09/protocol-library.git 2>&1 | tee -a worklog-aurore-s2.txt
+  459  git clone https://github.com/auroresch09/protocol-library.git 2>&1 | tee -a worklog-aurore-s2.txt
+  460  cd protocol-library
+  461  ls
+  462  git remote add upstream https://github.com/SupBiotech-MSc2/protocol-library.git
+  463  git remote -v 2>&1 | tee -a ../worklog-aurore-s2.txt
+  464  ls contributors
+  465  cat CONTRIBUTING.md
+  466  cat contributors/TEMPLATE.md
+  467  git switch -c docs/add-auroresch09 2>&1 | tee -a ../worklog-aurore-s2.txt
+  468  cp contributors/TEMPLATE.md contributors/auroresch09.md
+  469  open -e contributors/auroresch09.md
+  470  - **Name:** Aurore Scherrer
+  471  - **GitHub:** @auroresch09
+  472  - **Group:** <ton numéro de groupe>
+  473  - **Favourite technique:** <une ligne, par exemple "PCR, because it feels like magic">
+  474  cat contributors/auroresch09.md
+  475  sed -i '' '1s/.*/# auroresch09/' contributors/auroresch09.md
+  476  cat contributors/auroresch09.md
+  477  git status 2>&1 | tee -a ../worklog-aurore-s2.txt
+  478  git add contributors/auroresch09.md
+  479  git diff --staged 2>&1 | tee -a ../worklog-aurore-s2.txt
+  480  git commit -m "docs: add auroresch09 to contributors" 2>&1 | tee -a ../worklog-aurore-s2.txt
+  481  git push origin docs/add-auroresch09 2>&1 | tee -a ../worklog-aurore-s2.txt
+  482  https://github.com/auroresch09/protocol-library/pull/new/docs/add-auroresch09
+  483  stat -f "%Sm" models/crk3_alphafold.pdb
+  484  cd ~/TP1_CRK3
+  485  stat -f "%Sm" models/crk3_alphafold.pdb
+  486  ls -l models/crk3_alphafold.pdb
+  487  cat docking/CDK2_01.log
+  488  cd ~
+  489  grep -rniE "license|MODELLER_LICENSE|KEY" TP1_CRK3/scripts
+  490  zip -r TP1_CRK3_travail.zip TP1_CRK3 -x "*.DS_Store"
+  491  unzip -l TP1_CRK3_travail.zip | head -40
+  492  cd ~
+  493  history | grep -E "pdbfixer|mk_prepare|mk_export|vina|align|pymol" > TP1_CRK3/commandes_shell.txt
+  494  cat > TP1_CRK3/README.txt <<'EOF'
+  495  ls TP1_CRK3/README.txt TP1_CRK3/commandes_shell.txt
+  496  wc -l TP1_CRK3/commandes_shell.txt
+  497  zip -r TP1_CRK3_travail.zip TP1_CRK3 -x "*.DS_Store"
+  498  cat ~/TP1_CRK3/commandes_shell.txt
+  499  ls -l ~/Downloads/shotgun-assembly.yml
+  500  find ~ -iname "*shotgun*" 2>/dev/null
+  501  ~/Desktop/MSc2 SUPBIOTECH/Github/protocol-library
+  502  cd "$HOME/Desktop/MSc2 SUPBIOTECH/Github/protocol-library"
+  503  git status 2>&1 | tee -a ../worklog-aurore-s2.txt
+  504  git switch main 2>&1 | tee -a ../worklog-aurore-s2.txt
+  505  git switch -c docs/western-tbst-recipe 2>&1 | tee -a ../worklog-aurore-s2.txt
+  506  git diff 2>&1 | tee -a ../worklog-aurore-s2.txt
+  507  git add protocols/western-blot.md
+  508  git commit -m "docs: add TBST recipe to western blot protocol" 2>&1 | tee -a ../worklog-aurore-s2.txt
+  509  git push origin docs/western-tbst-recipe 2>&1 | tee -a ../worklog-aurore-s2.txt
+  510  cd "$HOME/Desktop/MSc2 SUPBIOTECH/Github/LASSOUED_MOUSQUES_SCHERRER"
+  511  git status
+  512  git pull --no-edit origin main
+  513  git log --oneline -5
+  514  git show 9c5d0b1
+  515  git log --oneline --graph --all 2>&1 | tee -a ../worklog-aurore-s2.txt
+  516  cd "$HOME/Desktop/MSc2 SUPBIOTECH/Github/protocol-library"
+  517  git log --oneline --graph --all 2>&1 | tee -a ../worklog-aurore-s2.txt```
+history >> ../worklog-aurore-s2.txt
+  518  git log --oneline --graph --all 2>&1 | tee -a ../worklog-aurore-s2.txt
+  519  history >> ../worklog-aurore-s2.txt
